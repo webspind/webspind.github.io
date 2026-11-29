@@ -107,7 +107,7 @@ const SILVER = '#C0C5CE'; // the silver foil finish (Plus)
 const isSilver = c => String(c || '').toUpperCase() === SILVER;
 const hash = s => { let x = 7; for (const c of (s || '').toLowerCase()) x = (x * 31 + c.charCodeAt(0)) >>> 0; return x; };
 const nameCol = t => COLS[hash(t) % COLS.length];
-const FACES = [...Array(12)].map((_, i) => 'gh_' + i); // clay ghosts, one per person in a plan
+const FACES = [...Array(24)].map((_, i) => 'gh_' + i); // clay ghosts, one per person in a plan
 let FACEMAP = null;
 const faceSrc = n => { const k = (n || '').trim().toLowerCase(); const i = FACEMAP && FACEMAP.has(k) ? FACEMAP.get(k) : hash(k); return `${BASE}a/${FACES[i % FACES.length]}.webp`; };
 function buildFaces(p) { FACEMAP = new Map(); let i = hash(p.id || '') % FACES.length; [...(p.names || []), ...(p.answers || []).map(a => a.name)].forEach(n => { const k = n.trim().toLowerCase(); if (!FACEMAP.has(k)) FACEMAP.set(k, i++); }); }
