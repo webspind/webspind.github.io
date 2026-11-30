@@ -302,13 +302,28 @@ function shelfLine() {
   return k ? `You & ${P.host_name.trim()} have ${n} ${n === 1 ? 'night' : 'nights'} on the shelf.` : `You have ${n} ${n === 1 ? 'night' : 'nights'} on the shelf.`;
 }
 const APP_URL = 'https://webspind.com/sayless/';
+// The App Store page, once the app is live (Jakob 1/12: plans are made in the app; the web is for answering). Until
+// then the button says the app is on its way.
+const APP_STORE_URL = '';
+const appButton = cls => APP_STORE_URL
+  ? h('a', { class: 'btn ' + (cls || ''), href: APP_STORE_URL, text: 'Get Say Less for iPhone' })
+  : h('span', { class: 'btn out ' + (cls || ''), 'aria-disabled': 'true', text: 'Say Less for iPhone: coming soon' });
+// No plan in the link: what Say Less is, and where to make one (the app). Friends still answer here, no app needed.
+function renderGetApp() {
+  return h('div', {}, bar(false), h('div', { class: 'center' }, h('div', { class: 'stack getapp' },
+    h('img', { src: 'a/drinks.webp', alt: '', width: 220, height: 220, style: { margin: '0 auto' } }),
+    h('h1', { text: 'One link. Everyone taps. The date is set.' }),
+    h('p', { class: 'lead', text: 'Make the plan in the Say Less app and send one link to the group chat. Your friends answer right here in the browser, no app, no account.' }),
+    appButton('wide'),
+    h('p', { class: 'meta', text: 'Got a link from a friend? Open it from the chat to answer.' }))));
+}
 // the keeper as the crew writes them in the plan (their answer's spelling), else with a capital first letter
 const keeperName = () => { const k = String(CREW.keeper).trim(), a = P.answers.find(x => isKeeper(x.name)); return a ? a.name.trim() : k.charAt(0).toUpperCase() + k.slice(1); };
 // "<Keeper> keeps your nights forever": one calm line with the gold clay crown (crew Plus)
 const keeperLine = inAlbum => h(inAlbum ? 'span' : 'p', { class: 'keeper' + (inAlbum ? ' in' : '') }, sticker('crown', CROWN_GOLD, 'kcrown'), h('span', { 'data-keeper': '', text: `${keeperName()} keeps your nights forever` }));
 const keepLines = () => h('div', { class: 'keep' },
   h('p', {}, h('span', { text: shelfLine() }), ' ', h('a', { href: APP_URL, text: 'Keep yours in Say Less' })),
-  h('p', {}, h('a', { href: BASE, text: 'Start your own plan' })));
+  h('p', {}, APP_STORE_URL ? h('a', { href: APP_STORE_URL, text: 'Plan your own in the app' }) : null));
 
 /* ---------- the plan card ---------- */
 function lookOf(p) {
@@ -579,7 +594,7 @@ async function renderPlan(id, view) {
   if (!P || P.id !== id) {
     app.replaceChildren(bar(false), h('div', { class: 'center' }, h('p', { class: 'meta', text: 'Loading the plan...' })));
     try { const [p, c] = await Promise.all([loadPlan(id), loadCrew(id)]); P = p; CREW = c; } catch (e) {
-      app.replaceChildren(bar(false), h('div', { class: 'center' }, h('div', { class: 'stack' }, h('h1', { text: e.message === 'nf' ? 'This plan is gone' : 'Could not load the plan' }), h('p', { class: 'lead', text: e.message === 'nf' ? 'The link may be mistyped.' : e.message }), h('a', { class: 'btn', href: BASE, text: 'Make your own plan' }))));
+      app.replaceChildren(bar(false), h('div', { class: 'center' }, h('div', { class: 'stack' }, h('h1', { text: e.message === 'nf' ? 'This plan is gone' : 'Could not load the plan' }), h('p', { class: 'lead', text: e.message === 'nf' ? 'The link may be mistyped.' : e.message }), appButton())));
       return;
     }
   }
@@ -786,7 +801,8 @@ function viewWait(host) {
   const saved = JUST && !host; JUST = false;
   const main = h('section', { class: 'main' },
     saved ? h('div', { class: 'stack' }, h('div', { class: 'since' }, h('h3', { text: st.pending.length ? `You're in. Waiting on ${word(st.pending.length)} more.` : "You're in." }), h('p', { class: 'meta', text: 'Change your answer any time from this link. On another phone or computer, use your edit link.' }),
-      me ? h('button', { class: 'btn out sm', text: 'Copy my edit link', onclick: e => copy(editLink(P.id, me), e.currentTarget) }) : null), h('div', { class: 'gcard' }, calBlock(false)), yourTurn()) : null,
+      me ? h('button', { class: 'btn out sm', text: 'Copy my edit link', onclick: e => copy(editLink(P.id, me), e.currentTarget) }) : null), h('div', { class: 'gcard' }, calBlock(false)), yourTurn(),
+      h('div', { class: 'gcard getapp-card' }, h('h3', { text: 'Your turn to plan one?' }), h('p', { class: 'meta', text: 'Make the next plan in the Say Less app. Your friends answer like you just did.' }), appButton('sm'))) : null,
     h('div', { class: 'bhead' }, h('h2', { text: 'Leading' }), h('span', { class: 'live', id: 'live', text: `Live, ${st.answered} answered` }), h('span', { class: 'sp' }),
       h('div', { class: 'tabs', role: 'tablist' }, [['rank', 'Ranked'], ['grid', 'Full grid']].map(([k, t]) => h('button', { class: BOARD_MODE === k ? 'on' : '', role: 'tab', 'aria-selected': String(BOARD_MODE === k), text: t, onclick: () => { BOARD_MODE = k; renderPlan(P.id, 'wait'); } })))),
     since || (me && !host && !saved) ? h('div', { class: 'since', id: 'since', text: [me && !host && !saved ? `Welcome back, ${me.name}.` : '', since || ''].join(' ').trim() }) : null,
@@ -1194,11 +1210,11 @@ function route() {
   const cid = u.get('c');
   if (!id && cid && /^[a-z0-9]{10}$/.test(cid)) { renderCrew(cid, u.get('v')); return; }
   if (id && /^[a-z0-9]{6,20}$/.test(id)) { const v = u.get('v'); renderPlan(id, ['share', 'answer', 'wait'].includes(v) ? v : null); }
-  else { P = null; VIEW = 'create'; document.body.classList.remove('guest'); $('#app').replaceChildren(renderCreate()); }
+  else { P = null; VIEW = 'getapp'; document.body.classList.remove('guest'); $('#app').replaceChildren(renderGetApp()); }
 }
 // ?c=<crew>: one standing link for a group; it opens whichever plan the crew points at now (the URL stays the same)
 async function renderCrew(cid, v) {
-  const app = $('#app'), msg = (t, l) => app.replaceChildren(bar(false), h('div', { class: 'center' }, h('div', { class: 'stack' }, h('h1', { text: t }), h('p', { class: 'lead', text: l }), h('a', { class: 'btn', href: BASE, text: 'Make your own plan' }))));
+  const app = $('#app'), msg = (t, l) => app.replaceChildren(bar(false), h('div', { class: 'center' }, h('div', { class: 'stack' }, h('h1', { text: t }), h('p', { class: 'lead', text: l }), appButton())));
   app.replaceChildren(bar(false), h('div', { class: 'center' }, h('p', { class: 'meta', text: 'Loading the plan...' })));
   let c;
   try { const r = await fetch(API.replace(/\/rpc\/?$/, '') + '/crew/' + cid, { referrerPolicy: 'no-referrer', cache: 'no-store' }); if (r.status === 404) return msg('This crew link is gone', 'The link may be mistyped.'); if (!r.ok) throw 0; c = await r.json(); }
