@@ -810,3 +810,4 @@ body.guest { background-color: var(--bg); background-image: radial-gradient(colo
 body a:not(.btn):not(.brand) { color: var(--ink) !important; text-decoration-color: color-mix(in srgb, var(--tb) 70%, var(--ink)); }
 .link { color: var(--ink); }
 .link:hover { color: var(--tb); }
+.wico { --ink: var(--dark); --ink2: color-mix(in srgb, var(--tb) 70%, var(--dark)); color: var(--ink2); background: var(--cream); }
