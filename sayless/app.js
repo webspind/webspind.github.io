@@ -140,6 +140,7 @@ const IDEAS = [['Movie night', 'film'], ['One drink after work', 'drinks'], ['Pa
   ['Gig night', 'music'], ['Beach day', 'outside'], ['5K, then pastries', 'run'], ['One night in a tent', 'camp'], ['Birthday dinner', 'birthday'], ['Board game night', 'boardgames'], ['Sunday brunch', 'dinner'], ['Karaoke', 'music'],
   ['Sauna and a cold dip', 'sauna'], ['Natural wine night', 'wine'], ['Bouldering, then beers', 'climb'], ['Flea market Saturday', 'flea'], ['Listening bar', 'vinyl'], ['Pottery night', 'ceramics'], ['Bike to the beach', 'bike'], ['A BMO and a coffee', 'coffee'], ['Football in the park', 'football'], ['Poker night', 'poker'], ['Yoga, then brunch', 'yoga'], ['Smørrebrød lunch', 'smorrebrod'], ['Pub crawl', 'pubcrawl'], ['PowerPoint night', 'powerpoint'], ['Pub quiz', 'quiz'], ['Escape room', 'escape'], ['Cocktail night', 'cocktails']];
 const guess = t => (KW.find(([, r]) => r.test(t || '')) || [])[0];
+const BRAND = '#1A1614'; // espresso (Jakob 1/12)
 const COLS = ['#2E44FF', '#17614A', '#0E68C8', '#C9286B', '#5A2C8A', '#C4361B'];
 const SILVER = '#C0C5CE'; // the silver foil finish (Plus)
 const isSilver = c => String(c || '').toUpperCase() === SILVER;
@@ -174,7 +175,7 @@ async function loadCrew(id) {
 const face = (n, cls = 'face') => { const im = h('img', { class: cls, src: faceSrc(n), alt: n, title: n, width: 64, height: 64, draggable: false });
   return isKeeper(n) ? h('span', { class: 'crowned' }, im, sticker('crown', CROWN_GOLD, 'crown')) : im; };
 const ROAST = [n => `${n}, we saved you a seat.`, n => `${n}, the group chat can see you not answering.`, n => `${n}, one tap. That is all we ask.`, n => `${n}, your calendar called. It says you are free.`, n => `${n}, we almost picked a day without you. Almost.`, n => `${n}, the plan is ready. It is only missing you.`];
-const safeCol = c => /^#[0-9a-fA-F]{6}$/.test(c || '') ? c : COLS[0];
+const safeCol = c => /^#[0-9a-fA-F]{6}$/.test(c || '') ? c : BRAND;
 // silver: the card is foil, the page around it uses a dark steel so buttons and text keep their contrast
 // a crew's own colour tints the stage of every night it has
 const setPlanColor = c => { if (P && crewCol() && VIEW !== 'create') c = crewCol(); document.documentElement.style.setProperty('--plan', isSilver(c) ? '#4E5564' : safeCol(c)); document.documentElement.style.setProperty('--on', '#FFFFFF'); };
@@ -240,7 +241,7 @@ function bar(onPlan, right) {
 function favicon(n) {
   if (n == null) { let l = $('link[rel=icon]'); if (l) l.href = `${BASE}a/fav.png`; return; }
   const c = h('canvas', { width: 64, height: 64 }), x = c.getContext('2d');
-  x.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--plan').trim() || COLS[0];
+  x.fillStyle = getComputedStyle(document.documentElement).getPropertyValue('--plan').trim() || BRAND;
   x.beginPath(); x.roundRect ? x.roundRect(0, 0, 64, 64, 14) : x.rect(0, 0, 64, 64); x.fill();
   x.fillStyle = '#fff'; x.font = '900 40px Rubik, Arial Black, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(n == null ? 'S' : String(n > 99 ? '99' : n), 32, 35);
   let l = $('link[rel=icon]'); if (!l) { l = h('link', { rel: 'icon' }); document.head.append(l); } l.href = c.toDataURL('image/png');
@@ -337,7 +338,7 @@ function cardEl(p, o = {}) {
    ================================================================ */
 const C = { step: 0, title: '', subtitle: '', kind: null, color: null, photo: null, preset: null, kindManual: false, ideasOpen: false, days: new Set(), time: '', timeOn: false, by: undefined, optsOn: false, opts: [], namesOpen: false, names: [], host: '', mOff: 0, busy: false };
 const cKind = () => C.photo ? 'photo' : C.kind || guess(C.title) || 'letters';
-const cCol = () => C.color || (!C.title.trim() && !C.photo && !C.kind ? COLS[0] : KINDS[cKind()] ? KINDS[cKind()].col : nameCol(C.title));
+const cCol = () => C.color || (!C.title.trim() && !C.photo && !C.kind ? BRAND : KINDS[cKind()] ? KINDS[cKind()].col : nameCol(C.title));
 const cDays = () => [...C.days].sort();
 const cPlan = () => ({ title: C.title || 'Your plan', subtitle: C.subtitle, days: cDays(), look: { kind: cKind(), color: cCol(), photo: C.photo } });
 function cBy() {
