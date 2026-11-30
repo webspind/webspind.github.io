@@ -236,7 +236,7 @@ function tilt(el) {
 }
 function bar(onPlan, right) {
   return h('header', { class: 'bar' + (onPlan ? ' on-plan' : '') }, h('div', { class: 'bar-in' },
-    h('a', { class: 'brand', href: BASE, 'aria-label': 'Say Less, start a new plan' }, h('img', { class: 'logo', src: `${BASE}a/logo.png`, alt: 'say less.' })), h('span', { class: 'sp' }), right || null));
+    h('a', { class: 'brand', href: BASE, 'aria-label': 'Say Less, start a new plan' }, h('img', { class: 'logo', src: `${BASE}a/logo.png?c=coral`, alt: 'say less.' })), h('span', { class: 'sp' }), right || null));
 }
 function favicon(n) {
   if (n == null) { let l = $('link[rel=icon]'); if (l) l.href = `${BASE}a/fav.png`; return; }
