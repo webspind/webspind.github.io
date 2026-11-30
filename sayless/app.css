@@ -752,57 +752,61 @@ body.guest .bar .link, body.guest .bar .micro, body.guest .bar .langsw { color: 
 
 
 /* ================================================================
-   Espresso (Jakob 1/12): the web matches the app 1:1. Espresso page, cream text, cream primary buttons,
-   warm dark clay cards, coral accents (--tb = the plan colour on plan pages, coral on the espresso default).
+   Espresso (Jakob 1/12), like the app: an espresso page with cream text; the things you touch (idea tiles, fields,
+   day tiles, cards, sheets) are cream clay with dark text, like the app's cream buttons and cards.
+   Accents: --tb = coral on the espresso default, the plan's own colour on plan pages.
    ================================================================ */
 :root {
-  --bg: #1A1614; --surf: #2A2320; --surf2: #362D29; --cream: #FFF6E8; --dark: #15151A;
+  --bg: #1A1614; --cream: #FFF6E8; --cream2: #F6E8D6; --creamdk: #D9C4A6; --dark: #15151A;
   --ink: var(--cream);
   --ink2: color-mix(in srgb, var(--tb) 30%, var(--cream));
-  --tint: color-mix(in srgb, var(--tb) 8%, var(--surf));
-  --tint2: color-mix(in srgb, var(--tb) 18%, var(--surf));
-  --line: color-mix(in srgb, var(--tb) 34%, var(--surf));
-  --paper: var(--surf); --paper-dk: #0C0A09; --wash: var(--bg);
-  --hi: inset 0 1.5px 0 rgba(255,255,255,.14);
+  --tint: var(--cream); --tint2: var(--cream2);
+  --line: color-mix(in srgb, var(--tb) 40%, var(--bg));
+  --paper: var(--cream); --paper-dk: var(--creamdk); --wash: var(--bg);
   color-scheme: dark;
 }
 body { background: var(--bg); color: var(--ink); }
-.bar, .work, .foot, .idbar, .sticky-cta, .gpage .idbar { background: var(--bg); }
-.bar { border-color: var(--surf2); }
-.foot { border-color: var(--surf2); }
-.bar .brand .logo { filter: none; }
-/* primary: cream clay like the app */
+.bar, .work, .foot, .idbar, .sticky-cta { background: var(--bg); }
+.bar, .foot { border-color: #2E2724; }
+/* cream surfaces: dark text inside */
+.box, .gcard, .tile, .idea, .field, .row, .x, .xchip, .chip, .chipbtn, .seg button, .datebtn, .lrow, .gpage .lrow, .gpage .idbar, .gpage.wait .since,
+.gpage .row.turn, .keeper, .sheet, .sheet .close, .xrow, .qface, .since, .empty, .quote, .linkbox, .calbox, .months .d, .taprule .d, .night, .toast, .q {
+  --ink: var(--dark); --ink2: color-mix(in srgb, var(--tb) 70%, var(--dark));
+  --tint: var(--cream2); --tint2: color-mix(in srgb, var(--tb) 14%, var(--cream));
+  --line: var(--creamdk);
+  color: var(--ink);
+}
+.box, .gcard, .tile, .idea, .field, .row, .x, .xchip, .chip, .chipbtn, .seg button, .datebtn, .lrow, .gpage .lrow, .gpage .lrow.first, .gpage.wait .since,
+.gpage .row.turn, .keeper, .sheet, .sheet .close, .qface, .since, .empty, .quote, .months.ans .d, .taprule .d, .night, .toast, .gpage .idbar { background: var(--cream); }
+.field:focus, .row .field { background: #fff; color: var(--dark); }
+.field::placeholder { color: color-mix(in srgb, var(--tb) 70%, var(--dark)); }
+.tile.on { background: #fff; }
+.idea { box-shadow: 0 3px 0 var(--creamdk); }
+.d { background: var(--cream); color: var(--dark); }
+.d:hover { background: var(--cream2); }
+.d[disabled] { background: none; color: color-mix(in srgb, var(--tb) 30%, #A2948A); }
+.d.on, .months.ans .d.on, .taprule .d.on { background: var(--tb); color: #fff; }
+.months.ans .d.mb, .taprule .d.mb { background: color-mix(in srgb, var(--tb) 25%, var(--cream)); color: var(--dark); }
+.mgrid .wd, .month h3 { color: var(--cream); }
+/* buttons: cream clay on the espresso page; the plan colour inside cream cards (the app's "act") */
 .btn { --slab: #CDB99D; background: var(--cream); color: var(--dark); }
-.btn.out, .btn.white { --slab: var(--paper-dk); background: var(--surf); color: var(--cream); box-shadow: 0 4px 0 var(--slab), var(--hi); }
+.btn.out, .btn.white { --slab: var(--creamdk); background: var(--cream); color: var(--dark); border-color: var(--creamdk); box-shadow: 0 4px 0 var(--slab), inset 0 1.5px 0 #fff; }
 .btn.ink { --slab: #CDB99D; background: var(--cream); color: var(--dark); }
-.btn[disabled] { background: var(--surf2); color: color-mix(in srgb, var(--tb) 40%, var(--cream)); }
-.btn.out[disabled], .btn.white[disabled] { background: var(--surf); }
-/* surfaces */
-.box, .gcard, .tile, .x, .xchip, .seg button, .datebtn, .lrow, .gpage .lrow, .gpage .lrow.first, .gpage.wait .since, .gpage .row.turn,
-.keeper, .sheet .close, .xrow.pay, .xrow.item.took, .qface, .months.ans .d, .taprule .d { background: var(--surf); color: var(--cream); }
-.box, .gcard { box-shadow: 0 5px 0 var(--paper-dk), var(--hi); }
-.tile.on { background: var(--surf2); }
-.field, .row .field, .field:focus { background: var(--surf); color: var(--cream); }
-.field::placeholder { color: color-mix(in srgb, var(--tb) 35%, var(--cream)); }
-.sheet { background: var(--surf); }
-.scrim { background: rgba(0,0,0,.6); }
-.toast { background: var(--cream); color: var(--dark); }
+.btn[disabled] { background: #2E2724; color: color-mix(in srgb, var(--tb) 45%, var(--cream)); }
+:is(.box, .gcard, .sheet, .lrow, .calbox) .btn:not(.out):not(.white):not(.ok) { --slab: color-mix(in srgb, var(--tb) 68%, #000); background: var(--tb); color: #fff; }
+:is(.box, .gcard, .sheet, .lrow, .calbox) .btn[disabled] { background: var(--cream2); color: color-mix(in srgb, var(--tb) 55%, var(--dark)); }
+.btn.out[disabled], .btn.white[disabled] { background: var(--cream2); }
 .toast .tact { background: var(--dark); color: var(--cream); }
-.seg button[aria-pressed=true].n, .grid-table td.no, .wico .swp, .silversw i { background: var(--cream); color: var(--dark); border-color: var(--cream); }
-.seg button[aria-pressed=true].y, .d.on, .picks .tile.on, .grid-table td.yes { color: #fff; }
-.grid-table td.maybe { color: var(--cream); }
-.d[disabled] { color: color-mix(in srgb, var(--tb) 25%, #8F837B); }
-.sw::after { background: var(--cream); }
-.faces .face { box-shadow: 0 0 0 2.5px var(--bg), 0 2px 0 2.5px var(--paper-dk); }
-.months.ans .d .fr .face, .d .fr .face { box-shadow: 0 0 0 1.5px var(--surf); }
-.months.ans .d { color: var(--cream); box-shadow: 0 4px 0 var(--paper-dk), var(--hi); border-color: var(--paper-dk); }
-.months.ans .d:hover:not([disabled]) { background: var(--surf2); }
-.months.ans .d.mb, .taprule .d.mb { background: color-mix(in srgb, var(--plan) 34%, var(--surf)); color: var(--cream); }
-.calbox { background: color-mix(in srgb, var(--tb) 12%, var(--surf)); border-color: color-mix(in srgb, var(--tb) 45%, var(--surf)); }
-.chipbtn { background: var(--surf); color: var(--cream); }
-.xrow.item.me { background: color-mix(in srgb, var(--tb) 22%, var(--surf)); }
+.seg button[aria-pressed=true].n, .grid-table td.no { background: var(--dark); color: var(--cream); border-color: var(--dark); }
+.seg button[aria-pressed=true].y, .picks .tile.on, .grid-table td.yes { color: #fff; }
+.steps button { color: var(--ink2); }
+.steps button.on { color: var(--cream); }
+.scrim { background: rgba(0,0,0,.6); }
+.faces .face { box-shadow: 0 0 0 2.5px var(--bg); }
+:is(.box, .gcard, .lrow, .sheet) .faces .face { box-shadow: 0 0 0 2.5px var(--cream); }
 .err { color: #FF8A70; }
-.lrow .rk i.dn { color: #FF8A70; }
+:is(.box, .gcard, .sheet, .field, .row) .err { color: #B3261E; }
 body.guest { background-color: var(--bg); background-image: radial-gradient(color-mix(in srgb, var(--plan) 34%, transparent) 1.4px, transparent 1.7px); }
+body a:not(.btn):not(.brand) { color: var(--ink) !important; text-decoration-color: color-mix(in srgb, var(--tb) 70%, var(--ink)); }
+.link { color: var(--ink); }
 .link:hover { color: var(--tb); }
-body a:not(.btn):not(.brand) { color: var(--cream) !important; text-decoration-color: color-mix(in srgb, var(--tb) 70%, var(--cream)); }
