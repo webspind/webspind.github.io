@@ -139,7 +139,7 @@ const KW = [
 ];
 // "Give me ideas": a mix of easy plans, each with its picture.
 const IDEAS = [['Movie night', 'film'], ['One drink after work', 'drinks'], ['Padel, two v two', 'padel'], ['Barbecue in the park', 'grill'], ['Cabin weekend', 'cabin'], ['Pasta at mine', 'dinner'],
-  ['Gig night', 'music'], ['Beach day', 'outside'], ['5K, then pastries', 'run'], ['One night in a tent', 'camp'], ['Birthday dinner', 'birthday'], ['Board game night', 'boardgames'], ['Gaming night', 'gaming'], ['Sunday brunch', 'dinner'], ['Karaoke', 'music'],
+  ['Gig night', 'music'], ['Beach day', 'outside'], ['5K, then pastries', 'run'], ['One night in a tent', 'camp'], ['Birthday dinner', 'birthday'], ['Board game night', 'boardgames'], ['Gaming night', 'gaming'], ['Sunday brunch', 'coffee'], ['Karaoke', 'music'],
   ['Sauna and a cold dip', 'sauna'], ['Natural wine night', 'wine'], ['Bouldering, then beers', 'climb'], ['Flea market Saturday', 'flea'], ['Listening bar', 'vinyl'], ['Pottery night', 'ceramics'], ['Bike to the beach', 'bike'], ['A BMO and a coffee', 'coffee'], ['Football in the park', 'football'], ['Poker night', 'poker'], ['Yoga, then brunch', 'yoga'], ['Smørrebrød lunch', 'smorrebrod'], ['Pub crawl', 'pubcrawl'], ['PowerPoint night', 'powerpoint'], ['Pub quiz', 'quiz'], ['Escape room', 'escape'], ['Cocktail night', 'cocktails']];
 const guess = t => (KW.find(([, r]) => r.test(t || '')) || [])[0];
 const BRAND = '#1A1614'; // espresso (Jakob 1/12)
