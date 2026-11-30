@@ -432,7 +432,8 @@ input, textarea, select { font-size: max(16px, 1em); }
   .wico { width: 64px; height: 64px; border-radius: 18px; }
   .what .field.big { height: 64px; font-size: 19px; }
   .ideas { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .idea { min-width: 0; overflow-wrap: anywhere; }
+  .idea { min-width: 0; font-size: 14px; gap: 8px; hyphens: auto; -webkit-hyphens: auto; }
+  .idea img { width: 36px; height: 36px; }
 }
 @media (max-width: 767px) { .stage.s0 { display: none; } }
 
