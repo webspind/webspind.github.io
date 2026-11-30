@@ -906,6 +906,10 @@ function viewLocked(host) {
       h('div', { class: 'chiprow' }, place ? chip(I_PIN, 'Directions', { href: maps(place), target: '_blank', rel: 'noopener noreferrer' }) : null,
         chip(I_CAL, 'Other calendars', { onclick: calMenu }), chip(I_ARROW, 'Download card', { onclick: e => png(e.currentTarget) }))),
     place ? h('section', { class: 'gcard row2' }, h('span', { class: 'micro', text: 'The pick' }), h('h3', { text: place }), h('span', { class: 'meta', text: `${win.k} of ${A.length} picked it` })) : null,
+    // the host's plan for the night (stops): each place opens in Maps (Gemini 1/12: "where do we meet?")
+    Array.isArray(P.stops) && P.stops.length ? h('section', { class: 'gcard' }, h('h2', { text: 'The plan' }),
+      h('div', { class: 'stack' }, P.stops.map(st => h('div', { class: 'opt' }, h('b', { text: st.t || '·' }), h('span', { class: 'sp', text: st.what, style: { flex: 1 } }),
+        h('a', { class: 'link', href: maps(st.what), target: '_blank', rel: 'noopener noreferrer', text: 'Map' }))))) : null,
     h('section', { class: 'gcard' }, h('h2', { text: "Who's in" }), yes.length || maybe.length ? h('div', { class: 'roster' }, yes.map(a => h('span', { class: 'person' }, face(a.name), a.name)), maybe.map(a => h('span', { class: 'person' }, face(a.name), `${a.name} (maybe)`))) : h('p', { class: 'meta', text: 'Nobody said yes to this day yet.' }),
       h('div', { class: 'opt' }, h('button', { class: 'btn out sm', text: 'Copy plan text', onclick: e => copy(`${P.title}: ${longd(d)}${P.start_time ? ' at ' + P.start_time : ''}. ${shareLink(P.id)}`, e.currentTarget) }),
         host ? h('button', { class: 'link', style: { marginLeft: '16px' }, text: 'Unlock the date', onclick: async () => { const was = P.locked_day; try { P = fix(await rpc('sl_host', { p_id: P.id, p_key: hostKey(P.id), p: { locked_day: '' } })); renderPlan(P.id, 'wait');

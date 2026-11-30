@@ -368,6 +368,8 @@
     'You are the host': 'Du er vært',
     'Who is in': 'Hvem er med',
     'No answers yet': 'Ingen svar endnu',
+    'Map': 'Kort',
+    'The plan': 'Planen',
     'One link. Everyone taps. The date is set.': 'Ét link. Alle trykker. Datoen er sat.',
     'Make the plan in the Say Less app and send one link to the group chat. Your friends answer right here in the browser, no app, no account.': 'Lav planen i Say Less-appen, og send ét link i gruppechatten. Dine venner svarer lige her i browseren, uden app og uden konto.',
     'Get Say Less for iPhone': 'Hent Say Less til iPhone',
