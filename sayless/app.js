@@ -83,9 +83,46 @@ const KINDS = {
   grill: { obj: 'grill', label: 'Barbecue', name: 'Barbecue in the park', desc: 'Someone brings the grill. Everyone brings sausages.', ideas: ['The park', 'Someone’s garden', 'The beach'], col: '#B5481E' },
   padel: { obj: 'padel', label: 'Padel', name: 'Padel, two v two', desc: 'Losers buy the beers.', ideas: ['Padel', 'Tennis', 'Table tennis'], col: '#0B7A75' },
   camp: { obj: 'tent', label: 'Camping', name: 'One night in a tent', desc: 'No hotel. Bring a warm jumper.', ideas: ['By the lake', 'In the woods', 'On the beach'], col: '#C2561A' },
+  // 1 Dec: the app's 18 newer plan kinds (tools/new_kinds_1dec.py); pictures from the app's object renders
+  sauna: { obj: 'sauna', label: 'Sauna and a cold dip', name: 'Sauna and a cold dip', desc: 'Hot, cold, hot. Then coffee like new people.', ideas: ['Harbour sauna', 'Sauna, then the sea', 'Winter swim'], col: '#B4532A' },
+  wine: { obj: 'wine', label: 'One bottle, maybe two', name: 'One bottle, maybe two', desc: 'Orange wine, strong opinions.', ideas: ['A natural wine bar', 'A bottle at mine', 'Wine on the quay'], col: '#8E2445' },
+  climb: { obj: 'climb', label: 'Bouldering', name: 'Bouldering', desc: 'Up the wall. Down to the bar.', ideas: ['Bouldering', 'Climbing, then beers', 'Try a new wall'], col: '#E0582B' },
+  flea: { obj: 'flea', label: 'Flea market Saturday', name: 'Flea market Saturday', desc: 'Someone comes home with a lamp. It is always Sofie.', ideas: ['Flea market', 'Vintage shops', 'Record stores'], col: '#B5813A' },
+  vinyl: { obj: 'vinyl', label: 'Listening bar', name: 'Listening bar', desc: 'Good speakers. Quiet voices. One more side.', ideas: ['A listening bar', 'Records at mine', 'Record shop crawl'], col: '#2C3A63' },
+  ceramics: { obj: 'ceramics', label: 'Pottery night', name: 'Pottery night', desc: 'We make bowls. Wonky ones. Ours.', ideas: ['A pottery class', 'Paint a mug', 'Wheel night'], col: '#C46F4E' },
+  bike: { obj: 'bike', label: 'Bike to the beach', name: 'Bike to the beach', desc: 'Ten kilometres. One cargo bike. Snacks in the front.', ideas: ['Bike to the beach', 'Bike around the lakes', 'Bike to a bakery far away'], col: '#2E8B57' },
+  coffee: { obj: 'coffee', label: 'A BMO and a coffee', name: 'A BMO and a coffee', desc: 'Bun, cheese, coffee. Every problem solved.', ideas: ['A BMO and a coffee', 'A coffee walk', 'Bakery crawl'], col: '#7A4B2C' },
+  football: { obj: 'football', label: 'Football in the park', name: 'Football in the park', desc: 'Jumpers for goalposts. Beers for the losers.', ideas: ['Football in the park', 'Watch the match', 'Five-a-side'], col: '#1F8A3B' },
+  poker: { obj: 'poker', label: 'Poker night', name: 'Poker night', desc: 'Small stakes. Big talk.', ideas: ['Poker night', 'Cards at mine', 'Games and snacks'], col: '#16613F' },
+  yoga: { obj: 'yoga', label: 'Yoga, then brunch', name: 'Yoga, then brunch', desc: 'One hour of calm. Then eggs.', ideas: ['Yoga, then brunch', 'Pilates class', 'A morning stretch'], col: '#8C6BC8' },
+  smorrebrod: { obj: 'smorrebrod', label: 'Smørrebrød lunch', name: 'Smørrebrød lunch', desc: 'Herring first. Then everything else.', ideas: ['Smørrebrød lunch', 'Long lunch on a Friday', 'Lunch and a schnapps'], col: '#1F5D8C' },
+  boardgames: { obj: 'boardgames', label: 'Board game night', name: 'Board game night', desc: 'Friendships tested. Snacks provided.', ideas: ['Board game night', 'One long strategy game', 'Party games'], col: '#D9622B' },
+  pubcrawl: { obj: 'pubcrawl', label: 'Pub crawl', name: 'Pub crawl', desc: 'Three pubs. Maybe five.', ideas: ['Pub crawl', 'Three bars, one street', 'Beer and darts'], col: '#9B5B1E' },
+  powerpoint: { obj: 'powerpoint', label: 'PowerPoint night', name: 'PowerPoint night', desc: 'Five minutes each. Red string encouraged.', ideas: ['PowerPoint night', 'Conspiracy night', 'Hot takes, with slides'], col: '#C0392B' },
+  quiz: { obj: 'quiz', label: 'Pub quiz', name: 'Pub quiz', desc: 'We will not win. We will argue.', ideas: ['Pub quiz', 'Quiz night at mine', 'Music quiz'], col: '#3346D3' },
+  escape: { obj: 'escape', label: 'Escape room', name: 'Escape room', desc: '60 minutes. One lock. Who panics first?', ideas: ['Escape room', 'A murder mystery', 'City treasure hunt'], col: '#3D2B56' },
+  cocktails: { obj: 'cocktails', label: 'Cocktail night', name: 'Cocktail night', desc: 'Everyone makes one. Some are drinkable.', ideas: ['Cocktail night at mine', 'A cocktail bar', 'Make your own'], col: '#D63E7A' },
   outside: { obj: 'weather', label: 'Outdoors', name: 'Beach day', desc: 'If the sun shows up, so do we.', ideas: ['The beach', 'A long walk', 'Picnic in the park'], col: '#1E7FC2' },
 };
 const KW = [
+  ['sauna', /sauna|havnebad|winter ?swim|vinterbad|cold dip|isbad/i],
+  ['wine', /wine|vin\b|naturvin|bottle|flaske/i],
+  ['climb', /climb|boulder|klatr/i],
+  ['flea', /flea|loppe|vintage|thrift|genbrug/i],
+  ['vinyl', /vinyl|record|plade|listening|jazz/i],
+  ['ceramics', /pottery|ceramic|keramik|drejeskive|paint a mug/i],
+  ['bike', /bike|cykel|cycle|ride/i],
+  ['coffee', /coffee|kaffe|bun|bolle|bakery|bager/i],
+  ['football', /football|fodbold|soccer|match|kamp/i],
+  ['poker', /poker|cards|kort\b|casino/i],
+  ['yoga', /yoga|pilates|stretch/i],
+  ['smorrebrod', /smørrebrød|smorrebrod|frokost|lunch|herring|sild|snaps/i],
+  ['boardgames', /board ?game|brætspil|spilaften|catan|games night/i],
+  ['pubcrawl', /pub ?crawl|bar ?crawl|værtshus|bodega|pub\b/i],
+  ['powerpoint', /powerpoint|slides|keynote|conspiracy|konspiration|presentation|præsentation/i],
+  ['quiz', /quiz|trivia/i],
+  ['escape', /escape ?room|murder mystery|mord|treasure hunt|skattejagt/i],
+  ['cocktails', /cocktail|drinks at mine|mojito|negroni|spritz/i],
   ['music', /concert|koncert|gig\b|festival|music|musik|band\b|karaoke|dj\b|rave|club|klub/i],
   ['grill', /bbq|barbecue|grill|pølse|sausage/i],
   ['padel', /padel|tennis|squash|badminton|ping ?pong|bordtennis/i],
@@ -100,7 +137,8 @@ const KW = [
 ];
 // "Give me ideas": a mix of easy plans, each with its picture.
 const IDEAS = [['Movie night', 'film'], ['One drink after work', 'drinks'], ['Padel, two v two', 'padel'], ['Barbecue in the park', 'grill'], ['Cabin weekend', 'cabin'], ['Pasta at mine', 'dinner'],
-  ['Gig night', 'music'], ['Beach day', 'outside'], ['5K, then pastries', 'run'], ['One night in a tent', 'camp'], ['Birthday dinner', 'birthday'], ['Board game night', 'film'], ['Sunday brunch', 'dinner'], ['Karaoke', 'music']];
+  ['Gig night', 'music'], ['Beach day', 'outside'], ['5K, then pastries', 'run'], ['One night in a tent', 'camp'], ['Birthday dinner', 'birthday'], ['Board game night', 'boardgames'], ['Sunday brunch', 'dinner'], ['Karaoke', 'music'],
+  ['Sauna and a cold dip', 'sauna'], ['Natural wine night', 'wine'], ['Bouldering, then beers', 'climb'], ['Flea market Saturday', 'flea'], ['Listening bar', 'vinyl'], ['Pottery night', 'ceramics'], ['Bike to the beach', 'bike'], ['A BMO and a coffee', 'coffee'], ['Football in the park', 'football'], ['Poker night', 'poker'], ['Yoga, then brunch', 'yoga'], ['Smørrebrød lunch', 'smorrebrod'], ['Pub crawl', 'pubcrawl'], ['PowerPoint night', 'powerpoint'], ['Pub quiz', 'quiz'], ['Escape room', 'escape'], ['Cocktail night', 'cocktails']];
 const guess = t => (KW.find(([, r]) => r.test(t || '')) || [])[0];
 const COLS = ['#2E44FF', '#17614A', '#0E68C8', '#C9286B', '#5A2C8A', '#C4361B'];
 const SILVER = '#C0C5CE'; // the silver foil finish (Plus)
@@ -109,13 +147,37 @@ const hash = s => { let x = 7; for (const c of (s || '').toLowerCase()) x = (x *
 const nameCol = t => COLS[hash(t) % COLS.length];
 const FACES = [...Array(24)].map((_, i) => 'gh_' + i); // clay ghosts, one per person in a plan
 let FACEMAP = null;
-const faceSrc = n => { const k = (n || '').trim().toLowerCase(); const i = FACEMAP && FACEMAP.has(k) ? FACEMAP.get(k) : hash(k); return `${BASE}a/${FACES[i % FACES.length]}.webp`; };
+// the ghost you picked (30/11) is yours on every plan in this browser; everyone else keeps their own per-plan ghost
+const myGhost = () => { const g = store.get('sl.ghost'); return Number.isInteger(g) && g >= 0 && g < FACES.length ? g : null; };
+const myName = () => { const m = P && myAns(P.id); return String((m && m.name) || store.get('sl.me') || '').trim().toLowerCase(); };
+const faceSrc = n => { const k = (n || '').trim().toLowerCase(), g = myGhost(); if (g != null && k && k === myName()) return `${BASE}a/${FACES[g]}.webp`;
+  const i = FACEMAP && FACEMAP.has(k) ? FACEMAP.get(k) : hash(k); return `${BASE}a/${FACES[i % FACES.length]}.webp`; };
 function buildFaces(p) { FACEMAP = new Map(); let i = hash(p.id || '') % FACES.length; [...(p.names || []), ...(p.answers || []).map(a => a.name)].forEach(n => { const k = n.trim().toLowerCase(); if (!FACEMAP.has(k)) FACEMAP.set(k, i++); }); }
-const face = (n, cls = 'face') => h('img', { class: cls, src: faceSrc(n), alt: n, title: n, width: 64, height: 64, draggable: false });
+// crew identity (Plus, worker CREW-STYLE-API.md): the crew this plan belongs to: its name, colour, clay mark and keeper
+let CREW = null;
+// the crew colour is always one of the app's plan-kind grounds (kinds.json palettes "g"): its accent ("a") tints the clay mark, its soft ("s") the calm lines
+const CREW_PAL = { '#2E44FF': ['#FF4D29', '#E4E8FF'], '#17614A': ['#F8E06B', '#DDF0E4'], '#0E68C8': ['#C9F238', '#DCEEFF'], '#C9286B': ['#FFC847', '#FFE2EE'], '#5A2C8A': ['#FFC847', '#EEE4FB'], '#C4361B': ['#F7C6CC', '#FFE6DE'],
+  '#1F1F2E': ['#FFC247', '#E6E6F0'], '#B5481E': ['#FFC847', '#FBE3D6'], '#0B7A75': ['#E8F25A', '#D9F1EF'], '#C2561A': ['#FFC847', '#FBE6D8'], '#1E7FC2': ['#FFC847', '#DDEEFA'],
+  '#B4532A': ['#7FD3F0', '#FBE3D7'], '#8E2445': ['#FFB347', '#F6DCE4'], '#E0582B': ['#5BD1C4', '#FCE2D8'], '#B5813A': ['#E8536B', '#F7EAD6'], '#2C3A63': ['#FF8A3D', '#DFE3F0'], '#C46F4E': ['#7DB9A5', '#F9E6DD'], '#2E8B57': ['#FFD24A', '#DDF0E5'], '#7A4B2C': ['#F2B46D', '#F1E4D9'], '#1F8A3B': ['#FFFFFF', '#DCF0E1'], '#16613F': ['#E8B84A', '#D8EDE2'], '#8C6BC8': ['#FFC9A3', '#EBE3F7'], '#1F5D8C': ['#FFD34D', '#DCE8F2'], '#D9622B': ['#4CC2E8', '#FBE4D9'], '#9B5B1E': ['#FFD35A', '#F5E6D6'], '#C0392B': ['#FFE066', '#F8DDD9'], '#3346D3': ['#FFC93C', '#E0E4FA'], '#3D2B56': ['#FFB84D', '#E6E0EE'], '#D63E7A': ['#C9F238', '#F9DCE7'] };
+const CROWN_GOLD = '#F2B51D';
+const crewOn = () => !!(CREW && P && CREW.plan === P.id);
+const crewCol = () => crewOn() && /^#[0-9a-fA-F]{6}$/.test(CREW.color || '') ? CREW.color.toUpperCase() : null;
+const crewAcc = () => (CREW_PAL[crewCol()] || [])[0] || '#FFD23F';
+const isKeeper = n => crewOn() && !!CREW.keeper && !!n && String(n).trim().toLowerCase() === String(CREW.keeper).trim().toLowerCase();
+const crewKept = () => crewOn() && !!CREW.keeper && !!CREW.keep_forever; // "<Keeper> keeps your nights forever"
+const crewMark = cls => crewOn() && CREW.mark ? sticker(CREW.mark, crewAcc(), 'cmark ' + (cls || '')) : null;
+async function loadCrew(id) {
+  try { const r = await fetch(API.replace(/\/rpc\/?$/, '') + '/plan/' + id + '/crew', { referrerPolicy: 'no-referrer', cache: 'no-store' }); if (!r.ok) return null; const j = await r.json(); return j && 'keep_forever' in j ? { ...j, plan: id } : null; } // {} = no crew
+  catch (e) { return null; }
+}
+// a person's clay ghost; the keeper's wears a small gold clay crown wherever faces show
+const face = (n, cls = 'face') => { const im = h('img', { class: cls, src: faceSrc(n), alt: n, title: n, width: 64, height: 64, draggable: false });
+  return isKeeper(n) ? h('span', { class: 'crowned' }, im, sticker('crown', CROWN_GOLD, 'crown')) : im; };
 const ROAST = [n => `${n}, we saved you a seat.`, n => `${n}, the group chat can see you not answering.`, n => `${n}, one tap. That is all we ask.`, n => `${n}, your calendar called. It says you are free.`, n => `${n}, we almost picked a day without you. Almost.`, n => `${n}, the plan is ready. It is only missing you.`];
 const safeCol = c => /^#[0-9a-fA-F]{6}$/.test(c || '') ? c : COLS[0];
 // silver: the card is foil, the page around it uses a dark steel so buttons and text keep their contrast
-const setPlanColor = c => { document.documentElement.style.setProperty('--plan', isSilver(c) ? '#4E5564' : safeCol(c)); document.documentElement.style.setProperty('--on', '#FFFFFF'); };
+// a crew's own colour tints the stage of every night it has
+const setPlanColor = c => { if (P && crewCol() && VIEW !== 'create') c = crewCol(); document.documentElement.style.setProperty('--plan', isSilver(c) ? '#4E5564' : safeCol(c)); document.documentElement.style.setProperty('--on', '#FFFFFF'); };
 
 /* ---------- small ui ---------- */
 let toastT;
@@ -128,10 +190,10 @@ function toast(msg, act) {
   const long = act || /again|wait|gone|could|can no|didn|failed|first/i.test(msg);
   toastT = setTimeout(() => t.remove(), act ? 6000 : long ? 5000 : 2600);
 }
-const buzz = ms => { try { if (navigator.vibrate && matchMedia('(pointer: coarse)').matches) navigator.vibrate(ms || 6); } catch (e) {} };
+const buzz = ms => { try { if (navigator.vibrate && matchMedia('(pointer: coarse)').matches) navigator.vibrate(ms || 10); } catch (e) {} };
 function sheet(title, ...body) {
   const opener = document.activeElement;
-  const close = () => { s.remove(); document.removeEventListener('keydown', esc); if (opener && opener.isConnected && opener.focus) opener.focus({ preventScroll: true }); };
+  const close = () => { s.remove(); document.removeEventListener('keydown', esc); if (s.onclosed) s.onclosed(); if (opener && opener.isConnected && opener.focus) opener.focus({ preventScroll: true }); };
   const esc = e => {
     if (e.key === 'Escape') return close();
     if (e.key === 'Tab') { const f = $$('button:not([disabled]), a[href], input, [tabindex="0"]', s.firstChild); if (!f.length) return; const a = f[0], z = f[f.length - 1];
@@ -183,6 +245,67 @@ function favicon(n) {
   x.fillStyle = '#fff'; x.font = '900 40px Rubik, Arial Black, sans-serif'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(n == null ? 'S' : String(n > 99 ? '99' : n), 32, 35);
   let l = $('link[rel=icon]'); if (!l) { l = h('link', { rel: 'icon' }); document.head.append(l); } l.href = c.toDataURL('image/png');
 }
+
+/* ---------- guest look (30/11): the app's colour stage with a wavy edge, clay stickers, the free calendar alert ---------- */
+const SHARE = (document.querySelector('meta[name=sl-share]') || {}).content || '';
+// with build.py --share=<worker>/s/ the links people paste show the plan in chat previews (worker GET /s/<plan>); else the plain page link
+const shareLink = id => /^https:\/\/[^\s"<>]+\/$/.test(SHARE) ? SHARE + id : friendLink(id);
+const I_CAL = 'M4 6h16v14H4zM4 10h16M8 3v5M16 3v5', I_PIN = 'M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z', I_ARROW = 'M7 17 17 7M9 7h8v8';
+// a white clay sticker from the app, tinted: the colour shows through the clay's own light and shade
+const sticker = (n, col, cls) => h('span', { class: 'stk ' + (cls || ''), 'aria-hidden': 'true', style: { background: col, webkitMaskImage: `url(${BASE}a/st_${n}.webp)`, maskImage: `url(${BASE}a/st_${n}.webp)` } }, h('img', { src: `${BASE}a/st_${n}.webp`, alt: '' }));
+function stageEl(o) {
+  const L = lookOf(P), obj = L.kind !== 'letters' && L.kind !== 'photo' ? KINDS[L.kind].obj : null;
+  return h('header', { class: 'gstage' + (o.cls ? ' ' + o.cls : '') + (L.kind === 'photo' ? ' photo' : ''), style: L.kind === 'photo' ? { backgroundImage: `linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)), url("${L.photo}")` } : null },
+    h('div', { class: 'gst-in' + (obj ? ' has-obj' : '') },
+      obj ? h('img', { class: 'gobj', src: `${BASE}a/${obj}.webp`, alt: '', draggable: false }) : null,
+      crewOn() && CREW.name ? h('p', { class: 'gkick crewname' }, h('span', { 'data-no-tr': '', text: CREW.name }), o.kicker ? h('span', { class: 'gkick2', text: o.kicker }) : null)
+        : o.kicker ? h('p', { class: 'gkick', text: o.kicker }) : null,
+      h('h1', { class: 'gtitle' + (crewOn() && CREW.mark ? ' marked' : '') }, h('span', { text: o.title }), o.nomark ? null : crewMark('t')),
+      o.sub ? h('p', { class: 'gsub', text: o.sub }) : null,
+      o.foot || null));
+}
+const feedUrl = () => ORIGIN.replace(/^https?:/, 'webcal:') + '/cal/' + P.id + '.ics';
+function calBlock(locked) {
+  return h('div', { class: 'calbox' },
+    h('a', { class: 'btn wide cal', href: feedUrl(), onclick: () => { store.set('sl.cal.' + P.id, 1); buzz(); } }, svgIcon(I_CAL), h('span', { text: 'Put it in my calendar. It updates itself' })),
+    h('p', { class: 'calnote', text: locked ? 'The date lands in your calendar now, and moves if it moves. Free, no app.' : 'The date appears in your calendar the moment it’s locked, and moves if it moves. Free, no app.' }));
+}
+// after the first tap (never before): first name + a clay ghost, remembered in this browser so the next plan skips it
+function nameSheet(cur, then) {
+  const me = myAns(P.id), taken = new Set(P.answers.filter(a => !me || a.id !== me.answer).map(a => a.name.trim().toLowerCase()));
+  const open = [...new Set(P.names || [])].filter(n => !taken.has(n.trim().toLowerCase()));
+  let g = myGhost();
+  const auto = () => { const k = f.value.trim().toLowerCase(); return (FACEMAP && FACEMAP.has(k) ? FACEMAP.get(k) : hash(k)) % FACES.length; };
+  const paint = () => { const c = g == null ? auto() : g; $$('.gh', grid).forEach((b, i) => { b.classList.toggle('on', i === c); b.setAttribute('aria-checked', String(i === c)); }); };
+  const f = h('input', { class: 'field', maxLength: 40, value: cur || store.get('sl.me') || '', placeholder: 'Your first name', 'aria-label': 'Your first name', autocomplete: 'given-name', oninput: () => { if (g == null) paint(); }, onkeydown: e => { if (e.key === 'Enter') ok(); } });
+  const grid = h('div', { class: 'ghosts', role: 'radiogroup', 'aria-label': 'Pick your ghost' }, FACES.map((fc, i) => h('button', { type: 'button', class: 'gh', role: 'radio', 'aria-label': `Ghost ${i + 1}`, onclick: e => { g = i; paint(); buzz(); popDay(e.currentTarget); } }, h('img', { src: `${BASE}a/${fc}.webp`, alt: '', draggable: false }))));
+  const ok = () => {
+    const v = f.value.trim(); if (!v) { toast('Write your first name.'); f.focus(); return; }
+    if (taken.has(v.toLowerCase())) { toast(`${v} already answered. Add a last letter, like ${v} B.`); return; }
+    store.set('sl.me', v); store.set('sl.ghost', g == null ? auto() : g); done = true; s.close(); then(v);
+  };
+  let done = false;
+  const s = sheet('Who are you?', h('p', { class: 'lead sm', text: `So ${P.host_name || 'the group'} knows it’s you. First name is enough.` }),
+    open.length ? h('div', { class: 'stack tight' }, h('span', { class: 'micro', text: 'Tap your name' }), h('div', { class: 'chips' }, open.map(n => h('button', { type: 'button', class: 'xchip', text: n, onclick: () => { f.value = n; paint(); } })))) : null,
+    f, h('span', { class: 'micro', text: 'Pick your ghost' }), grid,
+    h('button', { class: 'btn wide', text: 'That’s me', onclick: ok }), calBlock(false));
+  s.firstChild.classList.add('namesheet'); paint();
+  return new Promise(r => { s.onclosed = () => r(done); });
+}
+// nights this browser has seen locked, per host: "You & Emil have 2 nights on the shelf"
+function shelfLine() {
+  const sh = store.get('sl.shelf') || {}; if (P.locked_day && !P.cancelled) sh[P.id] = { h: (P.host_name || '').trim().toLowerCase(), d: P.locked_day }; store.set('sl.shelf', sh);
+  const k = (P.host_name || '').trim().toLowerCase(), n = Object.values(sh).filter(x => !k || x.h === k).length || 1;
+  return k ? `You & ${P.host_name.trim()} have ${n} ${n === 1 ? 'night' : 'nights'} on the shelf.` : `You have ${n} ${n === 1 ? 'night' : 'nights'} on the shelf.`;
+}
+const APP_URL = 'https://webspind.com/sayless/';
+// the keeper as the crew writes them in the plan (their answer's spelling), else with a capital first letter
+const keeperName = () => { const k = String(CREW.keeper).trim(), a = P.answers.find(x => isKeeper(x.name)); return a ? a.name.trim() : k.charAt(0).toUpperCase() + k.slice(1); };
+// "<Keeper> keeps your nights forever": one calm line with the gold clay crown (crew Plus)
+const keeperLine = inAlbum => h(inAlbum ? 'span' : 'p', { class: 'keeper' + (inAlbum ? ' in' : '') }, sticker('crown', CROWN_GOLD, 'kcrown'), h('span', { 'data-keeper': '', text: `${keeperName()} keeps your nights forever` }));
+const keepLines = () => h('div', { class: 'keep' },
+  h('p', {}, h('span', { text: shelfLine() }), ' ', h('a', { href: APP_URL, text: 'Keep yours in Say Less' })),
+  h('p', {}, h('a', { href: BASE, text: 'Start your own plan' })));
 
 /* ---------- the plan card ---------- */
 function lookOf(p) {
@@ -393,7 +516,7 @@ function renderCreate() {
       const r = await rpc('sl_create', { p: body }).catch(e => { if (/bad look/.test(e.message) && OLD[body.look.kind]) { body.look.kind = OLD[body.look.kind]; return rpc('sl_create', { p: body }); } throw e; });
       store.set('sl.h.' + r.id, r.host_key);
       const mine = store.get('sl.mine') || []; mine.unshift({ id: r.id, t: body.title, at: Date.now(), obj: KINDS[body.look.kind] ? KINDS[body.look.kind].obj : null, col: body.look.color }); store.set('sl.mine', mine.slice(0, 30));
-      const link = friendLink(r.id); const copied = await copy(link);
+      const link = shareLink(r.id); const copied = await copy(link);
       const card = $('.stage .card'); const tk = cardEl(cPlan(), { stub: copied ? 'Link copied' : 'Link ready' }); card.replaceWith(tk); tk.classList.add('ticket'); confetti(tk);
       setTimeout(() => { Object.assign(C, { step: 0, title: '', subtitle: '', kind: null, color: null, photo: null, preset: null, kindManual: false, ideasOpen: false, days: new Set(), time: '', timeOn: false, by: undefined, optsOn: false, opts: [], namesOpen: false, names: [], busy: false }); go(`?p=${r.id}&v=share`); }, RM ? 300 : 1500);
     } catch (e) { C.busy = false; btn.disabled = false; btn.textContent = 'Make the link'; toast(e.message); }
@@ -452,7 +575,7 @@ async function renderPlan(id, view) {
   const app = $('#app');
   if (!P || P.id !== id) {
     app.replaceChildren(bar(false), h('div', { class: 'center' }, h('p', { class: 'meta', text: 'Loading the plan...' })));
-    try { P = await loadPlan(id); } catch (e) {
+    try { const [p, c] = await Promise.all([loadPlan(id), loadCrew(id)]); P = p; CREW = c; } catch (e) {
       app.replaceChildren(bar(false), h('div', { class: 'center' }, h('div', { class: 'stack' }, h('h1', { text: e.message === 'nf' ? 'This plan is gone' : 'Could not load the plan' }), h('p', { class: 'lead', text: e.message === 'nf' ? 'The link may be mistyped.' : e.message }), h('a', { class: 'btn', href: BASE, text: 'Make your own plan' }))));
       return;
     }
@@ -463,7 +586,7 @@ async function renderPlan(id, view) {
   if (P.locked_day && view !== 'share') view = 'locked';
   VIEW = view;
   const el = view === 'share' ? viewShare(host) : view === 'answer' ? viewAnswer() : view === 'locked' ? viewLocked(host) : viewWait(host);
-  app.replaceChildren(el); scrollTo(0, 0);
+  document.body.classList.add('guest'); app.replaceChildren(el); scrollTo(0, 0);
   titleCount();
   startPoll(id);
 }
@@ -496,7 +619,7 @@ document.addEventListener('visibilitychange', () => { if (!document.hidden && P 
 
 /* ---------- share ---------- */
 function viewShare(host) {
-  const link = friendLink(P.id), hk = hostKey(P.id);
+  const link = shareLink(P.id), hk = hostKey(P.id);
   const invite = `${P.title}${P.subtitle ? ': ' + P.subtitle : ''}\nWhich of these work? ${span(P.days)}. Tap your name and answer, takes ten seconds:\n${link}`;
   const c1 = h('button', { class: 'btn', text: 'Copy link', onclick: e => copy(link, e.currentTarget) });
   const hostLink = hk ? `${link}#h=${hk}` : '';
@@ -527,104 +650,102 @@ function viewAnswer() {
     else { const sh = sheet(`Continue as ${a.name}?`, h('p', { class: 'meta', text: `This edit link changes ${a.name}'s answer. Only continue if that is you.` }),
       h('button', { class: 'btn wide', text: `Yes, I'm ${a.name}`, onclick: () => { store.set('sl.a.' + P.id, { answer: a.id, key: pe.key, name: a.name }); sh.close(); renderPlan(P.id, 'answer'); } }),
       h('button', { class: 'btn out wide', text: 'No', onclick: () => sh.close() })); } }
-  const st = stats(P);
+  // Open the link = the event, straight away (30/11). The name is asked after the first tap, and a known name is never asked again.
   const A = { name: mine ? mine.name : null, votes: {}, picks: [] };
   if (mine) { const a = P.answers.find(x => x.id === mine.answer); if (a) { A.votes = { ...a.days }; A.picks = a.picks.slice(); A.name = a.name; } }
-  const main = h('section', { class: 'main' });
-  const sideCard = cardEl(P); tilt(sideCard);
-  const from = P.host_name ? `From ${P.host_name}. ` : '';
-  const by = P.answer_by ? `Answer by ${longd(P.answer_by)}.` : '';
-  const root = h('div', {}, bar(false, mine || hostKey(P.id) ? h('button', { class: 'link', text: 'See the board', onclick: () => go(`?p=${P.id}&v=wait`) }) : null),
-    h('main', { class: 'cols' }, h('aside', { class: 'side' }, sideCard, h('p', { class: 'meta', text: `${from}${by}`.trim() || null }), h('p', { class: 'meta', text: `${st.answered} answered. No app, no account. Takes ten seconds.` })), main));
-  const who = () => {
-    const taken = new Set(P.answers.map(a => a.name.trim().toLowerCase()));
-    const names = [...new Set([...(P.names || []), ...P.answers.map(a => a.name)])];
-    const join = h('input', { class: 'field', maxLength: 40, placeholder: 'Not on the list? Your name', 'aria-label': 'Your name', autocomplete: 'given-name', onkeydown: e => { if (e.key === 'Enter') joinGo(); } });
-    const me0 = store.get('sl.me'), meHit = me0 && names.find(n => n.trim().toLowerCase() === String(me0).trim().toLowerCase() && !taken.has(n.trim().toLowerCase()));
-    if (me0 && !meHit && !join.value) join.value = me0;
-    const joinGo = () => { const v = join.value.trim(); if (!v) return join.focus(); if (taken.has(v.toLowerCase())) { toast(`${v} already answered. Add a last letter, like ${v} B.`); return; } A.name = v; vote(); };
-    main.replaceChildren(...[h('h1', { text: 'Who are you?', tabindex: '-1' }), meHit ? h('button', { class: 'btn wide', text: `Answer as ${meHit}`, onclick: () => { A.name = meHit; vote(); } }) : null,
-      names.length ? h('div', { class: 'who' }, names.map(n => { const done = taken.has(n.trim().toLowerCase()); return h('button', { class: 'tile' + (done ? ' done' : ''), 'aria-disabled': done ? 'true' : null, onclick: () => { if (done) return toast(`${n} answered already. To change it, open ${n}'s edit link.`); A.name = n; vote(); } }, face(n), h('b', { text: n }), h('span', { class: 'meta', text: done ? '✓ Answered' : 'Tap to answer' })); })) : h('p', { class: 'lead', text: 'Write your name and tap the days you are free.' }),
-      h('div', { class: 'opt' }, join, h('button', { class: 'btn', text: 'Join', onclick: joinGo }))].filter(Boolean));
+  const me0 = store.get('sl.me');
+  if (!A.name && me0 && !P.answers.some(a => a.name.trim().toLowerCase() === String(me0).trim().toLowerCase())) A.name = String(me0);
+  const host = (P.host_name || '').trim();
+  const inFaces = P.answers.slice(0, 7).map(a => face(a.name));
+  const stage = stageEl({ kicker: host ? `From ${host}` : null, title: (P.title || 'Untitled').trim(), sub: P.subtitle,
+    foot: h('div', { class: 'gin' }, inFaces.length ? h('div', { class: 'faces' }, inFaces) : null,
+      h('span', { text: P.answers.length ? `${P.answers.length} answered so far` : 'Be the first to answer' }),
+      P.answer_by ? h('span', { class: 'gby', text: `Answer by ${longd(P.answer_by)}` }) : null) });
+  const idbar = h('div', { class: 'idbar' });
+  const body = h('div', { class: 'gbody' });
+  const root = h('div', { class: 'gpage' }, bar(true, mine || hostKey(P.id) ? h('button', { class: 'link', text: 'See the board', onclick: () => go(`?p=${P.id}&v=wait`) }) : null), stage, body);
+  const drawId = () => {
+    idbar.hidden = !A.name; if (!A.name) return;
+    idbar.replaceChildren(face(A.name), h('span', { class: 'grow' }, mine ? 'Welcome back, ' : 'Answering as ', h('b', { text: A.name })),
+      h('button', { class: 'link', text: mine ? `Not ${A.name}? Switch` : 'Change', onclick: () => { if (!mine) return askName(true);
+        const s = sheet('Switch name?', h('p', { class: 'meta', text: `You can only change ${A.name}'s answer from this browser or ${A.name}'s edit link. Copy it first if it is yours.` }),
+          h('button', { class: 'btn out wide', text: 'Copy the edit link', onclick: e => copy(editLink(P.id, mine), e.currentTarget) }),
+          h('button', { class: 'btn wide', text: 'Switch name', onclick: () => { s.close(); try { localStorage.removeItem('sl.a.' + P.id); localStorage.removeItem('sl.me'); } catch (e) {} renderPlan(P.id, 'answer'); } })); } }));
   };
-  const vote = () => {
-    // Friends tap the days they are free in a calendar of the host's period. Tap once: free. Twice: maybe. Three times: clear.
-    // Drag across days to mark (or clear) many at once. Days left empty are saved as "no".
-    const inPlan = new Set(P.days), t0 = today();
-    const othersYes = d => P.answers.filter(a => a.days[d] === 'yes' && (!mine || a.id !== mine.answer));
-    const first = pd(P.days[0]), last = pd(P.days[P.days.length - 1]);
-    const wrap = h('div', { class: 'months ans' });
-    for (let m = new Date(first.getFullYear(), first.getMonth(), 1); m <= last; m = new Date(m.getFullYear(), m.getMonth() + 1, 1)) {
-      const g = h('div', { class: 'mgrid', role: 'group', 'aria-label': `${MON[m.getMonth()]} ${m.getFullYear()}` });
-      WDX().forEach(w => g.append(h('span', { class: 'micro wd', text: w, 'data-no-tr': '' })));
-      // only the weeks that hold a day of the span, like the old wall calendar
-      const lead = (m.getDay() + 6) % 7, mdays = [];
-      for (let i = 0; i < lead; i++) mdays.push(null);
-      for (let d = new Date(m); d.getMonth() === m.getMonth(); d = add(d, 1)) mdays.push(new Date(d));
-      const weeks = []; for (let i = 0; i < mdays.length; i += 7) weeks.push(mdays.slice(i, i + 7));
-      for (const wk of weeks) {
-        if (!wk.some(d => d && inPlan.has(iso(d)))) continue;
-        for (const d of wk) { if (!d) { g.append(h('span', { class: 'd blank' })); continue; }
+  let asked = false;
+  const askName = async force => { if (asked && !force) return false; asked = true; const ok = await nameSheet(A.name, n => { A.name = n; drawId(); }); return ok; };
+
+  // the day tiles: tap once = free, twice = if I have to, a third time = off; drag to paint many
+  const inPlan = new Set(P.days), t0 = today();
+  const othersYes = d => P.answers.filter(a => a.days[d] === 'yes' && (!mine || a.id !== mine.answer));
+  const first = pd(P.days[0]), last = pd(P.days[P.days.length - 1]);
+  const wrap = h('div', { class: 'months ans' });
+  for (let m = new Date(first.getFullYear(), first.getMonth(), 1); m <= last; m = new Date(m.getFullYear(), m.getMonth() + 1, 1)) {
+    const g = h('div', { class: 'mgrid', role: 'group', 'aria-label': `${MON[m.getMonth()]} ${m.getFullYear()}` });
+    WDX().forEach(w => g.append(h('span', { class: 'micro wd', text: w, 'data-no-tr': '' })));
+    // only the weeks that hold a day of the span, like the old wall calendar
+    const lead = (m.getDay() + 6) % 7, mdays = [];
+    for (let i = 0; i < lead; i++) mdays.push(null);
+    for (let d = new Date(m); d.getMonth() === m.getMonth(); d = add(d, 1)) mdays.push(new Date(d));
+    const weeks = []; for (let i = 0; i < mdays.length; i += 7) weeks.push(mdays.slice(i, i + 7));
+    for (const wk of weeks) {
+      if (!wk.some(d => d && inPlan.has(iso(d)))) continue;
+      for (const d of wk) { if (!d) { g.append(h('span', { class: 'd blank' })); continue; }
         const s = iso(d), ok = inPlan.has(s) && d >= add(t0, -1), ys = ok ? othersYes(s) : [], n = ys.length;
         g.append(h('button', { class: 'd', 'data-d': ok ? s : null, disabled: !ok, 'aria-label': longd(s) + (n ? `, ${n} others can` : ''), title: n ? ys.map(a => a.name).join(', ') + ' can' : null },
           h('span', { class: 'dn', text: String(d.getDate()) }), n ? h('span', { class: 'fr' }, ys.slice(0, 3).map(a => face(a.name)), n > 3 ? h('b', { text: '+' + (n - 3) }) : null) : null));
-        }
       }
-      if (!g.querySelector('.d:not(.blank)')) continue;
-      wrap.append(h('div', { class: 'month' }, h('h3', { text: `${MON[m.getMonth()]} ${m.getFullYear()}` }), g));
     }
-    const cells = () => $$('.d[data-d]', wrap);
-    const paintCell = b => { const v = A.votes[b.dataset.d]; b.classList.toggle('on', v === 'yes'); b.classList.toggle('mb', v === 'maybe'); b.setAttribute('aria-pressed', v === 'yes' ? 'true' : v === 'maybe' ? 'mixed' : 'false'); };
-    const setV = (d, v) => { if (v) A.votes[d] = v; else A.votes[d] = undefined; const b = $(`.d[data-d="${d}"]`, wrap); if (b) paintCell(b); upd(); };
-    const cycle = d => { const v = A.votes[d]; setV(d, v === 'yes' ? 'maybe' : v === 'maybe' ? null : 'yes'); };
-    // pointer: a plain tap cycles, a drag paints
-    let start = null, mode = null, moved = false;
-    const at = e => { const el = document.elementFromPoint(e.clientX, e.clientY); return el && el.closest ? el.closest('.d[data-d]') : null; };
-    wrap.addEventListener('pointerdown', e => { const b = at(e); if (!b) return; e.preventDefault(); start = b; moved = false; mode = A.votes[b.dataset.d] ? null : 'yes'; if (e.pointerType !== 'mouse') wrap.setPointerCapture(e.pointerId); });
-    wrap.addEventListener('pointermove', e => { if (!start) return; const b = at(e); if (!b || (b === start && !moved)) return; if (!moved) { moved = true; setV(start.dataset.d, mode); } if ((A.votes[b.dataset.d] || null) !== mode) { setV(b.dataset.d, mode); buzz(); popDay(b); } });
-    const end = () => { if (start && !moved) { cycle(start.dataset.d); buzz(); popDay(start); start.focus({ preventScroll: true }); } start = null; };
-    wrap.addEventListener('pointerup', end); wrap.addEventListener('pointercancel', () => { start = null; });
-    wrap.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.d[data-d]'); if (b && e.detail === 0) cycle(b.dataset.d); }); // keyboard Enter/Space
-    const cnt = h('span', { class: 'meta tab' });
-    const save = h('button', { class: 'btn', text: mine ? 'Save changes' : 'Save my answer', onclick: () => send() });
-    const upd = () => { const y = P.days.filter(d => A.votes[d] === 'yes').length, m = P.days.filter(d => A.votes[d] === 'maybe').length; cnt.textContent = y || m ? `${y} free${m ? `, ${m} if I have to` : ''}` : 'Tap the days you are free'; };
-    const picks = P.options && P.options.length ? h('div', { class: 'stack' }, h('h2', { text: 'What should we do?' }), h('p', { class: 'meta', text: 'Pick as many as you like.' }),
-      h('div', { class: 'picks' }, P.options.map((o, i) => h('button', { class: 'tile' + (A.picks.includes(i) ? ' on' : ''), 'aria-pressed': String(A.picks.includes(i)), text: o, onclick: e => { const k = A.picks.indexOf(i); if (k < 0) A.picks.push(i); else A.picks.splice(k, 1); e.currentTarget.classList.toggle('on', k < 0); e.currentTarget.setAttribute('aria-pressed', String(k < 0)); } })))) : null;
-    const legend = h('div', { class: 'legend' }, h('span', {}, h('i', { class: 'd on' }), 'Free'), h('span', {}, h('i', { class: 'd mb' }), 'If I have to (tap twice)'), h('span', {}, face('A'), 'Friends who can'));
-    main.replaceChildren(
-      h('div', { class: 'idbar' }, face(A.name), h('span', { class: 'grow' }, mine ? 'Welcome back, ' : 'Answering as ', h('b', { text: A.name }), mine ? '. Change your answers?' : ''),
-        h('button', { class: 'link', text: mine ? `Not ${A.name}? Switch` : 'Switch', onclick: () => { if (!mine) return who();
-          const s = sheet('Switch name?', h('p', { class: 'meta', text: `You can only change ${A.name}'s answer from this browser or ${A.name}'s edit link. Copy it first if it is yours.` }),
-            h('button', { class: 'btn out wide', text: 'Copy the edit link', onclick: e => copy(editLink(P.id, mine), e.currentTarget) }),
-            h('button', { class: 'btn wide', text: 'Switch name', onclick: () => { s.close(); try { localStorage.removeItem('sl.a.' + P.id); } catch (e) {} renderPlan(P.id, 'answer'); } })); } })),
-      h('div', {}, h('h1', { text: 'When are you free?' }), h('p', { class: 'lead', text: 'Tap the days you can. Tap twice for “if I have to”. Drag to mark many.' }), h('p', { class: 'meta hide-phone', text: 'Keys: arrows to move, Y free, M maybe, N clear.' }), tzNote()),
-      wrap, legend, picks,
-      h('div', { class: 'foot', style: { padding: '18px 0', margin: '0' } }, cnt, h('button', { class: 'link', text: "Can't make any", onclick: () => { const prev = { ...A.votes }, had = P.days.some(d => prev[d]); P.days.forEach(d => { A.votes[d] = undefined; }); cells().forEach(paintCell); upd();
-          if (!had) return send(true);
-          toast('All days cleared.', { label: 'Undo', run: () => { Object.assign(A.votes, prev); cells().forEach(paintCell); upd(); } }); setTimeout(() => { if (!P.days.some(d => A.votes[d])) send(true); }, 6000); } }), h('span', { class: 'sp' }), save));
-    $('.idbar .grow', main).style.flex = '1';
-    cells().forEach(paintCell); upd();
-    // keyboard: move by day or week across the plan's days
-    const near = (d, step) => { let x = pd(d); for (let i = 0; i < 70; i++) { x = add(x, step); if (x > last || x < first) return null; const b = $(`.d[data-d="${iso(x)}"]`, wrap); if (b) return b; } return null; };
-    wrap.addEventListener('keydown', e => {
-      const b = e.target.closest && e.target.closest('.d[data-d]'); if (!b) return;
-      const k = e.key.toLowerCase(), mv = { arrowright: 1, arrowleft: -1, arrowdown: 7, arrowup: -7 }[k];
-      if (mv) { e.preventDefault(); const nb = near(b.dataset.d, mv) || (Math.abs(mv) === 7 ? near(b.dataset.d, Math.sign(mv)) : null); if (nb) nb.focus(); }
-      else if (k === 'y' || k === 'm' || k === 'n' || k === 'backspace' || k === 'delete') { e.preventDefault(); setV(b.dataset.d, { y: 'yes', m: 'maybe' }[k] || null); }
-    });
-    main.onkeydown = e => { if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') { e.preventDefault(); send(); } };
-    async function send(none) {
-      if (!none && !P.days.some(d => A.votes[d])) { toast("Tap the days you're free, or press Can't make any."); return; }
-      const out = {}; P.days.forEach(d => { out[d] = A.votes[d] || 'no'; });
-      save.disabled = true; save.textContent = 'Saving...';
-      try {
-        const r = await rpc('sl_answer', { p_id: P.id, p_name: A.name, p_days: out, p_picks: A.picks, p_answer: mine ? mine.answer : null, p_key: mine ? mine.key : null });
-        store.set('sl.a.' + P.id, { answer: r.answer, key: r.key, name: A.name }); store.set('sl.me', A.name);
-        P = await loadPlan(P.id); JUST = true; go(`?p=${P.id}&v=wait`, true);
-      } catch (e) { save.disabled = false; save.textContent = 'Try again'; toast(e.message === 'plan is locked' ? 'The host just locked the date.' : e.message); }
-    }
-  };
-  if (A.name) vote(); else who();
+    if (!g.querySelector('.d:not(.blank)')) continue;
+    wrap.append(h('div', { class: 'month' }, h('h3', { text: `${MON[m.getMonth()]} ${m.getFullYear()}` }), g));
+  }
+  const cells = () => $$('.d[data-d]', wrap);
+  const paintCell = b => { const v = A.votes[b.dataset.d]; b.classList.toggle('on', v === 'yes'); b.classList.toggle('mb', v === 'maybe'); b.setAttribute('aria-pressed', v === 'yes' ? 'true' : v === 'maybe' ? 'mixed' : 'false'); };
+  const setV = (d, v) => { if (v) A.votes[d] = v; else A.votes[d] = undefined; const b = $(`.d[data-d="${d}"]`, wrap); if (b) paintCell(b); upd(); };
+  const cycle = d => { const v = A.votes[d]; setV(d, v === 'yes' ? 'maybe' : v === 'maybe' ? null : 'yes'); };
+  const afterTap = () => { if (!A.name) askName(); };
+  let start = null, mode = null, moved = false;
+  const at = e => { const el = document.elementFromPoint(e.clientX, e.clientY); return el && el.closest ? el.closest('.d[data-d]') : null; };
+  wrap.addEventListener('pointerdown', e => { const b = at(e); if (!b) return; e.preventDefault(); start = b; moved = false; mode = A.votes[b.dataset.d] ? null : 'yes'; b.classList.add('down'); if (e.pointerType !== 'mouse') wrap.setPointerCapture(e.pointerId); });
+  wrap.addEventListener('pointermove', e => { if (!start) return; const b = at(e); if (!b || (b === start && !moved)) return; if (!moved) { moved = true; start.classList.remove('down'); setV(start.dataset.d, mode); } if ((A.votes[b.dataset.d] || null) !== mode) { setV(b.dataset.d, mode); buzz(); popDay(b); } });
+  const end = () => { if (start) start.classList.remove('down'); if (start && !moved) { cycle(start.dataset.d); buzz(); popDay(start); start.focus({ preventScroll: true }); } const was = start; start = null; if (was) setTimeout(afterTap, 220); };
+  wrap.addEventListener('pointerup', end); wrap.addEventListener('pointercancel', () => { if (start) start.classList.remove('down'); start = null; });
+  wrap.addEventListener('click', e => { const b = e.target.closest && e.target.closest('.d[data-d]'); if (b && e.detail === 0) { cycle(b.dataset.d); afterTap(); } }); // keyboard Enter/Space
+  const cnt = h('span', { class: 'cnt tab' });
+  const save = h('button', { class: 'btn', text: mine ? 'Save changes' : 'Save my answer', onclick: () => send() });
+  const upd = () => { const y = P.days.filter(d => A.votes[d] === 'yes').length, m = P.days.filter(d => A.votes[d] === 'maybe').length; cnt.textContent = y || m ? `${y} free${m ? `, ${m} if I have to` : ''}` : 'Tap the days you are free'; };
+  const picks = P.options && P.options.length ? h('section', { class: 'gcard' }, h('h2', { text: 'What should we do?' }), h('p', { class: 'lead sm', text: 'Pick as many as you like.' }),
+    h('div', { class: 'picks' }, P.options.map((o, i) => h('button', { class: 'tile' + (A.picks.includes(i) ? ' on' : ''), 'aria-pressed': String(A.picks.includes(i)), text: o, onclick: e => { const k = A.picks.indexOf(i); if (k < 0) A.picks.push(i); else A.picks.splice(k, 1); e.currentTarget.classList.toggle('on', k < 0); e.currentTarget.setAttribute('aria-pressed', String(k < 0)); buzz(); } })))) : null;
+  const rule = h('div', { class: 'taprule' }, h('span', {}, h('i', { class: 'd on' }), h('small', { text: 'Once: free' })), h('span', {}, h('i', { class: 'd mb' }), h('small', { text: 'Twice: if I have to' })), h('span', {}, h('i', { class: 'd' }), h('small', { text: 'Three times: off' })));
+  const ask = h('section', { class: 'gcard ask' },
+    h('h2', { text: 'When are you free?' }),
+    h('p', { class: 'lead sm', text: `${host || 'The host'} picked ${P.days.length} ${P.days.length === 1 ? 'day' : 'days'}. Tap the ones you can.` }),
+    rule, wrap, h('p', { class: 'meta hide-phone', text: 'Keys: arrows to move, Y free, M maybe, N clear.' }), tzNote());
+  const foot = h('div', { class: 'foot gfoot' }, h('span', { class: 'grow' }, cnt, h('button', { class: 'link', text: "Can't make any", onclick: () => { const prev = { ...A.votes }, had = P.days.some(d => prev[d]); P.days.forEach(d => { A.votes[d] = undefined; }); cells().forEach(paintCell); upd();
+      if (!had) return send(true);
+      toast('All days cleared.', { label: 'Undo', run: () => { Object.assign(A.votes, prev); cells().forEach(paintCell); upd(); } }); setTimeout(() => { if (!P.days.some(d => A.votes[d])) send(true); }, 6000); } })), save);
+  body.append(...[idbar, ask, picks, foot].filter(Boolean));
+  drawId(); cells().forEach(paintCell); upd();
+  // keyboard: move by day or week across the plan's days
+  const near = (d, step) => { let x = pd(d); for (let i = 0; i < 70; i++) { x = add(x, step); if (x > last || x < first) return null; const b = $(`.d[data-d="${iso(x)}"]`, wrap); if (b) return b; } return null; };
+  wrap.addEventListener('keydown', e => {
+    const b = e.target.closest && e.target.closest('.d[data-d]'); if (!b) return;
+    const k = e.key.toLowerCase(), mv = { arrowright: 1, arrowleft: -1, arrowdown: 7, arrowup: -7 }[k];
+    if (mv) { e.preventDefault(); const nb = near(b.dataset.d, mv) || (Math.abs(mv) === 7 ? near(b.dataset.d, Math.sign(mv)) : null); if (nb) nb.focus(); }
+    else if (k === 'y' || k === 'm' || k === 'n' || k === 'backspace' || k === 'delete') { e.preventDefault(); setV(b.dataset.d, { y: 'yes', m: 'maybe' }[k] || null); afterTap(); }
+  });
+  body.onkeydown = e => { if ((e.metaKey || e.ctrlKey) && e.key === 'Enter') { e.preventDefault(); send(); } };
+  async function send(none) {
+    if (!none && !P.days.some(d => A.votes[d])) { toast("Tap the days you're free, or press Can't make any."); return; }
+    if (!A.name && !(await askName(true))) return;
+    const out = {}; P.days.forEach(d => { out[d] = A.votes[d] || 'no'; });
+    save.disabled = true; save.textContent = 'Saving...';
+    try {
+      const r = await rpc('sl_answer', { p_id: P.id, p_name: A.name, p_days: out, p_picks: A.picks, p_answer: mine ? mine.answer : null, p_key: mine ? mine.key : null });
+      store.set('sl.a.' + P.id, { answer: r.answer, key: r.key, name: A.name }); store.set('sl.me', A.name);
+      P = await loadPlan(P.id); JUST = true; go(`?p=${P.id}&v=wait`, true);
+    } catch (e) { save.disabled = false; save.textContent = 'Try again'; toast(e.message === 'plan is locked' ? 'The host just locked the date.' : e.message); }
+  }
   return root;
 }
 
@@ -648,31 +769,29 @@ function viewWait(host) {
   const st = stats(P), me = myAns(P.id);
   const since = sinceLine(st); saveSnap(st);
   WATCH = { lead: st.lead, ids: new Set(P.answers.map(a => a.id)) };
-  const L = lookOf(P);
   const headline = st.pending.length ? `${cap(word(st.answered))} in, ${word(st.pending.length)} to go` : st.answered ? `${cap(word(st.answered))} answered` : 'Waiting for answers';
   const dl = P.answer_by ? `They have until ${longd(P.answer_by)}. Then the leader is picked.` : host ? 'No deadline. You lock it when you are happy.' : 'The host locks it when everyone is in.';
-  const poster = h('div', { class: 'poster' }, h('div', {}, h('div', { class: 'meta', text: P.title }), h('h1', { id: 'headline', text: headline }), h('p', { class: 'meta', text: dl })),
-    L.kind !== 'letters' && L.kind !== 'photo' ? h('img', { src: `${BASE}a/${KINDS[L.kind].obj}.webp`, alt: '' }) : h('span', { class: 'brandmark', style: { font: '900 64px/1 var(--head)', color: '#fff' }, text: (P.title || 'S').trim().charAt(0).toUpperCase() }));
   const roster = h('div', { class: 'roster', id: 'roster' });
   const drawRoster = () => roster.replaceChildren(...P.answers.map(a => h('button', { class: 'person', 'data-n': a.name, onmouseenter: () => hl(a.name), onmouseleave: () => hl(null), onfocus: () => hl(a.name), onblur: () => hl(null) }, face(a.name), a.name)),
     ...stats(P).pending.map(n => h('button', { class: 'person', 'data-n': n, 'aria-label': `${n} has not answered. Poke them`, onclick: () => poke(n) }, h('span', { class: 'qface', text: '?' }), n)));
   drawRoster();
-  const nudgeText = () => { const s = stats(P); return `${s.pending.length ? listNames(s.pending) + ', ' : ''}${P.title}: which days work? Tap your name, takes ten seconds. ${friendLink(P.id)}`; };
+  const nudgeText = () => { const s = stats(P); return `${s.pending.length ? listNames(s.pending) + ', ' : ''}${P.title}: which days work? Tap your name, takes ten seconds. ${shareLink(P.id)}`; };
   const controls = host ? h('div', { class: 'stack' }, h('button', { class: 'btn wide', text: 'Nudge everyone', onclick: async e => { const b = e.currentTarget; if (navigator.share && matchMedia('(pointer: coarse)').matches) { try { await navigator.share({ text: nudgeText() }); return; } catch (er) { if (er.name === 'AbortError') return; } } copy(nudgeText(), b, 'Copied, paste it in the chat'); } }),
-    h('button', { class: 'btn out wide', text: 'Copy link', onclick: e => copy(friendLink(P.id), e.currentTarget) }),
+    h('button', { class: 'btn out wide', text: 'Copy link', onclick: e => copy(shareLink(P.id), e.currentTarget) }),
     h('div', { class: 'opt' }, h('button', { class: 'link', text: 'Share page', onclick: () => go(`?p=${P.id}&v=share`) }), h('span', { class: 'sp', style: { flex: 1 } }), h('button', { class: 'link', text: me ? 'Change my answer' : 'Add my own answer', onclick: () => go(`?p=${P.id}&v=answer`) })))
-    : h('div', { class: 'stack' }, h('button', { class: 'btn wide', text: me ? 'Change my answer' : 'Answer', onclick: () => go(`?p=${P.id}&v=answer`) }), h('button', { class: 'btn out wide', text: 'Copy link for the group', onclick: e => copy(friendLink(P.id), e.currentTarget) }));
+    : h('div', { class: 'stack' }, h('button', { class: 'btn wide', text: me ? 'Change my answer' : 'Answer', onclick: () => go(`?p=${P.id}&v=answer`) }), h('button', { class: 'btn out wide', text: 'Copy link for the group', onclick: e => copy(shareLink(P.id), e.currentTarget) }));
   const saved = JUST && !host; JUST = false;
   const main = h('section', { class: 'main' },
     saved ? h('div', { class: 'stack' }, h('div', { class: 'since' }, h('h3', { text: st.pending.length ? `You're in. Waiting on ${word(st.pending.length)} more.` : "You're in." }), h('p', { class: 'meta', text: 'Change your answer any time from this link. On another phone or computer, use your edit link.' }),
-      me ? h('button', { class: 'btn out sm', text: 'Copy my edit link', onclick: e => copy(editLink(P.id, me), e.currentTarget) }) : null), yourTurn()) : null,
+      me ? h('button', { class: 'btn out sm', text: 'Copy my edit link', onclick: e => copy(editLink(P.id, me), e.currentTarget) }) : null), h('div', { class: 'gcard' }, calBlock(false)), yourTurn()) : null,
     h('div', { class: 'bhead' }, h('h2', { text: 'Leading' }), h('span', { class: 'live', id: 'live', text: `Live, ${st.answered} answered` }), h('span', { class: 'sp' }),
       h('div', { class: 'tabs', role: 'tablist' }, [['rank', 'Ranked'], ['grid', 'Full grid']].map(([k, t]) => h('button', { class: BOARD_MODE === k ? 'on' : '', role: 'tab', 'aria-selected': String(BOARD_MODE === k), text: t, onclick: () => { BOARD_MODE = k; renderPlan(P.id, 'wait'); } })))),
     since || (me && !host && !saved) ? h('div', { class: 'since', id: 'since', text: [me && !host && !saved ? `Welcome back, ${me.name}.` : '', since || ''].join(' ').trim() }) : null,
     h('div', { id: 'boardwrap' }, BOARD_MODE === 'grid' ? gridTable() : boardEl(st, host)),
     P.options && P.options.length ? h('div', { class: 'stack', id: 'optres' }, optResults()) : null);
-  return h('div', {}, bar(false, host ? h('span', { class: 'micro', text: 'You are the host' }) : null),
-    h('main', { class: 'cols' }, h('aside', { class: 'side' }, poster, h('div', { class: 'box' }, h('span', { class: 'micro', text: 'Who is in' }), roster, controls)), main));
+  const stage = stageEl({ kicker: P.title, title: headline, sub: dl, nomark: true }); $('.gtitle', stage).id = 'headline';
+  return h('div', { class: 'gpage wait' }, bar(true, host ? h('span', { class: 'micro', text: 'You are the host' }) : null), stage,
+    h('main', { class: 'cols' }, h('aside', { class: 'side' }, h('div', { class: 'box' }, h('span', { class: 'micro', text: 'Who is in' }), roster, controls)), main));
 }
 function boardEl(st, host) {
   if (!st.answered) return h('div', { class: 'empty' }, h('h3', { text: 'No answers yet' }), h('p', { class: 'meta', text: 'Send the link to the group. The nights line up here as people answer.' }));
@@ -710,12 +829,12 @@ function hlRow(r) { const yes = new Set(r.y.map(a => a.name)); $$('.person').for
 function poke(n) {
   const lines = ROAST.map(f => f(n)); let k = Math.floor(Math.random() * lines.length);
   const q = h('p', { class: 'quote', 'aria-live': 'polite', text: lines[k] });
-  sheet(`Poke ${n}`, q, h('button', { class: 'btn', text: 'Copy for the group chat', onclick: e => copy(`${q.textContent} ${friendLink(P.id)}`, e.currentTarget) }), h('button', { class: 'link', text: 'Another one', onclick: () => { k = (k + 1) % lines.length; q.textContent = lines[k]; } }));
+  sheet(`Poke ${n}`, q, h('button', { class: 'btn', text: 'Copy for the group chat', onclick: e => copy(`${q.textContent} ${shareLink(P.id)}`, e.currentTarget) }), h('button', { class: 'link', text: 'Another one', onclick: () => { k = (k + 1) % lines.length; q.textContent = lines[k]; } }));
 }
 function lockAsk(d) {
   const st = stats(P), r = st.rows.find(x => x.d === d);
   const s = sheet(`Lock ${longd(d)}?`, h('p', { class: 'lead', text: `${r.y.length} yes${r.m.length ? `, ${r.m.length} maybe` : ''}. Everyone with the link sees the date. You can unlock it again.` }),
-    h('button', { class: 'btn', text: 'Lock it', onclick: async e => { e.currentTarget.disabled = true; try { P = await rpc('sl_host', { p_id: P.id, p_key: hostKey(P.id), p: { locked_day: d } }).then(fix); s.close(); renderPlan(P.id, 'locked'); setTimeout(() => confetti($('.locked')), 300); } catch (er) { toast(er.message); e.currentTarget.disabled = false; } } }),
+    h('button', { class: 'btn', text: 'Lock it', onclick: async e => { e.currentTarget.disabled = true; try { P = await rpc('sl_host', { p_id: P.id, p_key: hostKey(P.id), p: { locked_day: d } }).then(fix); s.close(); renderPlan(P.id, 'locked'); } catch (er) { toast(er.message); e.currentTarget.disabled = false; } } }),
     h('button', { class: 'link', text: 'Not yet', onclick: () => s.close() }));
 }
 const fix = p => { p.answers = (p.answers || []).map(a => ({ ...a, days: a.days || {}, picks: Array.isArray(a.picks) ? a.picks : [] })); return p; };
@@ -741,34 +860,235 @@ function updateWait(old) {
 
 /* ---------- locked ---------- */
 function viewLocked(host) {
-  const d = P.locked_day, dd = pd(d), L = lookOf(P), A = P.answers;
+  const d = P.locked_day, dd = pd(d), A = P.answers;
   const yes = A.filter(a => a.days[d] === 'yes'), maybe = A.filter(a => a.days[d] === 'maybe');
   const n = diff(today(), dd), cd = n === 0 ? 'Tonight' : n === 1 ? 'Tomorrow' : n > 1 ? `${n} days to go` : 'That was a good one';
+  // the stage (30/11): the app's locked header. Weekday and month big, the day in clay digits, stickers for the moment
+  const L = lookOf(P), obj = L.kind !== 'letters' && L.kind !== 'photo' ? KINDS[L.kind].obj : null;
   const digits = h('div', { class: 'digits', 'aria-hidden': 'true' }, String(dd.getDate()).split('').map(x => h('img', { src: `${BASE}a/d_${x}.webp`, alt: '' })));
-  const card = h('div', { class: 'locked' },
-    h('div', {}, h('div', { class: 'meta', text: P.title }), h('h2', { class: 'tab', text: cd })),
-    h('div', { class: 'lockup' }, L.kind !== 'letters' && L.kind !== 'photo' ? h('img', { class: 'obj', src: `${BASE}a/${KINDS[L.kind].obj}.webp`, alt: '' }) : h('span'), digits),
-    h('div', { class: 'mon' }, WDL[dd.getDay()], h('br'), MON[dd.getMonth()]),
-    h('span', { class: 'vh', text: `${longd(d)} ${dd.getFullYear()}` }),
-    h('div', { class: 'stack' }, h('div', { class: 'faces' }, yes.slice(0, 10).map(a => face(a.name))),
-      h('div', { class: 'acts' }, h('button', { class: 'btn white', text: 'Add to calendar', onclick: calMenu }), h('button', { class: 'btn white', text: 'Download card', onclick: e => png(e.currentTarget) }))));
-  const opt = P.options && P.options.length && A.length ? (() => { const c = P.options.map((o, i) => ({ o, k: A.filter(a => a.picks.includes(i)).length })).sort((a, b) => b.k - a.k)[0]; return c.k ? h('div', { class: 'row' }, h('span', { class: 'grow' }, h('h3', { text: c.o }), h('span', { class: 'meta', text: `${c.k} of ${A.length} picked it` }))) : null; })() : null;
-  const main = h('section', { class: 'main' },
-    h('div', {}, h('h1', { text: `${WDL[dd.getDay()]} it is.` }), h('p', { class: 'lead', text: `${longd(d)}${P.start_time ? ', ' + P.start_time : ''}. ${yes.length} yes${maybe.length ? `, ${maybe.length} maybe` : ''}.` })),
-    opt,
-    h('div', { class: 'box' }, h('h2', { text: "Who's in" }), yes.length || maybe.length ? h('div', { class: 'roster' }, yes.map(a => h('span', { class: 'person' }, face(a.name), a.name)), maybe.map(a => h('span', { class: 'person' }, face(a.name), `${a.name} (maybe)`))) : h('p', { class: 'meta', text: 'Nobody said yes to this day yet.' })),
-    h('div', { class: 'opt' }, h('button', { class: 'btn out', text: 'Copy plan text', onclick: e => copy(`${P.title}: ${longd(d)}${P.start_time ? ' at ' + P.start_time : ''}. ${friendLink(P.id)}`, e.currentTarget) }),
-      host ? h('button', { class: 'link', style: { marginLeft: '16px' }, text: 'Unlock the date', onclick: async () => { const was = P.locked_day; try { P = fix(await rpc('sl_host', { p_id: P.id, p_key: hostKey(P.id), p: { locked_day: '' } })); renderPlan(P.id, 'wait');
-        toast('Date unlocked. Friends can vote again.', { label: 'Undo', run: async () => { try { P = fix(await rpc('sl_host', { p_id: P.id, p_key: hostKey(P.id), p: { locked_day: was } })); renderPlan(P.id); } catch (e) { toast(e.message); } } }); } catch (e) { toast(e.message); } } }) : null));
-  if (!host) main.append(yourTurn());
-  return h('div', {}, bar(false, host ? h('span', { class: 'micro', text: 'You are the host' }) : null), h('main', { class: 'cols wide' }, h('aside', { class: 'side' }, card), main));
+  const stage = h('header', { class: 'gstage lk' + (L.kind === 'photo' ? ' photo' : ''), style: L.kind === 'photo' ? { backgroundImage: `linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.55)), url("${L.photo}")` } : null },
+    // a crew's own clay mark replaces the moment's stickers: the crew's sign on every night it has
+    ...(crewOn() && CREW.mark ? [sticker(CREW.mark, '#FFFFFF', 's1'), sticker(CREW.mark, crewAcc(), 's2'), sticker(CREW.mark, '#FFFFFF', 's4')]
+      : [sticker('star', '#FFFFFF', 's1'), sticker('ring', '#FFD23F', 's2'), sticker('squiggle', '#FFD23F', 's3'), sticker('sparkle', '#FFFFFF', 's4')]),
+    h('div', { class: 'gst-in' },
+      crewOn() && CREW.name ? h('p', { class: 'gkick crewname' }, h('span', { 'data-no-tr': '', text: CREW.name }), h('span', { class: 'gkick2' }, obj ? h('img', { src: `${BASE}a/${obj}.webp`, alt: '' }) : null, h('span', { text: P.title })))
+        : h('p', { class: 'gkick' }, obj ? h('img', { src: `${BASE}a/${obj}.webp`, alt: '' }) : null, h('span', { text: P.title })),
+      h('div', { class: 'lkrow' }, h('h1', { class: 'gtitle lkwhen' + (crewOn() && CREW.mark ? ' marked' : '') }, h('span', { text: WDL[dd.getDay()] }), h('span', {}, h('span', { text: MON[dd.getMonth()] }), crewMark('t'))), digits),
+      h('span', { class: 'vh', text: `${longd(d)} ${dd.getFullYear()}` }),
+      h('div', { class: 'lkfoot' }, h('b', { class: 'lkcd', text: P.start_time ? `${cd}, ${P.start_time}` : cd }), h('div', { class: 'faces' }, yes.slice(0, 6).map(a => face(a.name))))));
+  // the pick (an option friends voted on) is the place: directions go there
+  const win = P.options && P.options.length && A.length ? P.options.map((o, i) => ({ o, k: A.filter(a => a.picks.includes(i)).length })).sort((a, b) => b.k - a.k)[0] : null;
+  const place = win && win.k ? win.o : null;
+  const maps = q => (/iPhone|iPad|Macintosh/.test(navigator.userAgent) ? 'https://maps.apple.com/?q=' : 'https://www.google.com/maps/search/?api=1&query=') + encodeURIComponent(q);
+  const chip = (icon, label, a) => h(a.href ? 'a' : 'button', { class: 'chipbtn', ...a }, svgIcon(icon), h('span', { text: label }));
+  const body = h('div', { class: 'gbody' },
+    crewKept() ? keeperLine() : null,
+    h('section', { class: 'gcard' }, calBlock(true),
+      h('div', { class: 'chiprow' }, place ? chip(I_PIN, 'Directions', { href: maps(place), target: '_blank', rel: 'noopener noreferrer' }) : null,
+        chip(I_CAL, 'Other calendars', { onclick: calMenu }), chip(I_ARROW, 'Download card', { onclick: e => png(e.currentTarget) }))),
+    place ? h('section', { class: 'gcard row2' }, h('span', { class: 'micro', text: 'The pick' }), h('h3', { text: place }), h('span', { class: 'meta', text: `${win.k} of ${A.length} picked it` })) : null,
+    h('section', { class: 'gcard' }, h('h2', { text: "Who's in" }), yes.length || maybe.length ? h('div', { class: 'roster' }, yes.map(a => h('span', { class: 'person' }, face(a.name), a.name)), maybe.map(a => h('span', { class: 'person' }, face(a.name), `${a.name} (maybe)`))) : h('p', { class: 'meta', text: 'Nobody said yes to this day yet.' }),
+      h('div', { class: 'opt' }, h('button', { class: 'btn out sm', text: 'Copy plan text', onclick: e => copy(`${P.title}: ${longd(d)}${P.start_time ? ' at ' + P.start_time : ''}. ${shareLink(P.id)}`, e.currentTarget) }),
+        host ? h('button', { class: 'link', style: { marginLeft: '16px' }, text: 'Unlock the date', onclick: async () => { const was = P.locked_day; try { P = fix(await rpc('sl_host', { p_id: P.id, p_key: hostKey(P.id), p: { locked_day: '' } })); renderPlan(P.id, 'wait');
+          toast('Date unlocked. Friends can vote again.', { label: 'Undo', run: async () => { try { P = fix(await rpc('sl_host', { p_id: P.id, p_key: hostKey(P.id), p: { locked_day: was } })); renderPlan(P.id); } catch (e) { toast(e.message); } } }); } catch (e) { toast(e.message); } } }) : null)));
+  const [bill, list] = extrasEls();
+  body.append(list, bill, albumEl(), keepLines()); // who brings what, split the bill, album (each shows only when it has something), then the calm way out
+  [...body.children].forEach((c, i) => c.style.setProperty('--i', i));
+  // the first time this browser sees the date locked: clay confetti from the date
+  if (store.get('sl.lk.' + P.id) !== d) { store.set('sl.lk.' + P.id, d); setTimeout(() => { if (stage.isConnected) { confetti(digits); blip(); buzz(20); } }, RM ? 0 : 450); }
+  return h('div', { class: 'gpage locked-page' }, bar(true, host ? h('span', { class: 'micro', text: 'You are the host' }) : null), stage, body);
 }
+/* ---------- shared album: after the day, everyone adds their photos (worker ALBUM-API.md) ---------- */
+const ORIGIN = API.replace(/\/rpc\/?$/, '');
+const photoUrl = id => `${ORIGIN}/photo/${P.id}/${id}`;
+function albumToken() { // this browser's secret for its own photos; the server keeps only a hash
+  let t = store.get('sl.pt');
+  if (!t || !/^[A-Za-z0-9_-]{16,64}$/.test(t)) { t = [...crypto.getRandomValues(new Uint8Array(24))].map(x => 'abcdefghijkmnpqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789-_'[x % 60]).join(''); store.set('sl.pt', t); }
+  return t;
+}
+async function albumCall(method, path, headers = {}, body) {
+  let r;
+  const hk = hostKey(P.id);
+  try { r = await fetch(ORIGIN + path, { method, headers: { 'x-sl-token': albumToken(), ...(hk ? { 'x-sl-host-key': hk } : {}), ...headers }, body, referrerPolicy: 'no-referrer', cache: 'no-store' }); }
+  catch (e) { throw new Error('No connection. Try again in a moment.'); }
+  const j = await r.json().catch(() => null);
+  if (!r.ok) { const m = String((j && j.message) || '');
+    throw new Error(/full/.test(m) ? 'The album is full.' : /too large/.test(m) ? 'That photo is too big.' : /jpeg/i.test(m) ? 'That file is not a photo.' : /opens on the day/.test(m) ? 'The album opens on the day.' : /closed/.test(m) ? 'The album is closed.' : nice(m)); }
+  return j;
+}
+// long edge max 1600 px, JPEG 0.82 (a bit lower only if a huge photo still comes out over 2.5 MB)
+function albumShrink(file) {
+  return new Promise((ok, no) => {
+    const u = URL.createObjectURL(file), im = new Image();
+    im.onload = () => {
+      URL.revokeObjectURL(u);
+      const s = Math.min(1, 1600 / Math.max(im.naturalWidth, im.naturalHeight)), c = h('canvas', { width: Math.max(1, Math.round(im.naturalWidth * s)), height: Math.max(1, Math.round(im.naturalHeight * s)) });
+      c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+      const go = q => c.toBlob(b => !b ? no() : b.size > 2.5 * 1024 * 1024 && q > .5 ? go(q - .12) : ok({ blob: b, w: c.width, h: c.height }), 'image/jpeg', q);
+      go(.82);
+    };
+    im.onerror = () => { URL.revokeObjectURL(u); no(new Error('That file is not a photo.')); };
+    im.src = u;
+  });
+}
+function albumName(then) {
+  const known = (myAns(P.id) || {}).name || (hostKey(P.id) && P.host_name) || store.get('sl.me');
+  if (known) return then(String(known));
+  const f = h('input', { class: 'field', type: 'text', maxlength: 40, placeholder: 'Your name', autocomplete: 'given-name' });
+  const s = sheet('Who are you?', h('p', { class: 'lead', text: 'Your friends see your name on your photos.' }), f,
+    h('button', { class: 'btn wide', text: 'Add photos', onclick: () => { const n = f.value.trim(); if (!n) return toast('Write your name first.'); store.set('sl.me', n); s.close(); then(n); } }));
+}
+function albumEl() {
+  const sec = h('section', { class: 'box album', hidden: true, 'aria-labelledby': 'album-h' });
+  const grid = h('div', { class: 'agrid' }), line = h('p', { class: 'meta', role: 'status', 'aria-live': 'polite' }), keep = h('p', { class: 'meta akeep' });
+  const input = h('input', { type: 'file', accept: 'image/*', multiple: true, class: 'vh', tabindex: '-1', 'aria-hidden': 'true' });
+  const addBtn = h('button', { class: 'btn wide', text: 'Add photos', onclick: () => albumName(() => input.click()) });
+  let list = [], busy = false;
+  const draw = () => {
+    grid.replaceChildren(...list.map((p, i) => h('button', { class: 'acell' + (p.reported ? ' flag' : ''), 'aria-label': `Photo by ${p.name}`, onclick: () => open(i) },
+      h('img', { src: photoUrl(p.id), alt: '', loading: 'lazy', decoding: 'async', draggable: false }))));
+    grid.hidden = !list.length;
+  };
+  async function load() {
+    try {
+      const r = await albumCall('GET', '/photos/' + P.id);
+      list = r.photos; draw();
+      sec.hidden = !(r.can_add || list.length);
+      addBtn.hidden = !r.can_add;
+      // calm, never an alarm: the keeper keeps them, or how many days they are still here
+      const left = r.keep_until ? Math.max(1, diff(today(), pd(r.keep_until))) : 0;
+      keep.replaceChildren(...(crewKept() ? [keeperLine(true)] : left ? [h('span', { text: `Photos are kept for ${left} more ${left === 1 ? 'day' : 'days'}` })] : []));
+      keep.hidden = !crewKept() && !left;
+      if (!list.length && r.can_add) line.textContent = 'Nobody has added a photo yet. Be the first.';
+      else if (!busy) line.textContent = '';
+    } catch (e) {}
+  }
+  input.addEventListener('change', () => albumName(async name => {
+    const files = [...input.files]; input.value = ''; if (!files.length) return;
+    busy = true; addBtn.disabled = true; let ok = 0, err = '';
+    for (let i = 0; i < files.length; i++) {
+      line.textContent = files.length > 1 ? `Adding ${i + 1} of ${files.length}...` : 'Adding your photo...';
+      try {
+        const s = await albumShrink(files[i]);
+        await albumCall('POST', '/photos/' + P.id, { 'content-type': 'image/jpeg', 'x-sl-name': encodeURIComponent(name), 'x-sl-w': String(s.w), 'x-sl-h': String(s.h) }, s.blob);
+        ok++;
+      } catch (e) { err = e.message || 'Something went wrong. Try again.'; if (/full|closed|opens|connection|Lots/.test(err)) break; }
+    }
+    busy = false; addBtn.disabled = false;
+    await load();
+    line.textContent = err ? (ok ? `${ok} added. ${err}` : err) : ok === 1 ? 'Added. Thank you.' : `${ok} photos added. Thank you.`;
+    if (ok) buzz(8);
+  }));
+  function open(i) {
+    const p = list[i]; if (!p) return;
+    const host = !!hostKey(P.id);
+    const img = h('img', { class: 'afull', src: photoUrl(p.id), alt: `Photo by ${p.name}` });
+    const save = h('button', { class: 'btn', text: 'Save', onclick: async e => { const b = e.currentTarget; b.disabled = true;
+      try { const r = await fetch(photoUrl(p.id), { referrerPolicy: 'no-referrer' }); if (!r.ok) throw 0; download(`${P.title.replace(/[^\p{L}\p{N} _-]/gu, '').trim() || 'photo'} ${i + 1}.jpg`, await r.blob()); }
+      catch (er) { toast('Could not save it. Press and hold the photo instead.'); } b.disabled = false; } });
+    const del = (p.mine || host) ? h('button', { class: 'btn out', text: 'Delete', onclick: async e => { if (!confirm(p.mine ? 'Delete your photo?' : `Delete ${p.name}'s photo for everyone?`)) return; e.currentTarget.disabled = true;
+      try { await albumCall('DELETE', `/photo/${P.id}/${p.id}`); s.close(); toast('Photo deleted.'); load(); } catch (er) { toast(er.message); e.currentTarget.disabled = false; } } }) : null;
+    const rep = !p.mine && !host ? h('button', { class: 'link', text: 'Report', onclick: async e => { if (!confirm('Report this photo? It goes away for you, and the host sees it.')) return; e.currentTarget.disabled = true;
+      try { await albumCall('POST', `/photo/${P.id}/${p.id}/report`); s.close(); toast('Thanks. The host sees it and can take it down.'); load(); } catch (er) { toast(er.message); e.currentTarget.disabled = false; } } }) : null;
+    const s = sheet(p.mine ? 'Your photo' : `Added by ${p.name}`, img, p.reported ? h('p', { class: 'flagline', text: p.reports === 1 ? 'A friend reported this photo. Only you as host see this.' : `${p.reports} friends reported this photo. Only you as host see this.` }) : null, h('div', { class: 'acts' }, save, del, rep));
+  }
+  sec.append(h('div', {}, h('h2', { id: 'album-h', text: 'Album' }), h('p', { class: 'lead', text: 'Everyone’s photos from the day, in one place.' })), addBtn, input, line, grid, keep);
+  load();
+  return sec;
+}
+
+/* ---------- split the bill + who brings what: the host turns them on in the app (worker EXTRAS-API.md) ---------- */
+const money = (cents, cur) => { try { return new Intl.NumberFormat(DA ? 'da-DK' : 'en-GB', { style: 'currency', currency: cur || 'DKK' }).format(cents / 100); } catch (e) { return (cents / 100).toFixed(2) + ' ' + (cur || ''); } };
+// "106,67", "106.67", "1.234,50", "1,234.50", "120 kr" -> cents; null when it is not an amount
+function toCents(s) {
+  let t = String(s).replace(/[^\d.,]/g, ''); if (!t) return null;
+  const dec = Math.max(t.lastIndexOf(','), t.lastIndexOf('.'));
+  if (dec >= 0 && t.length - dec - 1 <= 2) t = t.slice(0, dec).replace(/[.,]/g, '') + '.' + t.slice(dec + 1); else t = t.replace(/[.,]/g, '');
+  const c = Math.round(parseFloat(t) * 100);
+  return Number.isFinite(c) && c >= 1 && c <= 10000000 ? c : null;
+}
+async function extrasCall(method, path, name, body) {
+  try { return await albumCall(method, path, { ...(name ? { 'x-sl-name': encodeURIComponent(name) } : {}), ...(body ? { 'content-type': 'application/json' } : {}) }, body ? JSON.stringify(body) : undefined); }
+  catch (e) { const m = e.message || '';
+    throw new Error(/is off/.test(m) ? 'The host turned this off.' : /^taken$/.test(m) ? 'Someone just took that one.' : /not yours/.test(m) ? 'Only the one who added it, or the host, can remove it.' : /bill is full/.test(m) ? 'The bill is full.' : /list is full/.test(m) ? 'The list is full.' : m); }
+}
+// everyone who came (the host's list after the day), else everyone who said yes to the day, plus the host and me
+function crowd(me) {
+  const out = [], seen = new Set(), push = n => { const s = String(n || '').trim(), k = s.toLowerCase(); if (s && !seen.has(k)) { seen.add(k); out.push(s); } };
+  push(me); push(P.host_name);
+  (Array.isArray(P.came) ? P.came : P.answers.filter(a => a.days[P.locked_day] === 'yes').map(a => a.name)).forEach(push);
+  return out;
+}
+function extrasEls() {
+  const bill = h('section', { class: 'box extras', hidden: true, 'aria-labelledby': 'bill-h' }), list = h('section', { class: 'box extras', hidden: true, 'aria-labelledby': 'list-h' });
+  let X = null;
+  async function load() {
+    try { X = await albumCall('GET', '/extras/' + P.id); } catch (e) { return; }
+    bill.hidden = !X.bill; list.hidden = !X.list && !(hostKey(P.id) && X.items.length);
+    if (X.bill) drawBill(); if (!list.hidden) drawList();
+  }
+  const host = () => !!hostKey(P.id);
+  function drawBill() {
+    const cur = X.currency;
+    const rows = X.expenses.map(e => h('div', { class: 'xrow' },
+      h('span', { class: 'grow' }, h('b', { class: 'xw', text: e.what }), h('span', { class: 'meta', text: e.split.length === 1 ? `Paid by ${e.paid_by}, for ${e.split[0]}` : `Paid by ${e.paid_by}, split ${e.split.length} ways` })),
+      h('b', { class: 'tab xm', text: money(e.cents, cur) }),
+      e.mine || host() ? h('button', { class: 'x', 'aria-label': `Remove ${e.what}`, text: '×', onclick: async ev => { if (!confirm(e.mine ? `Remove ${e.what}?` : `Remove ${e.name}'s ${e.what} for everyone?`)) return; ev.currentTarget.disabled = true; try { await extrasCall('DELETE', `/expense/${P.id}/${e.id}`); load(); } catch (er) { toast(er.message); ev.currentTarget.disabled = false; } } }) : null));
+    const settle = X.settle.map(s => { const line = DA ? `${s.from} betaler ${s.to} ${money(s.cents, cur)}` : `${s.from} pays ${s.to} ${money(s.cents, cur)}`;
+      return h('div', { class: 'xrow pay' }, h('span', { class: 'grow' }, h('b', { text: `${s.from} pays ${s.to}` })), h('b', { class: 'tab xm', text: money(s.cents, cur) }), h('button', { class: 'btn sm out', text: 'Copy', onclick: ev => copy(line, ev.currentTarget) })); });
+    bill.replaceChildren(
+      h('div', {}, h('h2', { id: 'bill-h', text: 'Split the bill' }), h('p', { class: 'lead', text: X.expenses.length ? `Total ${money(X.total, cur)}` : 'Add what you paid, and we work out who pays whom.' })),
+      X.expenses.length ? h('div', { class: 'xlist' }, rows) : null,
+      X.expenses.length ? h('div', { class: 'stack xpay' }, h('h3', { text: 'Who pays whom' }), settle.length ? h('div', { class: 'xlist' }, settle) : h('p', { class: 'meta', text: 'Everyone is square.' })) : null,
+      h('button', { class: 'btn wide', text: 'Add what you paid', onclick: () => albumName(addSheet) }));
+  }
+  function addSheet(me) {
+    const people = crowd(me), on = new Set(people.map(n => n.toLowerCase()));
+    const what = h('input', { class: 'field', type: 'text', maxlength: 60, placeholder: 'What for? Court, beers, taxi...', 'aria-label': 'What for' });
+    const amt = h('input', { class: 'field', type: 'text', inputmode: 'decimal', maxlength: 12, placeholder: money(32000, X.currency), 'aria-label': 'Amount' });
+    const payer = h('select', { class: 'field', 'aria-label': 'Who paid' }, people.map(n => h('option', { value: n, text: n === me ? `${n} (me)` : n })));
+    const chips = h('div', { class: 'chips xsplit', role: 'group', 'aria-label': 'Split between' }, people.map(n => h('button', { class: 'xchip on', type: 'button', 'aria-pressed': 'true', text: n, onclick: e => { const k = n.toLowerCase(), b = e.currentTarget; on.has(k) ? on.delete(k) : on.add(k); b.classList.toggle('on', on.has(k)); b.setAttribute('aria-pressed', String(on.has(k))); } })));
+    const go = h('button', { class: 'btn wide', text: 'Add', onclick: async e => {
+      const w = what.value.trim(), c = toCents(amt.value), split = people.filter(n => on.has(n.toLowerCase()));
+      if (!w) return toast('Write what it was for.'); if (!c) return toast('Write the amount.'); if (!split.length) return toast('Pick at least one person.');
+      e.currentTarget.disabled = true;
+      try { await extrasCall('POST', '/expenses/' + P.id, me, { what: w, cents: c, paid_by: payer.value, split }); s.close(); buzz(8); toast('Added.'); load(); } catch (er) { toast(er.message); e.currentTarget.disabled = false; } } });
+    const s = sheet('Add what you paid', what, amt, h('label', { class: 'xlab' }, h('span', { class: 'micro', text: 'Who paid' }), payer), h('div', { class: 'xlab' }, h('span', { class: 'micro', text: 'Split between' }), chips), go);
+  }
+  function drawList() {
+    const items = X.items.map(i => {
+      const state = i.claimed_by_me ? 'You bring it' : i.who ? `${i.who} brings it` : 'Free. Tap to take it';
+      return h('div', { class: 'xrow item' + (i.who ? ' took' : '') + (i.claimed_by_me ? ' me' : '') },
+        h('button', { class: 'grow xtake', 'aria-label': `${i.what}: ${state}`, onclick: e => take(i, e.currentTarget) }, h('b', { class: 'xw', text: i.what }), h('span', { class: 'meta', text: state })),
+        i.mine || host() ? h('button', { class: 'x', 'aria-label': `Remove ${i.what}`, text: '×', onclick: async ev => { ev.currentTarget.disabled = true; try { await extrasCall('DELETE', `/item/${P.id}/${i.id}`); load(); } catch (er) { toast(er.message); ev.currentTarget.disabled = false; } } }) : null);
+    });
+    list.replaceChildren(
+      h('div', {}, h('h2', { id: 'list-h', text: 'Who brings what' }), h('p', { class: 'lead', text: X.items.length ? 'Tap one to take it.' : 'Nothing on the list yet.' })),
+      X.items.length ? h('div', { class: 'xlist' }, items) : null,
+      X.list ? h('button', { class: 'btn wide', text: 'I’ll bring something', onclick: () => albumName(bringSheet) }) : null);
+  }
+  function take(i, b) {
+    if (i.who && !i.claimed_by_me) return toast(`${i.who} already brings that.`);
+    albumName(async me => { b.disabled = true; try { await extrasCall('POST', `/item/${P.id}/${i.id}/claim`, me, { claim: !i.claimed_by_me }); if (!i.claimed_by_me) buzz(8); } catch (er) { toast(er.message); } load(); });
+  }
+  function bringSheet(me) {
+    const f = h('input', { class: 'field', type: 'text', maxlength: 60, placeholder: 'Balls, speaker, snacks...', 'aria-label': 'What will you bring?' });
+    const s = sheet('What will you bring?', f, h('button', { class: 'btn wide', text: 'I’ll bring it', onclick: async e => {
+      const w = f.value.trim(); if (!w) return toast('Write what you will bring.');
+      e.currentTarget.disabled = true;
+      try { const r = await extrasCall('POST', '/items/' + P.id, me, { what: w }); await extrasCall('POST', `/item/${P.id}/${r.id}/claim`, me, { claim: true }); s.close(); buzz(8); load(); } catch (er) { toast(er.message); e.currentTarget.disabled = false; } } }));
+  }
+  load();
+  return [bill, list];
+}
+
 function planText() { const d = P.locked_day; return `${P.title}${P.subtitle ? ': ' + P.subtitle : ''}\n${longd(d)} ${pd(d).getFullYear()}${P.start_time ? ', ' + P.start_time : ''}\n${friendLink(P.id)}`; }
 function calMenu() {
   const d = P.locked_day.replace(/-/g, ''), tz = P.look && P.look.tz;
   let dates; if (P.start_time && /^\d\d:\d\d$/.test(P.start_time)) { const s = pd(P.locked_day); const e = new Date(s.getFullYear(), s.getMonth(), s.getDate(), +P.start_time.slice(0, 2) + 3, +P.start_time.slice(3)); dates = `${d}T${P.start_time.replace(':', '')}00/${iso(e).replace(/-/g, '')}T${String(e.getHours()).padStart(2, '0')}${String(e.getMinutes()).padStart(2, '0')}00`; } else dates = `${d}/${iso(add(pd(P.locked_day), 1)).replace(/-/g, '')}`;
   const g = 'https://calendar.google.com/calendar/render?' + new URLSearchParams({ action: 'TEMPLATE', text: P.title, dates, details: (P.subtitle ? P.subtitle + '\n' : '') + friendLink(P.id), ...(tz ? { ctz: tz } : {}) });
-  const s = sheet('Add to calendar', h('a', { class: 'btn wide', href: g, target: '_blank', rel: 'noopener noreferrer', text: 'Google Calendar' }), h('button', { class: 'btn out wide', text: 'Apple or Outlook (.ics file)', onclick: () => { ics(); s.close(); } }), h('button', { class: 'btn out wide', text: 'Copy plan details', onclick: e => copy(planText(), e.currentTarget) }));
+  const feed = ORIGIN.replace(/^https?:/, 'webcal:') + '/cal/' + P.id + '.ics'; // subscribed: a moved date moves in the calendar too
+  const s = sheet('Add to calendar', h('a', { class: 'btn wide', href: feed, text: 'Subscribe in your calendar' }), h('p', { class: 'meta xnote', text: 'It moves by itself if the date changes.' }), h('a', { class: 'btn out wide', href: g, target: '_blank', rel: 'noopener noreferrer', text: 'Google Calendar' }), h('button', { class: 'btn out wide', text: 'Apple or Outlook (.ics file)', onclick: () => { ics(); s.close(); } }), h('button', { class: 'btn out wide', text: 'Copy plan details', onclick: e => copy(planText(), e.currentTarget) }));
 }
 function download(name, blob) { const u = URL.createObjectURL(blob), a = h('a', { href: u, download: name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 2000); }
 function ics() {
@@ -868,8 +1188,20 @@ function route() {
     // never silently replace an answer this browser already holds; the server checks the key on every save
     if (!old) PEND[id] = { answer: ma[1], key: ma[2] }; // kept in memory only, until the person confirms the name
     else if (old.answer !== ma[1]) setTimeout(() => toast(`This browser already answers as ${old.name || 'someone'}. Tap Switch first, then open the edit link again.`), 600); }
+  const cid = u.get('c');
+  if (!id && cid && /^[a-z0-9]{10}$/.test(cid)) { renderCrew(cid, u.get('v')); return; }
   if (id && /^[a-z0-9]{6,20}$/.test(id)) { const v = u.get('v'); renderPlan(id, ['share', 'answer', 'wait'].includes(v) ? v : null); }
-  else { P = null; VIEW = 'create'; $('#app').replaceChildren(renderCreate()); }
+  else { P = null; VIEW = 'create'; document.body.classList.remove('guest'); $('#app').replaceChildren(renderCreate()); }
+}
+// ?c=<crew>: one standing link for a group; it opens whichever plan the crew points at now (the URL stays the same)
+async function renderCrew(cid, v) {
+  const app = $('#app'), msg = (t, l) => app.replaceChildren(bar(false), h('div', { class: 'center' }, h('div', { class: 'stack' }, h('h1', { text: t }), h('p', { class: 'lead', text: l }), h('a', { class: 'btn', href: BASE, text: 'Make your own plan' }))));
+  app.replaceChildren(bar(false), h('div', { class: 'center' }, h('p', { class: 'meta', text: 'Loading the plan...' })));
+  let c;
+  try { const r = await fetch(API.replace(/\/rpc\/?$/, '') + '/crew/' + cid, { referrerPolicy: 'no-referrer', cache: 'no-store' }); if (r.status === 404) return msg('This crew link is gone', 'The link may be mistyped.'); if (!r.ok) throw 0; c = await r.json(); }
+  catch (e) { return msg('Could not load the plan', 'No connection. Try again in a moment.'); }
+  if (!c.plan_id) return msg('The next one is on its way', `${c.title || 'Your crew'} gets its next plan soon. Open this link again in a few days.`);
+  renderPlan(c.plan_id, ['share', 'answer', 'wait'].includes(v) ? v : null);
 }
 addEventListener('popstate', e => {
   if (VIEW === 'create' && !new URLSearchParams(location.search).get('p') && window.CREATE_STEP) { const st = e.state && e.state.step != null ? e.state.step : 0; window.CREATE_STEP(st); return; }
