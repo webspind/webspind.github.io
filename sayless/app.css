@@ -805,3 +805,4 @@ body { background: var(--bg); color: var(--ink); }
 .lrow .rk i.dn { color: #FF8A70; }
 body.guest { background-color: var(--bg); background-image: radial-gradient(color-mix(in srgb, var(--plan) 34%, transparent) 1.4px, transparent 1.7px); }
 .link:hover { color: var(--tb); }
+body a:not(.btn):not(.brand) { color: var(--cream) !important; text-decoration-color: color-mix(in srgb, var(--tb) 70%%, var(--cream)); }
