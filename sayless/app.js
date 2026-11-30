@@ -97,6 +97,7 @@ const KINDS = {
   yoga: { obj: 'yoga', label: 'Yoga, then brunch', name: 'Yoga, then brunch', desc: 'One hour of calm. Then eggs.', ideas: ['Yoga, then brunch', 'Pilates class', 'A morning stretch'], col: '#8C6BC8' },
   smorrebrod: { obj: 'smorrebrod', label: 'Smørrebrød lunch', name: 'Smørrebrød lunch', desc: 'Herring first. Then everything else.', ideas: ['Smørrebrød lunch', 'Long lunch on a Friday', 'Lunch and a schnapps'], col: '#1F5D8C' },
   boardgames: { obj: 'boardgames', label: 'Board game night', name: 'Board game night', desc: 'Friendships tested. Snacks provided.', ideas: ['Board game night', 'One long strategy game', 'Party games'], col: '#D9622B' },
+  gaming: { obj: 'gaming', label: 'Gaming night', name: 'Gaming night', desc: 'Controllers charged. Excuses ready.', ideas: ['FIFA tournament', 'Mario Kart cup', 'A LAN night'], col: '#5B2BD9' },
   pubcrawl: { obj: 'pubcrawl', label: 'Pub crawl', name: 'Pub crawl', desc: 'Three pubs. Maybe five.', ideas: ['Pub crawl', 'Three bars, one street', 'Beer and darts'], col: '#9B5B1E' },
   powerpoint: { obj: 'powerpoint', label: 'PowerPoint night', name: 'PowerPoint night', desc: 'Five minutes each. Red string encouraged.', ideas: ['PowerPoint night', 'Conspiracy night', 'Hot takes, with slides'], col: '#C0392B' },
   quiz: { obj: 'quiz', label: 'Pub quiz', name: 'Pub quiz', desc: 'We will not win. We will argue.', ideas: ['Pub quiz', 'Quiz night at mine', 'Music quiz'], col: '#3346D3' },
@@ -118,6 +119,7 @@ const KW = [
   ['yoga', /yoga|pilates|stretch/i],
   ['smorrebrod', /smørrebrød|smorrebrod|frokost|lunch|herring|sild|snaps/i],
   ['boardgames', /board ?game|brætspil|spilaften|catan|games night/i],
+  ['gaming', /gaming|gamer|playstation|ps5|xbox|nintendo|switch|fifa|ea ?fc|rocket league|counter.?strike|cs ?2|valorant|fortnite|league of legends|\blol\b|\blan\b|minecraft|mario ?kart|smash|warzone|call of duty|konsol|computerspil|videospil|gamingaften/i],
   ['pubcrawl', /pub ?crawl|bar ?crawl|værtshus|bodega|pub\b/i],
   ['powerpoint', /powerpoint|slides|keynote|conspiracy|konspiration|presentation|præsentation/i],
   ['quiz', /quiz|trivia/i],
@@ -137,7 +139,7 @@ const KW = [
 ];
 // "Give me ideas": a mix of easy plans, each with its picture.
 const IDEAS = [['Movie night', 'film'], ['One drink after work', 'drinks'], ['Padel, two v two', 'padel'], ['Barbecue in the park', 'grill'], ['Cabin weekend', 'cabin'], ['Pasta at mine', 'dinner'],
-  ['Gig night', 'music'], ['Beach day', 'outside'], ['5K, then pastries', 'run'], ['One night in a tent', 'camp'], ['Birthday dinner', 'birthday'], ['Board game night', 'boardgames'], ['Sunday brunch', 'dinner'], ['Karaoke', 'music'],
+  ['Gig night', 'music'], ['Beach day', 'outside'], ['5K, then pastries', 'run'], ['One night in a tent', 'camp'], ['Birthday dinner', 'birthday'], ['Board game night', 'boardgames'], ['Gaming night', 'gaming'], ['Sunday brunch', 'dinner'], ['Karaoke', 'music'],
   ['Sauna and a cold dip', 'sauna'], ['Natural wine night', 'wine'], ['Bouldering, then beers', 'climb'], ['Flea market Saturday', 'flea'], ['Listening bar', 'vinyl'], ['Pottery night', 'ceramics'], ['Bike to the beach', 'bike'], ['A BMO and a coffee', 'coffee'], ['Football in the park', 'football'], ['Poker night', 'poker'], ['Yoga, then brunch', 'yoga'], ['Smørrebrød lunch', 'smorrebrod'], ['Pub crawl', 'pubcrawl'], ['PowerPoint night', 'powerpoint'], ['Pub quiz', 'quiz'], ['Escape room', 'escape'], ['Cocktail night', 'cocktails']];
 const guess = t => (KW.find(([, r]) => r.test(t || '')) || [])[0];
 const BRAND = '#1A1614'; // espresso (Jakob 1/12)
