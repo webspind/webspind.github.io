@@ -759,8 +759,8 @@ body.guest .bar .link, body.guest .bar .micro, body.guest .bar .langsw { color: 
   --bg: #1A1614; --surf: #2A2320; --surf2: #362D29; --cream: #FFF6E8; --dark: #15151A;
   --ink: var(--cream);
   --ink2: color-mix(in srgb, var(--tb) 30%, var(--cream));
-  --tint: color-mix(in srgb, var(--tb) 16%, var(--surf));
-  --tint2: color-mix(in srgb, var(--tb) 28%, var(--surf));
+  --tint: color-mix(in srgb, var(--tb) 8%, var(--surf));
+  --tint2: color-mix(in srgb, var(--tb) 18%, var(--surf));
   --line: color-mix(in srgb, var(--tb) 34%, var(--surf));
   --paper: var(--surf); --paper-dk: #0C0A09; --wash: var(--bg);
   --hi: inset 0 1.5px 0 rgba(255,255,255,.14);
