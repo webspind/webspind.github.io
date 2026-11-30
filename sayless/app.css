@@ -3,7 +3,7 @@
 @font-face { font-family: 'Jakarta'; font-weight: 400 700; font-display: swap; src: url(f/jak.woff2) format('woff2'); }
 
 :root {
-  --plan: #EE5230;
+  --plan: #1A1614;
   --tint: color-mix(in srgb, var(--plan) 10%, #fff);
   --tint2: color-mix(in srgb, var(--plan) 18%, #fff);
   --line: color-mix(in srgb, var(--plan) 26%, #fff);
