@@ -178,7 +178,7 @@ const ROAST = [n => `${n}, we saved you a seat.`, n => `${n}, the group chat can
 const safeCol = c => /^#[0-9a-fA-F]{6}$/.test(c || '') ? c : BRAND;
 // silver: the card is foil, the page around it uses a dark steel so buttons and text keep their contrast
 // a crew's own colour tints the stage of every night it has
-const setPlanColor = c => { if (P && crewCol() && VIEW !== 'create') c = crewCol(); document.documentElement.style.setProperty('--plan', isSilver(c) ? '#4E5564' : safeCol(c)); document.documentElement.style.setProperty('--on', '#FFFFFF'); };
+const setPlanColor = c => { if (P && crewCol() && VIEW !== 'create') c = crewCol(); document.documentElement.style.setProperty('--plan', isSilver(c) ? '#4E5564' : safeCol(c)); document.documentElement.style.setProperty('--on', '#FFFFFF'); document.documentElement.style.setProperty('--tb', safeCol(c) === BRAND ? '#EE5230' : safeCol(c)); };
 
 /* ---------- small ui ---------- */
 let toastT;
