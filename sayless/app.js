@@ -732,7 +732,9 @@ function viewAnswer() {
   const cnt = h('span', { class: 'cnt tab' });
   const save = h('button', { class: 'btn', text: mine ? 'Save changes' : 'Save my answer', onclick: () => send() });
   const upd = () => { const y = P.days.filter(d => A.votes[d] === 'yes').length, m = P.days.filter(d => A.votes[d] === 'maybe').length; cnt.textContent = y || m ? `${y} free${m ? `, ${m} if I have to` : ''}` : 'Tap the days you are free'; };
-  const picks = P.options && P.options.length ? h('section', { class: 'gcard' }, h('h2', { text: 'What should we do?' }), h('p', { class: 'lead sm', text: 'Pick as many as you like.' }),
+  // the app's time vote (1/12): every option is a clock time, so ask about the time
+  const timeVote = P.options && P.options.length >= 2 && P.options.every(o => /^\d{1,2}[:.]\d{2}$/.test(o));
+  const picks = P.options && P.options.length ? h('section', { class: 'gcard' }, h('h2', { text: timeVote ? 'Which times work for you?' : 'What should we do?' }), h('p', { class: 'lead sm', text: timeVote ? 'Pick every time that works.' : 'Pick as many as you like.' }),
     h('div', { class: 'picks' }, P.options.map((o, i) => h('button', { class: 'tile' + (A.picks.includes(i) ? ' on' : ''), 'aria-pressed': String(A.picks.includes(i)), text: o, onclick: e => { const k = A.picks.indexOf(i); if (k < 0) A.picks.push(i); else A.picks.splice(k, 1); e.currentTarget.classList.toggle('on', k < 0); e.currentTarget.setAttribute('aria-pressed', String(k < 0)); buzz(); } })))) : null;
   const rule = h('div', { class: 'taprule' }, h('span', {}, h('i', { class: 'd on' }), h('small', { text: 'Once: free' })), h('span', {}, h('i', { class: 'd mb' }), h('small', { text: 'Twice: if I have to' })), h('span', {}, h('i', { class: 'd' }), h('small', { text: 'Three times: off' })));
   const ask = h('section', { class: 'gcard ask' },
@@ -903,7 +905,7 @@ function viewLocked(host) {
   const body = h('div', { class: 'gbody' },
     crewKept() ? keeperLine() : null,
     h('section', { class: 'gcard' }, calBlock(true),
-      h('div', { class: 'chiprow' }, place ? chip(I_PIN, 'Directions', { href: maps(place), target: '_blank', rel: 'noopener noreferrer' }) : null,
+      h('div', { class: 'chiprow' }, P.link && /^https?:\/\//.test(P.link) ? chip(I_ARROW, 'Tickets & info', { href: P.link, target: '_blank', rel: 'noopener noreferrer nofollow' }) : null, place ? chip(I_PIN, 'Directions', { href: maps(place), target: '_blank', rel: 'noopener noreferrer' }) : null,
         chip(I_CAL, 'Other calendars', { onclick: calMenu }), chip(I_ARROW, 'Download card', { onclick: e => png(e.currentTarget) }))),
     place ? h('section', { class: 'gcard row2' }, h('span', { class: 'micro', text: 'The pick' }), h('h3', { text: place }), h('span', { class: 'meta', text: `${win.k} of ${A.length} picked it` })) : null,
     // the host's plan for the night (stops): each place opens in Maps (Gemini 1/12: "where do we meet?")
