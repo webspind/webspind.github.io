@@ -33,5 +33,5 @@
   "news": null,
   "events": [],
   "sales": [],
-  "flags": { "paidPacks": true }
+  "flags": { "paidPacks": true, "pvp": true }
 }
