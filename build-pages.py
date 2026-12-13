@@ -68,9 +68,9 @@ LANG = {
   "home_btn_mail": "Skriv til mig ›",
   "skip": "Spring til apps",
   "shelf_label": "Apps",
-  "status": {"live": "I App Store", "review": "Til godkendelse", "soon": "Kommer snart", "web": "Gratis i browseren"},
-  "group_web": ("Prøv den nu.", "Gratis i din browser. Ingen app, ingen konto."),
-  "btn_open": "Åbn %s",
+  "status": {"live": "I App Store", "review": "Til godkendelse", "soon": "Kommer snart", "web": "Kommer til iPhone"},
+  "group_web": ("Den næste.", "Snart på iPhone. Vennerne svarer i browseren."),
+  "btn_open": "Se %s",
   "group_live": ("I App Store.", "Ude nu, til iPhone."),
   "group_review": ("På vej ud.", "Sendt til Apple. Ude, så snart den er godkendt."),
   "group_soon": ("Den næste.", "Den app, jeg gør færdig lige nu. Den er ikke ude endnu."),
@@ -248,9 +248,9 @@ LANG = {
   "home_btn_mail": "Write to me ›",
   "skip": "Skip to the apps",
   "shelf_label": "Apps",
-  "status": {"live": "On the App Store", "review": "In review", "soon": "Coming soon", "web": "Free in your browser"},
-  "group_web": ("Try it now.", "Free, in your browser. No app, no account."),
-  "btn_open": "Open %s",
+  "status": {"live": "On the App Store", "review": "In review", "soon": "Coming soon", "web": "Coming to iPhone"},
+  "group_web": ("The next one.", "Soon on iPhone. Friends answer in the browser."),
+  "btn_open": "See %s",
   "group_live": ("On the App Store.", "Out now, on iPhone."),
   "group_review": ("In review.", "Submitted to Apple. Out as soon as it's approved."),
   "group_soon": ("Up next.", "The app I'm finishing right now. It isn't out yet."),
@@ -422,12 +422,12 @@ STORE_JAGTPROVEN = "https://apps.apple.com/dk/app/id6811615877"
 STORE_WAKEBIRD = "https://apps.apple.com/dk/app/id6820910324"
 
 APPS = [
-    dict(id="sayless", name="Say Less", full="Say Less: pick a night with friends", status="web", c="#2E44FF", home=True,
+    dict(id="sayless", name="Say Less", full="Say Less: pick a night with friends", status="web", c="#0b1016", home=True, photo="sayless-fest",
          open="/sayless/",
-         kind={"da": "Find en dag med vennerne", "en": "Pick a night with friends"},
-         line={"da": "Sig mindre. Gør mere.", "en": "Say less. Do more."},
-         desc={"da": "Lav et kort til planen, send ét link, og vennerne trykker på de dage, de kan. Ingen app, ingen konto, det tager ti sekunder.",
-               "en": "Make a card for the plan, send one link, and friends tap the days they can. No app, no account, it takes ten seconds."},
+         kind={"da": "Til jer, der altid siger, vi skal ses snart", "en": "For everyone who keeps saying we should meet up"},
+         line={"da": "Find dagen, hvor I kan ses.", "en": "Find the day you can all make it."},
+         desc={"da": "Send ét link i gruppechatten. Vennerne trykker på de dage, de kan, uden app og uden konto. Når alle har svaret, popper du ballonen, og aftenen er sat.",
+               "en": "Send one link in the group chat. Friends tap the days they can, with no app and no account. When everyone has answered, you pop the balloon and the night is set."},
          priv=None, sup=None),
     dict(id="wakebird", name="Wakebird", full="Wakebird: Birdsong Alarm Clock", status="live", c="#c4421f", store=STORE_WAKEBIRD, home=True,
          kind={"da": "Vækkeur med fuglesang", "en": "Birdsong alarm clock"},
@@ -723,7 +723,26 @@ def app_links(a, L, lang):
     return "".join('<a class="more" href="%s"%s>%s</a>' % (h, ext(h), t) for t, h in out)
 
 
+def photo_tile(a, L, lang):
+    """The night itself fills the tile: friends in the middle, words on the dark wall, the app on the right."""
+    return '''      <article class="tile t-photo rv" id="%s" style="--c:%s">
+        <picture class="tp-bg"><source media="(max-width:820px)" srcset="/assets/apps/%s-m.webp"><img src="/assets/apps/%s.webp" width="2000" height="1125" alt="" loading="lazy" decoding="async"></picture>
+        <div class="t-copy">
+          %s
+          <p class="chip st-web">%s</p>
+          <h3 class="t-name">%s</h3>
+          <p class="t-line">%s</p>
+          <p class="t-desc">%s</p>
+          <p class="t-open"><a class="btn" href="%s">%s</a></p>
+        </div>
+        <div class="t-dev">%s</div>
+      </article>''' % (a["id"], a["c"], a["photo"], a["photo"], icon(a, L, "t-ic"), L["status"][a["status"]], esc(a["name"]), esc(a["line"][lang]),
+                       esc(a["desc"][lang]), a["open"], esc(L["btn_open"] % a["name"]), phone(a, L, "b"))
+
+
 def tile(a, L, lang, size):
+    if a.get("photo"):
+        return photo_tile(a, L, lang)
     devs = phone(a, L, "a") + (phone(a, L, "b", "phone ph2") if size == "wide" else "")
     return '''      <article class="tile t-%s rv" id="%s" style="--c:%s">
         <div class="t-copy">
