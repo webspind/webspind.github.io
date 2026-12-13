@@ -5,42 +5,42 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <meta name="sl-api" content="https://sayless-api.webspind.workers.dev/rpc/">
 <meta name="sl-share" content="https://sayless-api.webspind.workers.dev/s/">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://sayless-api.webspind.workers.dev; media-src 'self'; font-src 'self'; connect-src https://sayless-api.webspind.workers.dev; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://sayless-api.webspind.workers.dev; font-src 'self'; connect-src 'self' https://sayless-api.webspind.workers.dev; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<meta name="theme-color" content="#000000">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#11161c">
+<meta name="color-scheme" content="dark light">
 <title>Say Less · Sig mindre. Ses mere.</title>
-<meta name="description" content="Find en aften uden 40 beskeder i chatten. Venner svarer bare på linket.">
+<meta name="description" content="Find dagen, hvor I kan ses. Send ét link, og vennerne trykker på de dage, de kan.">
 <meta property="og:site_name" content="Say Less">
 <meta property="og:title" content="Say Less · Sig mindre. Ses mere.">
-<meta property="og:description" content="Find en aften uden 40 beskeder.">
-<meta property="og:image" content="https://webspind.com/sayless/a/og/og_chrome.jpg?v=6228a9c2">
-<meta property="og:image:secure_url" content="https://webspind.com/sayless/a/og/og_chrome.jpg?v=6228a9c2">
+<meta property="og:description" content="Find dagen, hvor I kan ses.">
+<meta property="og:image" content="https://webspind.com/sayless/a/og/og_chrome.jpg?v=4">
+<meta property="og:image:secure_url" content="https://webspind.com/sayless/a/og/og_chrome.jpg?v=4">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Say Less · Sig mindre. Ses mere.">
-<meta name="twitter:description" content="Find en aften uden 40 beskeder.">
-<meta name="twitter:image" content="https://webspind.com/sayless/a/og/og_chrome.jpg?v=6228a9c2">
+<meta name="twitter:description" content="Find dagen, hvor I kan ses.">
+<meta name="twitter:image" content="https://webspind.com/sayless/a/og/og_chrome.jpg?v=4">
 <link rel="icon" href="a/fav.png" type="image/png">
 <link rel="apple-touch-icon" href="a/icon.png">
-<link rel="preload" href="f/archivo.woff" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="chrome.css?v=6228a9c2">
-<script src="chrome.js?v=6228a9c2" defer></script>
+<link rel="preconnect" href="https://sayless-api.webspind.workers.dev" crossorigin>
+<link rel="preload" href="f/onest.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="f/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="modulepreload" href="k/chunk-X3D6F4RF.js">
+<link rel="stylesheet" href="app.css?v=921b2427">
+<script type="module" src="app.js?v=921b2427"></script>
 </head>
 <body>
-<div id="app">
-  <noscript>
-    <main style="min-height:100dvh;display:grid;place-items:center;padding:32px;background:#000;color:#fff;font-family:-apple-system,system-ui,sans-serif;text-align:center">
-      <div>
-        <h1 style="margin:0 0 8px;font-size:28px;letter-spacing:-0.03em">say.less</h1>
-        <p style="margin:0;color:rgba(255,255,255,.68)">Aktiver JavaScript for at åbne planen.</p>
-      </div>
-    </main>
-  </noscript>
+<div id="app" data-theme="nat">
+<div id="photo" class="layer" aria-hidden="true"></div><div id="scrim" class="layer" aria-hidden="true"></div>
+<main id="screens" class="layer"><noscript><div class="nojs"><h1>say.less</h1><p>Slå JavaScript til for at åbne planen.</p><p>Turn on JavaScript to open the plan.</p></div></noscript></main>
+<canvas id="chrome" class="layer" aria-hidden="true"></canvas>
+<div id="sheetwrap"><div class="dim"></div><div id="sheet" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+<div id="toast" role="status"></div><div id="flash" aria-hidden="true"></div>
 </div>
 </body>
 </html>
