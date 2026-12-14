@@ -423,7 +423,7 @@ STORE_WAKEBIRD = "https://apps.apple.com/dk/app/id6820910324"
 
 APPS = [
     dict(id="sayless", name="Say Less", full="Say Less: pick a night with friends", status="web", c="#0b1016", home=True, photo="sayless-fest",
-         open="/sayless/",
+         open="https://sayless.day/",
          kind={"da": "Til jer, der altid siger, vi skal ses snart", "en": "For everyone who keeps saying we should meet up"},
          line={"da": "Find dagen, hvor I kan ses.", "en": "Find the day you can all make it."},
          desc={"da": "Send ét link i gruppechatten. Vennerne trykker på de dage, de kan, uden app og uden konto. Når alle har svaret, popper du ballonen, og aftenen er sat.",
