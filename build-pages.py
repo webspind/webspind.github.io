@@ -1632,7 +1632,7 @@ def reshell(rel):
 
 
 # Folders with their own generator are never rewritten or listed here.
-OWN_BUILD = ("tools/", "beregnere/")
+OWN_BUILD = ("tools/", "beregnere/", "pomu/")
 
 for rel in sorted(glob.glob("privacy/*.html") + glob.glob("support/*.html") + glob.glob("*/privacy/*.html")
                   + glob.glob("*/support/*.html")):
