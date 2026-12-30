@@ -465,8 +465,8 @@ APPS = [
          tools={"da": [("Gratis quiz", "/jagtproeve-quiz/"), ("Hvad må jeg jage i dag?", "/jagttider-i-dag/")], "en": [("Free quiz (in Danish)", "/jagtproeve-quiz/"), ("Seasons today (in Danish)", "/jagttider-i-dag/")]},
          kind={"da": "Jagttegnsprøven", "en": "Danish hunting exam · In Danish"},
          line={"da": "Bestå jagtprøven første gang.", "en": "Pass the hunting exam the first time."},
-         desc={"da": "522 spørgsmål med en kilde bag hvert svar, alle 100 vildtarter med foto og de jagttider, der gælder lige nu. Til iPhone.",
-               "en": "522 questions with a source behind every answer, all 100 species with photos, and the seasons that apply right now. For iPhone."},
+         desc={"da": "522 spørgsmål med forklaring på hvert svar, alle 100 vildtarter med foto og de jagttider, der gælder lige nu. Til iPhone.",
+               "en": "522 questions with every answer explained, all 100 species with photos, and the seasons that apply right now. For iPhone."},
          store=STORE_JAGTPROVEN, page="/jagtproven/",
          priv={"da": "/privacy/jagtproven.html", "en": "/privacy/jagtproven.html"},
          sup={"da": "/support.html", "en": "/en/support.html"},
@@ -1470,7 +1470,7 @@ def jagtquiz_page():
                       keyHint="Tip: tryk 1, 2, 3 eller 4 for at svare og Enter for at gå videre.")}
     url = "https://webspind.com/jagtproeve-quiz/"
     title = "Jagtprøve-quiz: %d gratis spørgsmål med forklaring | Webspind" % n
-    desc = "Øv til jagtprøven gratis: %d spørgsmål med forklaring og kilde på hvert svar, om lovgivning, vildt, våben, etik og sikkerhed. Uden login, direkte i browseren." % n
+    desc = "Øv til jagtprøven gratis: %d spørgsmål med forklaring på hvert svar, om lovgivning, vildt, våben, etik og sikkerhed. Uden login, direkte i browseren." % n
     tool = quiz_widget(cfg, "Quizzen kræver JavaScript. Resten af siden virker uden.")
     sections = ["""      <section class="xt-text">
         <h2>Sådan er den rigtige prøve</h2>
@@ -1479,7 +1479,7 @@ def jagtquiz_page():
       </section>""" % (JP_INSTRUKS, JP_ARTICLE),
     """      <section class="xt-text">
         <h2>Sådan får du mest ud af det</h2>
-        <p>Svar først, og læs så forklaringen, også når du havde ret. Det er grunden bag svaret, du skal bruge, når prøven stiller det samme spørgsmål på en ny måde. Under hvert svar står kilden, så du kan slå reglen op.</p>
+        <p>Svar først, og læs så forklaringen, også når du havde ret. Det er grunden bag svaret, du skal bruge, når prøven stiller det samme spørgsmål på en ny måde. Bygger svaret på en regel, står den under forklaringen, så du kan slå den op.</p>
         <p>Quizzen dækker lovgivning, vildtbiologi, våben, etik og sikkerhed. Jagttiderne kan du slå op dag for dag i <a href="/jagttider-i-dag/">Hvad må jeg jage i dag?</a>.</p>
       </section>""",
     faq_html("Det spørger folk om", JP_FAQ)]
@@ -1489,7 +1489,7 @@ def jagtquiz_page():
         <a class="btn" href="%s" target="_blank" rel="noopener">Hent i App Store</a>
       </div>""" % STORE_JAGTPROVEN
     tool_page("/jagtproeve-quiz/", title, desc, "da", "Jagtprøve-quiz: øv gratis her",
-              "Vælg en længde, og svar løs. Du ser forklaringen og kilden, så snart du har svaret. Intet login.",
+              "Vælg en længde, og svar løs. Du ser forklaringen, så snart du har svaret. Intet login.",
               tool, sections, cta,
               ld(quiz_ld(url, "Jagtprøve-quiz", desc, "da", "Den skriftlige jagtprøve i Danmark"), faq_ld(JP_FAQ)),
               ("/jagtproeve-quiz/", "/en/"))
