@@ -1,0 +1,30 @@
+/* Shared floor for the home page, Wakebird and the hunting pages. Each page has its own look on top. */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,p,ul,ol,figure,fieldset{margin:0;padding:0;border:0}
+ul,ol{list-style:none}
+img,svg{display:block}
+button,input{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance}
+p{text-wrap:pretty}
+:lang(ko){word-break:keep-all}
+:lang(ja) h1,:lang(ja) h2,:lang(zh-Hans) h1,:lang(zh-Hans) h2{word-break:auto-phrase;line-break:strict}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip{position:absolute;left:-999px;top:8px;z-index:90;background:#fff;color:#000;padding:10px 16px;border-radius:10px}
+.skip:focus{left:16px}
+.top{position:absolute;inset:0 0 auto;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(14px + env(safe-area-inset-top)) clamp(18px,4vw,56px) 14px;color:#fff}
+.top .ws{font-weight:800;font-size:20px;letter-spacing:-.03em;text-decoration:none;padding:10px 0}
+.top nav{display:flex;align-items:center;gap:10px}
+.top .get{font-weight:700;font-size:15px;text-decoration:none;background:#fff;color:#07123a;border-radius:99px;padding:11px 18px;white-space:nowrap}
+.lp{position:relative}
+.lp summary{display:flex;align-items:center;gap:7px;list-style:none;cursor:pointer;font-weight:700;font-size:15px;padding:11px 12px;border-radius:99px;white-space:nowrap}
+.lp summary::-webkit-details-marker{display:none}
+.lp summary:hover,.lp[open] summary{background:rgba(255,255,255,.16)}
+.lp ul{position:absolute;right:0;top:calc(100% + 6px);background:#fff;color:#0b1020;border-radius:18px;padding:8px;min-width:190px;box-shadow:0 24px 60px rgba(0,4,24,.4)}
+.lp li a{display:block;padding:10px 14px;border-radius:11px;text-decoration:none;font-weight:600;font-size:16px}
+.lp li a:hover{background:#e8eefc}
+.lp li a[aria-current]{background:#dbe5ff}
+@media(max-width:560px){.top .get{display:none}}

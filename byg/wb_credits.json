@@ -1,0 +1,1513 @@
+[
+  {
+    "id": "nordic-forest",
+    "name": {
+      "en": "Nordic forest",
+      "da": "Nordisk skov",
+      "de": "Nordischer Wald",
+      "es": "Bosque nórdico",
+      "fr": "Forêt nordique",
+      "ja": "北欧の森",
+      "ko": "북유럽 숲",
+      "zh-Hans": "北欧森林"
+    },
+    "file": "nordic-forest.caf",
+    "preview": "nordic-forest-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Blackbird",
+          "da": "Solsort",
+          "de": "Amsel",
+          "es": "Mirlo común",
+          "fr": "Merle noir",
+          "ja": "クロウタドリ",
+          "ko": "대륙검은지빠귀",
+          "zh-Hans": "乌鸫"
+        },
+        "title": "Turdus merula - Common Blackbird XC552186.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Turdus_merula_-_Common_Blackbird_XC552186.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Turdus_merula_-_Common_Blackbird_XC552186.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 3.5,
+        "entrySeconds": 0,
+        "solo": "nordic-forest-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Robin",
+          "da": "Rødhals",
+          "de": "Rotkehlchen",
+          "es": "Petirrojo europeo",
+          "fr": "Rouge-gorge familier",
+          "ja": "ヨーロッパコマドリ",
+          "ko": "유럽울새",
+          "zh-Hans": "欧亚鸲"
+        },
+        "title": "Erithacus rubecula - European Robin XC527484.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Erithacus_rubecula_-_European_Robin_XC527484.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_European_Robin_XC527484.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 0.0,
+        "entrySeconds": 6,
+        "solo": "nordic-forest-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Chaffinch",
+          "da": "Bogfinke",
+          "de": "Buchfink",
+          "es": "Pinzón vulgar",
+          "fr": "Pinson des arbres",
+          "ja": "ズアオアトリ",
+          "ko": "푸른머리되새",
+          "zh-Hans": "苍头燕雀"
+        },
+        "title": "Fringilla coelebs - Common Chaffinch XC538310.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Fringilla_coelebs_-_Common_Chaffinch_XC538310.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_-_Common_Chaffinch_XC538310.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 1.0,
+        "entrySeconds": 12,
+        "solo": "nordic-forest-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Chiffchaff",
+          "da": "Gransanger",
+          "de": "Zilpzalp",
+          "es": "Mosquitero común",
+          "fr": "Pouillot véloce",
+          "ja": "チフチャフ",
+          "ko": "검은다리솔새",
+          "zh-Hans": "叽咋柳莺"
+        },
+        "title": "Phylloscopus collybita - Common Chiffchaff XC571974.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Phylloscopus_collybita_-_Common_Chiffchaff_XC571974.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Phylloscopus_collybita_-_Common_Chiffchaff_XC571974.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Nikita Panfilov",
+        "startSeconds": 5.0,
+        "entrySeconds": 17,
+        "solo": "nordic-forest-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Cuckoo",
+          "da": "Gøg",
+          "de": "Kuckuck",
+          "es": "Cuco común",
+          "fr": "Coucou gris",
+          "ja": "カッコウ",
+          "ko": "뻐꾸기",
+          "zh-Hans": "大杜鹃"
+        },
+        "title": "Cuculus canorus - Common Cuckoo XC552150.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Cuculus_canorus_-_Common_Cuckoo_XC552150.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus_-_Common_Cuckoo_XC552150.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Tommy Andriollo",
+        "startSeconds": 1.0,
+        "entrySeconds": 22,
+        "solo": "nordic-forest-solo-4.m4a"
+      }
+    ],
+    "mixes": [
+      "nordic-forest-mix2.caf",
+      "nordic-forest-mix3.caf"
+    ],
+    "wave3": "nordic-forest-wave3.caf",
+    "lead": {
+      "en": "The blackbird",
+      "da": "Solsorten",
+      "de": "Die Amsel",
+      "es": "El mirlo común",
+      "fr": "Le merle noir",
+      "ja": "クロウタドリが",
+      "ko": "대륙검은지빠귀가",
+      "zh-Hans": "乌鸫"
+    }
+  },
+  {
+    "id": "english-garden",
+    "name": {
+      "en": "English garden",
+      "da": "Engelsk have",
+      "de": "Englischer Garten",
+      "es": "Jardín inglés",
+      "fr": "Jardin anglais",
+      "ja": "イングリッシュガーデン",
+      "ko": "영국 정원",
+      "zh-Hans": "英式花园"
+    },
+    "file": "english-garden.caf",
+    "preview": "english-garden-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Robin",
+          "da": "Rødhals",
+          "de": "Rotkehlchen",
+          "es": "Petirrojo europeo",
+          "fr": "Rouge-gorge familier",
+          "ja": "ヨーロッパコマドリ",
+          "ko": "유럽울새",
+          "zh-Hans": "欧亚鸲"
+        },
+        "title": "Erithacus rubecula - European Robin XC507922.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Erithacus_rubecula_-_European_Robin_XC507922.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_European_Robin_XC507922.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 0.0,
+        "entrySeconds": 0,
+        "solo": "english-garden-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Blackbird",
+          "da": "Solsort",
+          "de": "Amsel",
+          "es": "Mirlo común",
+          "fr": "Merle noir",
+          "ja": "クロウタドリ",
+          "ko": "대륙검은지빠귀",
+          "zh-Hans": "乌鸫"
+        },
+        "title": "Turdus merula - Common Blackbird XC552186.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Turdus_merula_-_Common_Blackbird_XC552186.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Turdus_merula_-_Common_Blackbird_XC552186.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 0.0,
+        "entrySeconds": 6,
+        "solo": "english-garden-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Wren",
+          "da": "Gærdesmutte",
+          "de": "Zaunkönig",
+          "es": "Chochín común",
+          "fr": "Troglodyte mignon",
+          "ja": "ミソサザイ",
+          "ko": "굴뚝새",
+          "zh-Hans": "鹪鹩"
+        },
+        "title": "Troglodytes troglodytes - Eurasian Wren XC461185.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Troglodytes_troglodytes_-_Eurasian_Wren_XC461185.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Troglodytes_troglodytes_-_Eurasian_Wren_XC461185.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 0.0,
+        "entrySeconds": 12,
+        "solo": "english-garden-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Song thrush",
+          "da": "Sangdrossel",
+          "de": "Singdrossel",
+          "es": "Zorzal común",
+          "fr": "Grive musicienne",
+          "ja": "ウタツグミ",
+          "ko": "노래지빠귀",
+          "zh-Hans": "欧歌鸫"
+        },
+        "title": "Turdus philomelos - Song Thrush XC107864.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Turdus_philomelos_-_Song_Thrush_XC107864.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Turdus_philomelos_-_Song_Thrush_XC107864.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Alexander Kurthy",
+        "startSeconds": 12.5,
+        "entrySeconds": 17,
+        "solo": "english-garden-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Great tit",
+          "da": "Musvit",
+          "de": "Kohlmeise",
+          "es": "Carbonero común",
+          "fr": "Mésange charbonnière",
+          "ja": "シジュウカラ",
+          "ko": "박새",
+          "zh-Hans": "大山雀"
+        },
+        "title": "Parus major - Great Tit XC538934.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Parus_major_-_Great_Tit_XC538934.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Parus_major_-_Great_Tit_XC538934.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 1.0,
+        "entrySeconds": 22,
+        "solo": "english-garden-solo-4.m4a"
+      }
+    ],
+    "mixes": [
+      "english-garden-mix2.caf",
+      "english-garden-mix3.caf"
+    ],
+    "wave3": "english-garden-wave3.caf",
+    "lead": {
+      "en": "The robin",
+      "da": "Rødhalsen",
+      "de": "Das Rotkehlchen",
+      "es": "El petirrojo europeo",
+      "fr": "Le rouge-gorge",
+      "ja": "ヨーロッパコマドリが",
+      "ko": "유럽울새가",
+      "zh-Hans": "欧亚鸲"
+    }
+  },
+  {
+    "id": "american-woods",
+    "name": {
+      "en": "American woods",
+      "da": "Amerikansk skov",
+      "de": "Amerikanische Wälder",
+      "es": "Bosque americano",
+      "fr": "Bois américains",
+      "ja": "アメリカの森",
+      "ko": "미국 숲",
+      "zh-Hans": "美洲林地"
+    },
+    "file": "american-woods.caf",
+    "preview": "american-woods-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "American robin",
+          "da": "Vandredrossel",
+          "de": "Wanderdrossel",
+          "es": "Mirlo primavera",
+          "fr": "Merle d'Amérique",
+          "ja": "コマツグミ",
+          "ko": "아메리카울새",
+          "zh-Hans": "旅鸫"
+        },
+        "title": "Turdus migratorius - American Robin XC566186.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Turdus_migratorius_-_American_Robin_XC566186.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Turdus_migratorius_-_American_Robin_XC566186.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "radrat",
+        "startSeconds": 3.5,
+        "entrySeconds": 0,
+        "solo": "american-woods-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Northern cardinal",
+          "da": "Rød kardinal",
+          "de": "Rotkardinal",
+          "es": "Cardenal rojo",
+          "fr": "Cardinal rouge",
+          "ja": "ショウジョウコウカンチョウ",
+          "ko": "홍관조",
+          "zh-Hans": "北美红雀"
+        },
+        "title": "Cardinalis cardinalis - Northern Cardinal XC75501.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Cardinalis_cardinalis_-_Northern_Cardinal_XC75501.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cardinalis_cardinalis_-_Northern_Cardinal_XC75501.mp3",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "artist": "Jonathon Jongsma",
+        "startSeconds": 0.0,
+        "entrySeconds": 6,
+        "solo": "american-woods-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Song sparrow",
+          "da": "Sangspurv",
+          "de": "Singammer",
+          "es": "Gorrión cantor",
+          "fr": "Bruant chanteur",
+          "ja": "ウタスズメ",
+          "ko": "노래참새",
+          "zh-Hans": "歌带鹀"
+        },
+        "title": "Melospiza melodia - Song Sparrow XC570789.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Melospiza_melodia_-_Song_Sparrow_XC570789.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Melospiza_melodia_-_Song_Sparrow_XC570789.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Doug Hynes",
+        "startSeconds": 16.5,
+        "entrySeconds": 12,
+        "solo": "american-woods-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Wood thrush",
+          "da": "Skovdrossel",
+          "de": "Walddrossel",
+          "es": "Zorzal del bosque",
+          "fr": "Grive des bois",
+          "ja": "モリツグミ",
+          "ko": "숲지빠귀",
+          "zh-Hans": "棕林鸫"
+        },
+        "title": "Hylocichla mustelina - Wood Thrush XC105133.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Hylocichla_mustelina_-_Wood_Thrush_XC105133.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Hylocichla_mustelina_-_Wood_Thrush_XC105133.mp3",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "artist": "Jonathon Jongsma",
+        "startSeconds": 5.0,
+        "entrySeconds": 17,
+        "solo": "american-woods-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Carolina wren",
+          "da": "Carolinagærdesmutte",
+          "de": "Carolinazaunkönig",
+          "es": "Chivirín de Carolina",
+          "fr": "Troglodyte de Caroline",
+          "ja": "チャバラマユミソサザイ",
+          "ko": "캐롤라이나굴뚝새",
+          "zh-Hans": "卡罗苇鹪鹩"
+        },
+        "title": "Thryothorus ludovicianus - Carolina Wren XC384609.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Thryothorus_ludovicianus_-_Carolina_Wren_XC384609.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Thryothorus_ludovicianus_-_Carolina_Wren_XC384609.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Matthias Sirch",
+        "startSeconds": 19.0,
+        "entrySeconds": 22,
+        "solo": "american-woods-solo-4.m4a"
+      }
+    ],
+    "mixes": [
+      "american-woods-mix2.caf",
+      "american-woods-mix3.caf"
+    ],
+    "wave3": "american-woods-wave3.caf",
+    "lead": {
+      "en": "The American robin",
+      "da": "Vandredroslen",
+      "de": "Die Wanderdrossel",
+      "es": "El mirlo primavera",
+      "fr": "Le merle d'Amérique",
+      "ja": "コマツグミが",
+      "ko": "아메리카울새가",
+      "zh-Hans": "旅鸫"
+    }
+  },
+  {
+    "id": "danish-beech",
+    "name": {
+      "en": "Danish beech wood",
+      "da": "Dansk bøgeskov",
+      "de": "Dänischer Buchenwald",
+      "es": "Hayedo danés",
+      "fr": "Hêtraie danoise",
+      "ja": "デンマークのブナの森",
+      "ko": "덴마크 너도밤나무 숲",
+      "zh-Hans": "丹麦山毛榉林"
+    },
+    "file": "danish-beech.caf",
+    "preview": "danish-beech-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Blackcap",
+          "da": "Munk",
+          "de": "Mönchsgrasmücke",
+          "es": "Curruca capirotada",
+          "fr": "Fauvette à tête noire",
+          "ja": "ズグロムシクイ",
+          "ko": "검은머리휘파람새",
+          "zh-Hans": "黑顶林莺"
+        },
+        "title": "Sylvia atricapilla - Eurasian Blackcap XC543219.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sylvia_atricapilla_-_Eurasian_Blackcap_XC543219.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Sylvia_atricapilla_-_Eurasian_Blackcap_XC543219.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 46.0,
+        "entrySeconds": 0,
+        "solo": "danish-beech-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Wood warbler",
+          "da": "Skovsanger",
+          "de": "Waldlaubsänger",
+          "es": "Mosquitero silbador",
+          "fr": "Pouillot siffleur",
+          "ja": "モリムシクイ",
+          "ko": "유럽숲솔새",
+          "zh-Hans": "林柳莺"
+        },
+        "title": "Phylloscopus sibilatrix - Wood Warbler XC561036.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Phylloscopus_sibilatrix_-_Wood_Warbler_XC561036.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Phylloscopus_sibilatrix_-_Wood_Warbler_XC561036.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Olivier Grimm",
+        "startSeconds": 7.0,
+        "entrySeconds": 6,
+        "solo": "danish-beech-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Nuthatch",
+          "da": "Spætmejse",
+          "de": "Kleiber",
+          "es": "Trepador azul",
+          "fr": "Sittelle torchepot",
+          "ja": "ゴジュウカラ",
+          "ko": "동고비",
+          "zh-Hans": "茶腹䴓"
+        },
+        "title": "Sitta europaea - Eurasian Nuthatch XC528003.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Sitta_europaea_-_Eurasian_Nuthatch_XC528003.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_-_Eurasian_Nuthatch_XC528003.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 0.0,
+        "entrySeconds": 12,
+        "solo": "danish-beech-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Stock dove",
+          "da": "Huldue",
+          "de": "Hohltaube",
+          "es": "Paloma zurita",
+          "fr": "Pigeon colombin",
+          "ja": "ヒメモリバト",
+          "ko": "분홍가슴비둘기",
+          "zh-Hans": "欧鸽"
+        },
+        "title": "Columba oenas - Stock Dove XC489891.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Columba_oenas_-_Stock_Dove_XC489891.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Columba_oenas_-_Stock_Dove_XC489891.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Hannu Varkki",
+        "startSeconds": 27.5,
+        "entrySeconds": 17,
+        "solo": "danish-beech-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Great spotted woodpecker",
+          "da": "Stor flagspætte",
+          "de": "Buntspecht",
+          "es": "Pico picapinos",
+          "fr": "Pic épeiche",
+          "ja": "アカゲラ",
+          "ko": "오색딱따구리",
+          "zh-Hans": "大斑啄木鸟"
+        },
+        "title": "Dendrocopos major - Great Spotted Woodpecker XC309807.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Dendrocopos_major_-_Great_Spotted_Woodpecker_XC309807.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Dendrocopos_major_-_Great_Spotted_Woodpecker_XC309807.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Alexander Kürthy",
+        "startSeconds": 2.5,
+        "entrySeconds": 22,
+        "solo": "danish-beech-solo-4.m4a"
+      }
+    ],
+    "mixes": [
+      "danish-beech-mix2.caf",
+      "danish-beech-mix3.caf"
+    ],
+    "wave3": "danish-beech-wave3.caf",
+    "lead": {
+      "en": "The blackcap",
+      "da": "Munken",
+      "de": "Die Mönchsgrasmücke",
+      "es": "La curruca capirotada",
+      "fr": "La fauvette à tête noire",
+      "ja": "ズグロムシクイが",
+      "ko": "검은머리휘파람새가",
+      "zh-Hans": "黑顶林莺"
+    }
+  },
+  {
+    "id": "raised-bog",
+    "name": {
+      "en": "Raised bog",
+      "da": "Højmose",
+      "de": "Hochmoor",
+      "es": "Turbera alta",
+      "fr": "Tourbière bombée",
+      "ja": "高層湿原",
+      "ko": "고층습원",
+      "zh-Hans": "高位沼泽"
+    },
+    "file": "raised-bog.caf",
+    "preview": "raised-bog-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Skylark",
+          "da": "Sanglærke",
+          "de": "Feldlerche",
+          "es": "Alondra común",
+          "fr": "Alouette des champs",
+          "ja": "ヒバリ",
+          "ko": "종다리",
+          "zh-Hans": "云雀"
+        },
+        "title": "Alauda arvensis - Eurasian Skylark XC484052.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 0.0,
+        "entrySeconds": 0,
+        "solo": "raised-bog-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Meadow pipit",
+          "da": "Engpiber",
+          "de": "Wiesenpieper",
+          "es": "Bisbita pratense",
+          "fr": "Pipit farlouse",
+          "ja": "マキバタヒバリ",
+          "ko": "밭종다리",
+          "zh-Hans": "草地鹨"
+        },
+        "title": "Anthus pratensis - Meadow Pipit XC493970.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Anthus_pratensis_-_Meadow_Pipit_XC493970.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Anthus_pratensis_-_Meadow_Pipit_XC493970.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 0.0,
+        "entrySeconds": 6,
+        "solo": "raised-bog-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Curlew",
+          "da": "Storspove",
+          "de": "Großer Brachvogel",
+          "es": "Zarapito real",
+          "fr": "Courlis cendré",
+          "ja": "ダイシャクシギ",
+          "ko": "마도요",
+          "zh-Hans": "白腰杓鹬"
+        },
+        "title": "Numenius arquata - Eurasian Curlew XC432918.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Numenius_arquata_-_Eurasian_Curlew_XC432918.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Numenius_arquata_-_Eurasian_Curlew_XC432918.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Joost van Bruggen",
+        "startSeconds": 57.0,
+        "entrySeconds": 12,
+        "solo": "raised-bog-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Snipe",
+          "da": "Dobbeltbekkasin",
+          "de": "Bekassine",
+          "es": "Agachadiza común",
+          "fr": "Bécassine des marais",
+          "ja": "タシギ",
+          "ko": "꺅도요",
+          "zh-Hans": "扇尾沙锥"
+        },
+        "title": "Gallinago gallinago - Common Snipe XC433287.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Gallinago_gallinago_-_Common_Snipe_XC433287.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Gallinago_gallinago_-_Common_Snipe_XC433287.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Joost van Bruggen",
+        "startSeconds": 0.0,
+        "entrySeconds": 17,
+        "solo": "raised-bog-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Common crane",
+          "da": "Trane",
+          "de": "Kranich",
+          "es": "Grulla común",
+          "fr": "Grue cendrée",
+          "ja": "クロヅル",
+          "ko": "검은목두루미",
+          "zh-Hans": "灰鹤"
+        },
+        "title": "Grus grus - Common Crane XC596509.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Grus_grus_-_Common_Crane_XC596509.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Grus_grus_-_Common_Crane_XC596509.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 24.5,
+        "entrySeconds": 22,
+        "solo": "raised-bog-solo-4.m4a"
+      }
+    ],
+    "mixes": [
+      "raised-bog-mix2.caf",
+      "raised-bog-mix3.caf"
+    ],
+    "wave3": "raised-bog-wave3.caf",
+    "lead": {
+      "en": "The skylark",
+      "da": "Sanglærken",
+      "de": "Die Feldlerche",
+      "es": "La alondra común",
+      "fr": "L'alouette des champs",
+      "ja": "ヒバリが",
+      "ko": "종다리가",
+      "zh-Hans": "云雀"
+    }
+  },
+  {
+    "id": "mediterranean",
+    "name": {
+      "en": "Mediterranean morning",
+      "da": "Middelhavsmorgen",
+      "de": "Mittelmeermorgen",
+      "es": "Mañana mediterránea",
+      "fr": "Aube méditerranéenne",
+      "ja": "地中海の朝",
+      "ko": "지중해의 아침",
+      "zh-Hans": "地中海之晨"
+    },
+    "file": "mediterranean.caf",
+    "preview": "mediterranean-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Nightingale",
+          "da": "Sydlig nattergal",
+          "de": "Nachtigall",
+          "es": "Ruiseñor común",
+          "fr": "Rossignol philomèle",
+          "ja": "サヨナキドリ",
+          "ko": "나이팅게일",
+          "zh-Hans": "夜莺"
+        },
+        "title": "Luscinia megarhynchos - Common Nightingale XC546171.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Luscinia_megarhynchos_-_Common_Nightingale_XC546171.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Luscinia_megarhynchos_-_Common_Nightingale_XC546171.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 15.0,
+        "entrySeconds": 0,
+        "solo": "mediterranean-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Serin",
+          "da": "Gulirisk",
+          "de": "Girlitz",
+          "es": "Verdecillo",
+          "fr": "Serin cini",
+          "ja": "セリン",
+          "ko": "세린",
+          "zh-Hans": "欧洲丝雀"
+        },
+        "title": "Serinus serinus - European Serin XC471334.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Serinus_serinus_-_European_Serin_XC471334.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Serinus_serinus_-_European_Serin_XC471334.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 13.0,
+        "entrySeconds": 6,
+        "solo": "mediterranean-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Sardinian warbler",
+          "da": "Sorthovedet sanger",
+          "de": "Samtkopf-Grasmücke",
+          "es": "Curruca cabecinegra",
+          "fr": "Fauvette mélanocéphale",
+          "ja": "クロガシラムシクイ",
+          "ko": "사르데냐휘파람새",
+          "zh-Hans": "黑头林莺"
+        },
+        "title": "Sardinian Warbler (Curruca melanocephala) - Parc Natural de s'Albufera, Spain 2022-04-18.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Sardinian_Warbler_%28Curruca_melanocephala%29_-_Parc_Natural_de_s%27Albufera%2C_Spain_2022-04-18.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Sardinian_Warbler_(Curruca_melanocephala)_-_Parc_Natural_de_s%27Albufera,_Spain_2022-04-18.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Ryan Hodnett",
+        "startSeconds": 0.0,
+        "entrySeconds": 12,
+        "solo": "mediterranean-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Turtle dove",
+          "da": "Turteldue",
+          "de": "Turteltaube",
+          "es": "Tórtola europea",
+          "fr": "Tourterelle des bois",
+          "ja": "コキジバト",
+          "ko": "유럽멧비둘기",
+          "zh-Hans": "欧斑鸠"
+        },
+        "title": "Streptopelia turtur - European Turtle Dove XC582028.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Streptopelia_turtur_-_European_Turtle_Dove_XC582028.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Streptopelia_turtur_-_European_Turtle_Dove_XC582028.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 73.0,
+        "entrySeconds": 17,
+        "solo": "mediterranean-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Hoopoe",
+          "da": "Hærfugl",
+          "de": "Wiedehopf",
+          "es": "Abubilla",
+          "fr": "Huppe fasciée",
+          "ja": "ヤツガシラ",
+          "ko": "후투티",
+          "zh-Hans": "戴胜"
+        },
+        "title": "Upupa epops - Eurasian Hoopoe XC108366.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Upupa_epops_-_Eurasian_Hoopoe_XC108366.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Upupa_epops_-_Eurasian_Hoopoe_XC108366.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Alexander Kurthy",
+        "startSeconds": 8.0,
+        "entrySeconds": 22,
+        "solo": "mediterranean-solo-4.m4a"
+      }
+    ],
+    "mixes": [
+      "mediterranean-mix2.caf",
+      "mediterranean-mix3.caf"
+    ],
+    "wave3": "mediterranean-wave3.caf",
+    "lead": {
+      "en": "The nightingale",
+      "da": "Nattergalen",
+      "de": "Die Nachtigall",
+      "es": "El ruiseñor común",
+      "fr": "Le rossignol",
+      "ja": "サヨナキドリが",
+      "ko": "나이팅게일이",
+      "zh-Hans": "夜莺"
+    }
+  },
+  {
+    "id": "australian-bush",
+    "name": {
+      "en": "Australian bush",
+      "da": "Australsk bush",
+      "de": "Australischer Busch",
+      "es": "Monte australiano",
+      "fr": "Brousse australienne",
+      "ja": "オーストラリアのブッシュ",
+      "ko": "호주 부시",
+      "zh-Hans": "澳洲灌木丛"
+    },
+    "file": "australian-bush.caf",
+    "preview": "australian-bush-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Australian magpie",
+          "da": "Australsk fløjtefugl",
+          "de": "Flötenvogel",
+          "es": "Flautista australiano",
+          "fr": "Cassican flûteur",
+          "ja": "カササギフエガラス",
+          "ko": "호주까치",
+          "zh-Hans": "黑背钟鹊"
+        },
+        "title": "Magpiesong.ogg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Magpiesong.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Magpiesong.ogg",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Meganesia",
+        "startSeconds": 0.0,
+        "entrySeconds": 0,
+        "solo": "australian-bush-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Grey butcherbird",
+          "da": "Grå slagterfugl",
+          "de": "Graurücken-Krähenwürger",
+          "es": "Carnicero gris",
+          "fr": "Cassican à collier",
+          "ja": "ハイイロモズガラス",
+          "ko": "회색백정새",
+          "zh-Hans": "灰钟鹊"
+        },
+        "title": "Cracticus torquatus - Grey Butcherbird XC446857.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Cracticus_torquatus_-_Grey_Butcherbird_XC446857.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cracticus_torquatus_-_Grey_Butcherbird_XC446857.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "James Ray",
+        "startSeconds": 2.0,
+        "entrySeconds": 6,
+        "solo": "australian-bush-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Golden whistler",
+          "da": "Almindelig fløjter",
+          "de": "Gelbbauch-Dickkopf",
+          "es": "Silbador dorado",
+          "fr": "Siffleur doré",
+          "ja": "キバラモズヒタキ",
+          "ko": "황금휘파람새",
+          "zh-Hans": "金啸鹟"
+        },
+        "title": "Pachycephala pectoralis - Australian Golden Whistler XC446853.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Pachycephala_pectoralis_-_Australian_Golden_Whistler_XC446853.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Pachycephala_pectoralis_-_Australian_Golden_Whistler_XC446853.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "James Ray",
+        "startSeconds": 33.0,
+        "entrySeconds": 12,
+        "solo": "australian-bush-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Eastern whipbird",
+          "da": "Østlig piskedrossel",
+          "de": "Schwarzschopfflöter",
+          "es": "Látigo oriental",
+          "fr": "Psophode à tête noire",
+          "ja": "ムナグロシラヒゲドリ",
+          "ko": "동부채찍새",
+          "zh-Hans": "东方鞭鸟"
+        },
+        "title": "Psophodes olivaceus - Eastern Whipbird XC442271.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Psophodes_olivaceus_-_Eastern_Whipbird_XC442271.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Psophodes_olivaceus_-_Eastern_Whipbird_XC442271.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "James Ray",
+        "startSeconds": 2.5,
+        "entrySeconds": 17,
+        "solo": "australian-bush-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Laughing kookaburra",
+          "da": "Latterfugl",
+          "de": "Jägerliest",
+          "es": "Cucaburra común",
+          "fr": "Martin-chasseur géant",
+          "ja": "ワライカワセミ",
+          "ko": "웃음물총새",
+          "zh-Hans": "笑翠鸟"
+        },
+        "title": "LaughingKookaburra.ogg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/LaughingKookaburra.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:LaughingKookaburra.ogg",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "artist": "Kuco",
+        "startSeconds": 6.5,
+        "entrySeconds": 22,
+        "solo": "australian-bush-solo-4.m4a"
+      }
+    ],
+    "mixes": [
+      "australian-bush-mix2.caf",
+      "australian-bush-mix3.caf"
+    ],
+    "wave3": "australian-bush-wave3.caf",
+    "lead": {
+      "en": "The Australian magpie",
+      "da": "Den australske fløjtefugl",
+      "de": "Der Flötenvogel",
+      "es": "El flautista australiano",
+      "fr": "Le cassican flûteur",
+      "ja": "カササギフエガラスが",
+      "ko": "호주까치가",
+      "zh-Hans": "黑背钟鹊"
+    }
+  },
+  {
+    "id": "spring-dawn",
+    "name": {
+      "en": "Spring dawn",
+      "da": "Forårsmorgen",
+      "de": "Frühlingsmorgen",
+      "es": "Amanecer de primavera",
+      "fr": "Aube de printemps",
+      "ja": "春の夜明け",
+      "ko": "봄 새벽",
+      "zh-Hans": "春日黎明"
+    },
+    "file": "spring-dawn.caf",
+    "preview": "spring-dawn-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Chiffchaff",
+          "da": "Gransanger",
+          "de": "Zilpzalp",
+          "es": "Mosquitero común",
+          "fr": "Pouillot véloce",
+          "ja": "チフチャフ",
+          "ko": "검은다리솔새",
+          "zh-Hans": "叽咋柳莺"
+        },
+        "title": "Phylloscopus collybita - Common Chiffchaff XC571974.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Phylloscopus_collybita_-_Common_Chiffchaff_XC571974.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Phylloscopus_collybita_-_Common_Chiffchaff_XC571974.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Nikita Panfilov",
+        "startSeconds": 0.0,
+        "entrySeconds": 0,
+        "solo": "spring-dawn-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Blackbird",
+          "da": "Solsort",
+          "de": "Amsel",
+          "es": "Mirlo común",
+          "fr": "Merle noir",
+          "ja": "クロウタドリ",
+          "ko": "대륙검은지빠귀",
+          "zh-Hans": "乌鸫"
+        },
+        "title": "Turdus merula - Common Blackbird XC552186.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Turdus_merula_-_Common_Blackbird_XC552186.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Turdus_merula_-_Common_Blackbird_XC552186.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 9.5,
+        "entrySeconds": 6,
+        "solo": "spring-dawn-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Chaffinch",
+          "da": "Bogfinke",
+          "de": "Buchfink",
+          "es": "Pinzón vulgar",
+          "fr": "Pinson des arbres",
+          "ja": "ズアオアトリ",
+          "ko": "푸른머리되새",
+          "zh-Hans": "苍头燕雀"
+        },
+        "title": "Fringilla coelebs - Common Chaffinch XC538310.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Fringilla_coelebs_-_Common_Chaffinch_XC538310.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Fringilla_coelebs_-_Common_Chaffinch_XC538310.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 1.0,
+        "entrySeconds": 12,
+        "solo": "spring-dawn-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Blackcap",
+          "da": "Munk",
+          "de": "Mönchsgrasmücke",
+          "es": "Curruca capirotada",
+          "fr": "Fauvette à tête noire",
+          "ja": "ズグロムシクイ",
+          "ko": "검은머리휘파람새",
+          "zh-Hans": "黑顶林莺"
+        },
+        "title": "Sylvia atricapilla - Eurasian Blackcap XC543219.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sylvia_atricapilla_-_Eurasian_Blackcap_XC543219.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Sylvia_atricapilla_-_Eurasian_Blackcap_XC543219.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 63.0,
+        "entrySeconds": 17,
+        "solo": "spring-dawn-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Cuckoo",
+          "da": "Gøg",
+          "de": "Kuckuck",
+          "es": "Cuco común",
+          "fr": "Coucou gris",
+          "ja": "カッコウ",
+          "ko": "뻐꾸기",
+          "zh-Hans": "大杜鹃"
+        },
+        "title": "Cuculus canorus - Common Cuckoo XC552150.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Cuculus_canorus_-_Common_Cuckoo_XC552150.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cuculus_canorus_-_Common_Cuckoo_XC552150.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Tommy Andriollo",
+        "startSeconds": 1.0,
+        "entrySeconds": 22,
+        "solo": "spring-dawn-solo-4.m4a"
+      }
+    ],
+    "season": "spring",
+    "mixes": [
+      "spring-dawn-mix2.caf",
+      "spring-dawn-mix3.caf"
+    ],
+    "wave3": "spring-dawn-wave3.caf",
+    "lead": {
+      "en": "The chiffchaff",
+      "da": "Gransangeren",
+      "de": "Der Zilpzalp",
+      "es": "El mosquitero común",
+      "fr": "Le pouillot véloce",
+      "ja": "チフチャフが",
+      "ko": "검은다리솔새가",
+      "zh-Hans": "叽咋柳莺"
+    }
+  },
+  {
+    "id": "midsummer",
+    "name": {
+      "en": "Midsummer",
+      "da": "Midsommer",
+      "de": "Mittsommer",
+      "es": "Pleno verano",
+      "fr": "Plein été",
+      "ja": "夏至のころ",
+      "ko": "한여름",
+      "zh-Hans": "仲夏"
+    },
+    "file": "midsummer.caf",
+    "preview": "midsummer-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Wren",
+          "da": "Gærdesmutte",
+          "de": "Zaunkönig",
+          "es": "Chochín común",
+          "fr": "Troglodyte mignon",
+          "ja": "ミソサザイ",
+          "ko": "굴뚝새",
+          "zh-Hans": "鹪鹩"
+        },
+        "title": "Troglodytes troglodytes - Eurasian Wren XC461185.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Troglodytes_troglodytes_-_Eurasian_Wren_XC461185.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Troglodytes_troglodytes_-_Eurasian_Wren_XC461185.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 0.0,
+        "entrySeconds": 0,
+        "solo": "midsummer-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Blackcap",
+          "da": "Munk",
+          "de": "Mönchsgrasmücke",
+          "es": "Curruca capirotada",
+          "fr": "Fauvette à tête noire",
+          "ja": "ズグロムシクイ",
+          "ko": "검은머리휘파람새",
+          "zh-Hans": "黑顶林莺"
+        },
+        "title": "Sylvia atricapilla - Eurasian Blackcap XC543219.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sylvia_atricapilla_-_Eurasian_Blackcap_XC543219.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Sylvia_atricapilla_-_Eurasian_Blackcap_XC543219.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 46.0,
+        "entrySeconds": 6,
+        "solo": "midsummer-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Blackbird",
+          "da": "Solsort",
+          "de": "Amsel",
+          "es": "Mirlo común",
+          "fr": "Merle noir",
+          "ja": "クロウタドリ",
+          "ko": "대륙검은지빠귀",
+          "zh-Hans": "乌鸫"
+        },
+        "title": "Turdus merula - Common Blackbird XC552186.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Turdus_merula_-_Common_Blackbird_XC552186.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Turdus_merula_-_Common_Blackbird_XC552186.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 15.5,
+        "entrySeconds": 12,
+        "solo": "midsummer-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Chiffchaff",
+          "da": "Gransanger",
+          "de": "Zilpzalp",
+          "es": "Mosquitero común",
+          "fr": "Pouillot véloce",
+          "ja": "チフチャフ",
+          "ko": "검은다리솔새",
+          "zh-Hans": "叽咋柳莺"
+        },
+        "title": "Phylloscopus collybita - Common Chiffchaff XC571974.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Phylloscopus_collybita_-_Common_Chiffchaff_XC571974.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Phylloscopus_collybita_-_Common_Chiffchaff_XC571974.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Nikita Panfilov",
+        "startSeconds": 5.0,
+        "entrySeconds": 17,
+        "solo": "midsummer-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Skylark",
+          "da": "Sanglærke",
+          "de": "Feldlerche",
+          "es": "Alondra común",
+          "fr": "Alouette des champs",
+          "ja": "ヒバリ",
+          "ko": "종다리",
+          "zh-Hans": "云雀"
+        },
+        "title": "Alauda arvensis - Eurasian Skylark XC484052.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Alauda_arvensis_-_Eurasian_Skylark_XC484052.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Marie-Lan Taÿ Pamart",
+        "startSeconds": 7.5,
+        "entrySeconds": 22,
+        "solo": "midsummer-solo-4.m4a"
+      }
+    ],
+    "season": "summer",
+    "mixes": [
+      "midsummer-mix2.caf",
+      "midsummer-mix3.caf"
+    ],
+    "wave3": "midsummer-wave3.caf",
+    "lead": {
+      "en": "The wren",
+      "da": "Gærdesmutten",
+      "de": "Der Zaunkönig",
+      "es": "El chochín común",
+      "fr": "Le troglodyte mignon",
+      "ja": "ミソサザイが",
+      "ko": "굴뚝새가",
+      "zh-Hans": "鹪鹩"
+    }
+  },
+  {
+    "id": "autumn-dawn",
+    "name": {
+      "en": "Autumn dawn",
+      "da": "Efterårsmorgen",
+      "de": "Herbstmorgen",
+      "es": "Amanecer de otoño",
+      "fr": "Aube d'automne",
+      "ja": "秋の夜明け",
+      "ko": "가을 새벽",
+      "zh-Hans": "秋日黎明"
+    },
+    "file": "autumn-dawn.caf",
+    "preview": "autumn-dawn-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Nuthatch",
+          "da": "Spætmejse",
+          "de": "Kleiber",
+          "es": "Trepador azul",
+          "fr": "Sittelle torchepot",
+          "ja": "ゴジュウカラ",
+          "ko": "동고비",
+          "zh-Hans": "茶腹䴓"
+        },
+        "title": "Sitta europaea - Eurasian Nuthatch XC528003.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Sitta_europaea_-_Eurasian_Nuthatch_XC528003.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Sitta_europaea_-_Eurasian_Nuthatch_XC528003.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 0.0,
+        "entrySeconds": 0,
+        "solo": "autumn-dawn-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Robin",
+          "da": "Rødhals",
+          "de": "Rotkehlchen",
+          "es": "Petirrojo europeo",
+          "fr": "Rouge-gorge familier",
+          "ja": "ヨーロッパコマドリ",
+          "ko": "유럽울새",
+          "zh-Hans": "欧亚鸲"
+        },
+        "title": "Erithacus rubecula - European Robin XC527484.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Erithacus_rubecula_-_European_Robin_XC527484.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_European_Robin_XC527484.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 0.0,
+        "entrySeconds": 6,
+        "solo": "autumn-dawn-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Great tit",
+          "da": "Musvit",
+          "de": "Kohlmeise",
+          "es": "Carbonero común",
+          "fr": "Mésange charbonnière",
+          "ja": "シジュウカラ",
+          "ko": "박새",
+          "zh-Hans": "大山雀"
+        },
+        "title": "Parus major - Great Tit XC538934.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Parus_major_-_Great_Tit_XC538934.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Parus_major_-_Great_Tit_XC538934.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 0.0,
+        "entrySeconds": 12,
+        "solo": "autumn-dawn-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Blue tit",
+          "da": "Blåmejse",
+          "de": "Blaumeise",
+          "es": "Herrerillo común",
+          "fr": "Mésange bleue",
+          "ja": "アオガラ",
+          "ko": "푸른박새",
+          "zh-Hans": "蓝山雀"
+        },
+        "title": "Cyanistes caeruleus - Eurasian Blue Tit XC489828.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC489828.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC489828.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Hannu Varkki",
+        "startSeconds": 6.0,
+        "entrySeconds": 17,
+        "solo": "autumn-dawn-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Tawny owl",
+          "da": "Natugle",
+          "de": "Waldkauz",
+          "es": "Cárabo común",
+          "fr": "Chouette hulotte",
+          "ja": "モリフクロウ",
+          "ko": "올빼미",
+          "zh-Hans": "灰林鸮"
+        },
+        "title": "Strix aluco - Tawny Owl XC583836.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Strix_aluco_-_Tawny_Owl_XC583836.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Strix_aluco_-_Tawny_Owl_XC583836.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Alvaro Ortiz Troncoso",
+        "startSeconds": 114.0,
+        "entrySeconds": 22,
+        "solo": "autumn-dawn-solo-4.m4a"
+      }
+    ],
+    "season": "autumn",
+    "mixes": [
+      "autumn-dawn-mix2.caf",
+      "autumn-dawn-mix3.caf"
+    ],
+    "wave3": "autumn-dawn-wave3.caf",
+    "lead": {
+      "en": "The nuthatch",
+      "da": "Spætmejsen",
+      "de": "Der Kleiber",
+      "es": "El trepador azul",
+      "fr": "La sittelle torchepot",
+      "ja": "ゴジュウカラが",
+      "ko": "동고비가",
+      "zh-Hans": "茶腹䴓"
+    }
+  },
+  {
+    "id": "winter-dawn",
+    "name": {
+      "en": "Winter dawn",
+      "da": "Vintermorgen",
+      "de": "Wintermorgen",
+      "es": "Amanecer de invierno",
+      "fr": "Aube d'hiver",
+      "ja": "冬の夜明け",
+      "ko": "겨울 새벽",
+      "zh-Hans": "冬日黎明"
+    },
+    "file": "winter-dawn.caf",
+    "preview": "winter-dawn-preview.m4a",
+    "credits": [
+      {
+        "bird": {
+          "en": "Great tit",
+          "da": "Musvit",
+          "de": "Kohlmeise",
+          "es": "Carbonero común",
+          "fr": "Mésange charbonnière",
+          "ja": "シジュウカラ",
+          "ko": "박새",
+          "zh-Hans": "大山雀"
+        },
+        "title": "Parus major - Great Tit XC538934.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Parus_major_-_Great_Tit_XC538934.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Parus_major_-_Great_Tit_XC538934.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 3.5,
+        "entrySeconds": 0,
+        "solo": "winter-dawn-solo-0.m4a"
+      },
+      {
+        "bird": {
+          "en": "Robin",
+          "da": "Rødhals",
+          "de": "Rotkehlchen",
+          "es": "Petirrojo europeo",
+          "fr": "Rouge-gorge familier",
+          "ja": "ヨーロッパコマドリ",
+          "ko": "유럽울새",
+          "zh-Hans": "欧亚鸲"
+        },
+        "title": "Erithacus rubecula - European Robin XC527484.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Erithacus_rubecula_-_European_Robin_XC527484.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_-_European_Robin_XC527484.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 0.0,
+        "entrySeconds": 6,
+        "solo": "winter-dawn-solo-1.m4a"
+      },
+      {
+        "bird": {
+          "en": "Song thrush",
+          "da": "Sangdrossel",
+          "de": "Singdrossel",
+          "es": "Zorzal común",
+          "fr": "Grive musicienne",
+          "ja": "ウタツグミ",
+          "ko": "노래지빠귀",
+          "zh-Hans": "欧歌鸫"
+        },
+        "title": "Turdus philomelos - Song Thrush XC107864.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Turdus_philomelos_-_Song_Thrush_XC107864.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Turdus_philomelos_-_Song_Thrush_XC107864.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Alexander Kurthy",
+        "startSeconds": 12.5,
+        "entrySeconds": 12,
+        "solo": "winter-dawn-solo-2.m4a"
+      },
+      {
+        "bird": {
+          "en": "Blue tit",
+          "da": "Blåmejse",
+          "de": "Blaumeise",
+          "es": "Herrerillo común",
+          "fr": "Mésange bleue",
+          "ja": "アオガラ",
+          "ko": "푸른박새",
+          "zh-Hans": "蓝山雀"
+        },
+        "title": "Cyanistes caeruleus - Eurasian Blue Tit XC541811.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC541811.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Cyanistes_caeruleus_-_Eurasian_Blue_Tit_XC541811.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Benoît Van Hecke",
+        "startSeconds": 34.5,
+        "entrySeconds": 17,
+        "solo": "winter-dawn-solo-3.m4a"
+      },
+      {
+        "bird": {
+          "en": "Tawny owl",
+          "da": "Natugle",
+          "de": "Waldkauz",
+          "es": "Cárabo común",
+          "fr": "Chouette hulotte",
+          "ja": "モリフクロウ",
+          "ko": "올빼미",
+          "zh-Hans": "灰林鸮"
+        },
+        "title": "Strix aluco - Tawny Owl XC583840.mp3",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Strix_aluco_-_Tawny_Owl_XC583840.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "page": "https://commons.wikimedia.org/wiki/File:Strix_aluco_-_Tawny_Owl_XC583840.mp3",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "artist": "Alvaro Ortiz Troncoso",
+        "startSeconds": 0.0,
+        "entrySeconds": 22,
+        "solo": "winter-dawn-solo-4.m4a"
+      }
+    ],
+    "season": "winter",
+    "mixes": [
+      "winter-dawn-mix2.caf",
+      "winter-dawn-mix3.caf"
+    ],
+    "wave3": "winter-dawn-wave3.caf",
+    "lead": {
+      "en": "The great tit",
+      "da": "Musvitten",
+      "de": "Die Kohlmeise",
+      "es": "El carbonero común",
+      "fr": "La mésange charbonnière",
+      "ja": "シジュウカラが",
+      "ko": "박새가",
+      "zh-Hans": "大山雀"
+    }
+  }
+]

@@ -97,7 +97,7 @@ LANG = {
   "app_icon_alt": "Jagtprøven app-ikon",
 
   "stats": [
-    ("522", "spørgsmål med forklaring"),
+    ("521", "spørgsmål med forklaring"),
     ("100", "vildtarter med foto"),
     ("41", "arters jagttider"),
     ("40", "spørgsmål i et prøvesæt på tid"),
@@ -107,7 +107,7 @@ LANG = {
   "disclaimer_body": "Jagtprøven er ikke tilknyttet Naturstyrelsen eller Miljøministeriet. Spørgsmålene er skrevet til appen ud fra det offentlige pensum — det er ikke prøvens egne spørgsmål.",
 
   "highlights": [
-    ("Hele teorien, ikke en stikprøve.", "522 spørgsmål fordelt på alle otte emner og prøvens seks sektioner, og et prøvesæt på 40 spørgsmål og 30 minutter, som på dagen."),
+    ("Hele teorien, ikke en stikprøve.", "521 spørgsmål fordelt på alle otte emner og prøvens seks sektioner, og et prøvesæt på 40 spørgsmål og 30 minutter, som på dagen."),
     ("Arterne, som prøven spørger til dem.", "100 vildtarter med foto, kendetegn og de arter, de forveksles med — og en fotoquiz med tre arter fra samme gruppe."),
     ("Du får at vide, hvor du er svag.", "Appen følger din statistik emne for emne og peger på det, du taber point på — så du øver det rigtige inden prøven."),
   ],
@@ -115,7 +115,7 @@ LANG = {
   "features_head": "Hvad du får",
   "features_sub": "Du lærer ikke facit udenad. Hvert spørgsmål fortæller hvorfor svaret er rigtigt, så reglen bag sidder fast, når prøven stiller den på en ny måde.",
   "features": [
-    ("522 spørgsmål med forklaring", "Hvert eneste spørgsmål fortæller, hvorfor svaret er rigtigt. Du forstår reglen bag i stedet for at lære facit udenad."),
+    ("521 spørgsmål med forklaring", "Hvert eneste spørgsmål fortæller, hvorfor svaret er rigtigt. Du forstår reglen bag i stedet for at lære facit udenad."),
     ("Prøvesæt under tid", "40 spørgsmål på 30 minutter, bestået ved 36 rigtige — nøjagtig som på dagen, med sektion for sektion bagefter."),
     ("Ser dine svage emner", "Appen følger din statistik pr. emne og peger på, hvor du taber point — så du øver det rigtige."),
     ("Øv hvor som helst", "Appen virker helt uden netforbindelse, så du kan tage en runde i bilen, i skjulet eller i pausen på arbejde."),
@@ -277,7 +277,7 @@ LANG = {
   "app_icon_alt": "Jagtprøven app icon",
 
   "stats": [
-    ("522", "questions, each explained"),
+    ("521", "questions, each explained"),
     ("100", "species with photos"),
     ("41", "species' hunting seasons"),
     ("40", "questions in a timed mock exam"),
@@ -287,7 +287,7 @@ LANG = {
   "disclaimer_body": "Jagtprøven is not affiliated with the Danish Nature Agency or the Ministry of the Environment. The questions were written for the app from the public syllabus — they are not the exam's own questions.",
 
   "highlights": [
-    ("The whole syllabus, not a sample.", "522 questions across all eight topics and the exam's six sections, plus a 40-question, 30-minute mock exam like the real day."),
+    ("The whole syllabus, not a sample.", "521 questions across all eight topics and the exam's six sections, plus a 40-question, 30-minute mock exam like the real day."),
     ("The species, the way the exam asks about them.", "100 species with photos, field marks and the species they get confused with — plus a photo quiz with three species from the same group."),
     ("You find out where you are weak.", "The app tracks your stats topic by topic and points at what is costing you points — so you practise the right thing before the exam."),
   ],
@@ -295,7 +295,7 @@ LANG = {
   "features_head": "What you get",
   "features_sub": "You don't memorise the answer key. Every question tells you why the answer is right, so the rule behind it sticks when the exam asks it a different way.",
   "features": [
-    ("522 questions, each explained", "Every single question tells you why the answer is right. You understand the rule behind it instead of memorising the answer key."),
+    ("521 questions, each explained", "Every single question tells you why the answer is right. You understand the rule behind it instead of memorising the answer key."),
     ("Timed mock exam", "40 questions in 30 minutes, 36 to pass — exactly like the day, with a section-by-section breakdown afterwards."),
     ("Spots your weak topics", "The app tracks your stats per topic and points at where you are losing points — so you practise the right thing."),
     ("Practise anywhere", "The app works with no connection at all, so you can take a round in the car, in the hide or on your break at work."),
@@ -465,8 +465,8 @@ APPS = [
          tools={"da": [("Gratis quiz", "/jagtproeve-quiz/"), ("Hvad må jeg jage i dag?", "/jagttider-i-dag/")], "en": [("Free quiz (in Danish)", "/jagtproeve-quiz/"), ("Seasons today (in Danish)", "/jagttider-i-dag/")]},
          kind={"da": "Jagttegnsprøven", "en": "Danish hunting exam · In Danish"},
          line={"da": "Bestå jagtprøven første gang.", "en": "Pass the hunting exam the first time."},
-         desc={"da": "522 spørgsmål med forklaring på hvert svar, alle 100 vildtarter med foto og de jagttider, der gælder lige nu. Til iPhone.",
-               "en": "522 questions with every answer explained, all 100 species with photos, and the seasons that apply right now. For iPhone."},
+         desc={"da": "521 spørgsmål med forklaring på hvert svar, alle 100 vildtarter med foto og de jagttider, der gælder lige nu. Til iPhone.",
+               "en": "521 questions with every answer explained, all 100 species with photos, and the seasons that apply right now. For iPhone."},
          store=STORE_JAGTPROVEN, page="/jagtproven/",
          priv={"da": "/privacy/jagtproven.html", "en": "/privacy/jagtproven.html"},
          sup={"da": "/support.html", "en": "/en/support.html"},
@@ -1144,7 +1144,11 @@ TWIN_PRIVACY = ("/privacy/", "/en/privacy/")
 
 WRITTEN = []
 _page = page
+# The home pages and the app pages are made by byg/ (hjem.py, wakebird.py, jagt.py), never here.
+MADE_IN_BYG = ("/", "/en/", "/jagtproven/", "/en/jagtproven/")
 def page(path, *a, **k):
+    if path in MADE_IN_BYG:
+        return
     WRITTEN.append(path if not path.endswith("/") else path + "index.html")
     _page(path, *a, **k)
 
@@ -1154,7 +1158,7 @@ def page(path, *a, **k):
 # Source: Viden/site-articles/*.md in the factory repo (front matter + a small
 # Markdown subset). Danish pieces go to /artikler/, English to /en/articles/.
 
-ARTICLE_SRC = os.path.join("..", "..", "Viden", "site-articles")
+ARTICLE_SRC = os.environ.get("ARTICLE_SRC") or os.path.join("..", "..", "Viden", "site-articles")
 ARTICLE_APPS = {
     "jagtproven": dict(lang="da", name="Jagtprøven", store=STORE_JAGTPROVEN,
                        line="Øv til jagtprøven på iPhone. Appen er ikke officiel.", btn="Hent i App Store"),
@@ -1485,7 +1489,7 @@ def jagtquiz_page():
     faq_html("Det spørger folk om", JP_FAQ)]
     cta = """      <div class="article-cta">
         <img src="/assets/apps/icons/jagtproven.webp" width="64" height="64" alt="" loading="lazy">
-        <div><strong>Hele teorien i Jagtprøven</strong><p>Quizzen er et udsnit fra min app. Appen har 522 spørgsmål med en forklaring på hvert svar, prøvesæt på tid og alle 100 vildtarter med foto. Den er uafhængig af myndighederne.</p></div>
+        <div><strong>Hele teorien i Jagtprøven</strong><p>Quizzen er et udsnit fra min app. Appen har 521 spørgsmål med en forklaring på hvert svar, prøvesæt på tid og alle 100 vildtarter med foto. Den er uafhængig af myndighederne.</p></div>
         <a class="btn" href="%s" target="_blank" rel="noopener">Hent i App Store</a>
       </div>""" % STORE_JAGTPROVEN
     tool_page("/jagtproeve-quiz/", title, desc, "da", "Jagtprøve-quiz: øv gratis her",
@@ -1553,7 +1557,7 @@ def jagttider_page():
     faq_html("Det spørger folk om", JT_FAQ)]
     cta = """      <div class="article-cta">
         <img src="/assets/apps/icons/jagtproven.webp" width="64" height="64" alt="" loading="lazy">
-        <div><strong>Jagttiderne på telefonen</strong><p>Jagtprøven er min app til jagttegnet. Den har alle arters jagttider med noter om de lokale regler og 522 spørgsmål med forklaring. Den er uafhængig af myndighederne.</p></div>
+        <div><strong>Jagttiderne på telefonen</strong><p>Jagtprøven er min app til jagttegnet. Den har alle arters jagttider med noter om de lokale regler og 521 spørgsmål med forklaring. Den er uafhængig af myndighederne.</p></div>
         <a class="btn" href="%s" target="_blank" rel="noopener">Hent i App Store</a>
       </div>""" % STORE_JAGTPROVEN
     webapp = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Hvad må jeg jage i dag?", "url": url,
@@ -1649,7 +1653,9 @@ for rel in sorted(glob.glob("privacy/*.html") + glob.glob("support/*.html") + gl
 def loc(p):
     return p[:-len("index.html")] if p.endswith("index.html") else p
 
-urls = sorted({loc(p) for p in WRITTEN if p != "/404.html"} |
+sys.path.insert(0, "byg")
+from faelles import HOME, WB, JP
+urls = sorted({loc(p) for p in WRITTEN if p != "/404.html"} | set(HOME.values()) | set(WB.values()) | set(JP.values()) |
               {"/" + r for r in glob.glob("privacy/*.html") + glob.glob("support/*.html")
                + glob.glob("*/privacy/*.html") + glob.glob("*/support/*.html")
                if not r.startswith("concepts/") and not r.startswith(OWN_BUILD)})
